@@ -1,0 +1,1905 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Обрезка плодовых деревьев — курс Дарьи Борисовой</title>
+<meta name="description" content="Курс по обрезке плодовых деревьев: 5 этапов от осмотра до среза, карта дерева с советами и шпаргалки в PDF. Автор — садовод Дарья Борисова.">
+<meta property="og:title" content="Обрезка плодовых деревьев — курс Дарьи Борисовой">
+<meta property="og:description" content="5 этапов от осмотра до среза, карта дерева с советами и шпаргалки в PDF.">
+<meta property="og:image" content="hero.jpg">
+<meta name="theme-color" content="#3b3a20">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: спокойный садовый учебник — уверенно, по делу, с Дашиной интонацией
+   IDEA: полевая тетрадь садовода, которую берут с собой к дереву
+   PICTURE: ветвь яблони по годам приростов с красной чертой среза
+   COLOUR and TYPE: листовая зелень + кора, красный — только для срезов; Rubik — мягкий, дружелюбный
+   LAYOUT: зелёная шапка с ветвью → полка шпаргалок → оглавление → спокойная колонка текста */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f5ee,#14140e);--ink:light-dark(#26261a,#ecebdf);--mut:light-dark(#66644f,#b0ae98);
+--g:light-dark(#5b5a2e,#c2bf86);--g2:light-dark(#ebe9d8,#24241a);--line:light-dark(#dad7c3,#35352a);
+--deep:light-dark(#3b3a20,#1a1a10);--card:light-dark(#ffffff,#1c1c14);--red:light-dark(#c8402b,#ff7a62);--fruit:#e8893a;--new:light-dark(#5a962a,#8dc650);--wood2:light-dark(#9c978c,#7d7970);--wood3:light-dark(#5e5a52,#b7b1a5);--trunk:light-dark(#46423b,#d3cdc1);--bud:light-dark(#cf4c7a,#e86a97);--cut:light-dark(#d63f38,#f2625a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Rubik",system-ui,sans-serif;font-variant-numeric:lining-nums;overflow-x:clip}
+h1,h2,h3,h4{font-variant-numeric:lining-nums;font-family:"Rubik",serif;font-weight:500;line-height:1.15;text-wrap:balance}
+a{color:var(--g)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:#2f6fa3;color:#fff;min-height:clamp(380px,46vw,560px);display:flex;align-items:center;padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:20% 35%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,40,64,0) 30%,rgba(18,40,64,.55) 62%,rgba(18,40,64,.7) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;max-width:1180px;display:flex;justify-content:flex-end}
+.hero-t{max-width:480px;text-shadow:0 1px 12px rgba(10,25,40,.35)}
+.credit{position:absolute;z-index:1;right:12px;bottom:8px;font-size:12px;color:rgba(255,255,255,.75)}
+@media(max-width:760px){.hero{display:block;padding:0;min-height:0;background:var(--deep)}.hero-bg{position:relative;height:240px;object-position:15% 30%}.hero::after{display:none}.hero .wrap{padding:22px max(5vw,16px) 28px}.hero-t{text-shadow:none}.credit{top:214px;bottom:auto}}
+.hero h1{font-size:clamp(34px,4vw,50px);line-height:1.05;margin:0 0 14px;font-weight:500}
+.hero p{margin:0 0 10px;max-width:30em;color:#eef4f8;font-size:18px;line-height:1.45}
+.hero .by{color:#fff;font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:16px;padding:0;list-style:none;color:#eef4f8;font-size:15px}
+.facts b{color:#fff;font-family:"Rubik";font-weight:500;font-size:20px;margin-right:6px}
+
+/* pdf shelf */
+.shelf{background:var(--g2)}
+.shelf h2{font-size:clamp(26px,3vw,34px);margin:0 0 6px}
+.shelf>.wrap>p{margin:0 0 22px;color:var(--mut)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{position:relative;display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 20px 20px;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px -14px rgb(0 0 0/.35)}
+.card:focus-visible,.chip:focus-visible,.toc a:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.card b{font:500 19px/1.2 "Rubik",serif;padding-right:48px}
+.card>span{color:var(--mut);font-size:15px}
+.card .pg{position:absolute;top:20px;right:18px;font-size:13px;white-space:nowrap}
+.btn{margin-top:auto;padding-top:14px;display:flex;align-items:center;gap:8px;color:var(--g)!important;font-weight:600;font-size:16px!important}
+.ic{width:18px;height:18px;flex:none;background:currentColor;-webkit-mask:var(--dl) center/contain no-repeat;mask:var(--dl) center/contain no-repeat;
+--dl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12M6 10l6 6 6-6M4 21h16'/%3E%3C/svg%3E")}
+.msg{min-height:1.5em;margin:12px 0 0;font-size:15px;color:var(--mut)}
+
+
+/* article */
+.layout{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:270px minmax(0,760px);gap:clamp(32px,5vw,64px);justify-content:center;padding:clamp(24px,4vw,48px) max(5vw,16px) 80px}
+.side{position:sticky;top:20px;align-self:start;max-height:calc(100vh - 40px);overflow:auto;scrollbar-width:thin}
+.side-d summary{list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px}
+.side-d summary::-webkit-details-marker{display:none}
+.side-d summary b{font:500 23px "Rubik",serif}
+#prog-s{display:none;color:var(--mut);font-size:15px}
+.prog{display:grid;gap:6px;margin-bottom:14px;font-size:15px;color:var(--mut)}
+.bar{height:4px;border-radius:2px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--g);transition:width .4s}
+.toc{display:grid;gap:2px}
+.toc a{display:grid;grid-template-columns:22px 1fr;align-items:center;gap:10px;min-height:44px;padding:6px 10px;border-radius:10px;text-decoration:none;color:var(--ink);font-size:17px;line-height:1.25}
+.toc a span{width:18px;height:18px;justify-self:center;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--line);font:500 14px "Rubik",sans-serif;color:var(--g)}
+.toc a:hover{background:var(--g2)}
+.toc a.on{background:var(--g2);font-weight:500}
+.toc a.on span{border-color:var(--g)}
+.toc a.ok span{background:var(--g);border-color:var(--g);color:var(--bg);font-size:0}
+.toc a.ok span::after{content:"✓";font-size:12px}
+.toc a:focus-visible,.pdfs a:focus-visible,.sec-nav a:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.pdfs{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:4px}
+.pdfs b{font:500 18px "Rubik",serif;margin-bottom:4px}
+.pdfs a{display:grid;grid-template-columns:18px 1fr;gap:10px;align-items:start;padding:6px 0;text-decoration:none;color:var(--ink);font-size:15px;line-height:1.3}
+.pdfs a .ic{color:var(--g);margin-top:1px}
+.pdfs a:hover{color:var(--g)}
+.pdfs a small{display:block;color:var(--mut);font-size:13px}
+.msg{font-size:14px;margin:6px 0 0}
+main{min-width:0}
+.sec{display:none}
+.sec.cur{display:block;animation:fade .3s}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sec-nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:44px;padding-top:20px;border-top:1px solid var(--line)}
+.sec-nav .sp{flex:1}
+.done{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:4px 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--mut);font:500 15px "Rubik",sans-serif;cursor:pointer}
+.done .box{width:16px;height:16px;border:1.5px solid currentColor;border-radius:4px;display:grid;place-items:center;font-size:12px;line-height:1}
+.done:hover{border-color:var(--g);color:var(--g)}
+.done.on{border-color:var(--g);color:var(--g)}
+.done.on .box{background:var(--g);border-color:var(--g);color:var(--bg)}
+.done.on .box::after{content:"✓"}
+.sec-nav a{display:inline-flex;align-items:center;min-height:44px;padding:6px 18px;border-radius:10px;text-decoration:none;font-weight:700;font-size:16px}
+.sec-nav .prev{color:var(--g)}
+.sec-nav .next{background:var(--g);color:var(--bg)}
+@media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr);gap:20px}.side{position:static;max-height:none;overflow:visible;border:1px solid var(--line);border-radius:14px;padding:12px 16px;background:var(--card)}.side-d summary{margin:0;cursor:pointer;min-height:36px;align-items:center}.side-d[open] summary{margin-bottom:12px}#prog-s{display:inline}.side-d[open] #prog-s{display:none}.sec-nav .sp{display:none}.sec-nav .done{width:100%;justify-content:center}.sec-nav a{flex:1;justify-content:center}}
+h2{font-size:clamp(28px,3.4vw,40px);margin:0 0 20px;display:flex;gap:14px;align-items:baseline}
+.sn{font-family:"Rubik",sans-serif;font-weight:500;flex:none;display:inline-grid;place-items:center;width:1.25em;height:1.25em;border-radius:50%;background:var(--g);color:var(--bg);font-size:.8em;transform:translateY(.05em)}
+h3{font-size:24px;margin:38px 0 12px}
+h4{font-size:19px;margin:28px 0 8px}
+p,ul,ol{margin:0 0 14px}
+ul,ol{padding-left:1.3em}
+li{margin:0 0 6px}
+li::marker{color:var(--g)}
+ol li::marker{font-weight:600}
+strong,b{font-weight:600}
+em{color:var(--g);font-style:normal;font-weight:600}
+
+.ph{margin:24px 0}
+.ph-box{height:110px;border:2px dashed var(--line);border-radius:14px;display:grid;place-items:center;
+background:repeating-linear-gradient(135deg,transparent 0 14px,color-mix(in srgb,var(--g2) 70%,transparent) 14px 15px)}
+.ph-k{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--mut);white-space:nowrap}
+figcaption{margin-top:8px;font-size:15px;color:var(--mut)}
+.video{margin:24px 0}
+.video-box{aspect-ratio:16/9;border-radius:14px;background:var(--deep);color:#e9e7d6;display:grid;place-content:center;justify-items:center;gap:12px;font-size:15px}
+.play{width:68px;height:68px;border-radius:50%;background:#f3f2e8;position:relative}
+.play::after{content:"";position:absolute;left:27px;top:21px;border:13px solid transparent;border-left:20px solid var(--deep);border-right:0}
+
+.myth{margin:26px 0;padding:18px 20px;border-radius:14px;background:var(--g2)}
+.myth p{margin:0}
+.myth-q{font:500 19px/1.35 "Rubik",serif;margin-bottom:8px!important}
+.tag{display:inline-block;margin-right:10px;padding:2px 9px;border-radius:6px;background:var(--red);color:#fff;font:600 13px/1.6 "Rubik";vertical-align:2px}
+
+.chip{display:flex;align-items:center;gap:14px;margin:20px 0;padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card);text-decoration:none;color:var(--ink)}
+.chip .ic{width:22px;height:22px;color:var(--g)}
+.chip b{display:block;font-weight:600}
+.chip small{display:block;color:var(--mut);font-size:14px}
+.chip:hover{border-color:var(--g)}
+
+.scroll{overflow-x:auto;margin:16px 0 20px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}
+th{text-align:left;font-weight:600;background:var(--g);color:var(--bg);padding:9px 12px;vertical-align:bottom}
+td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.wide{margin-inline:calc(50% - min(48vw,620px))}
+.crops{font-size:14px}
+.crops td:first-child{font:500 16px "Rubik",serif}
+.crops tr.grp td{background:var(--g2);color:var(--g);font:600 14px "Rubik";padding:6px 12px}
+.notes{font-size:15px;color:var(--mut)}
+.notes b{color:var(--ink)}
+.src{font-size:13px}
+
+/* progress */
+.done:focus-visible,.tgl:focus-visible,.acc summary:focus-visible,.ck-reset:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+/* accordion */
+.acc-tools{display:flex;justify-content:flex-end;margin:22px 0 6px}
+.tgl{background:none;border:0;color:var(--g);font:500 15px "Rubik",sans-serif;cursor:pointer;min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:3px}
+.acc{border-top:1px solid var(--line)}
+.acc:last-of-type{border-bottom:1px solid var(--line)}
+.acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:10px 2px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary h3{margin:0;font-size:23px}
+.acc summary::after{content:"";flex:none;width:30px;height:30px;border-radius:50%;background:var(--g2) no-repeat center/14px;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235b5a2e' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E");transition:transform .25s}
+.acc[open] summary::after{transform:rotate(45deg)}
+.acc summary:hover h3{color:var(--g)}
+.acc-b{padding:2px 0 22px}
+.acc-b>h4:first-child{margin-top:8px}
+
+/* checklist */
+.ck{margin:22px 0;padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.ck-head{display:grid;gap:2px;margin-bottom:12px}
+.ck-tag{justify-self:start;font-size:13px;font-weight:700;color:var(--g);background:var(--g2);border-radius:6px;padding:1px 8px}.ck-head b{font:500 24px/1.15 "Rubik",serif}.ck-head span{color:var(--mut);font-size:16px}
+.ck-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0 16px;margin-bottom:6px}
+.ck-body{border-top:1px solid var(--line);padding-top:6px}
+.ck-foot{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin-top:14px}
+.ck-foot .ck-reset{margin:0}
+.ck-pdf{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--g);font-weight:700;text-decoration:none}
+.ck fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:14px 0 10px;display:grid;gap:0}
+.ck legend{float:left;width:100%;font:500 21px "Rubik",serif;margin-bottom:6px;display:flex;gap:10px;align-items:baseline}
+.ck legend span{color:var(--g);font-variant-numeric:lining-nums}
+.ck .row{display:flex;gap:12px;align-items:flex-start;min-height:40px;padding:7px 0;cursor:pointer;line-height:1.35}
+.ck .row input{flex:none;width:22px;height:22px;margin:0;accent-color:var(--g)}
+.ck .txt,.karta .txt{display:grid;gap:4px;margin:6px 0 8px;font-size:15px;color:var(--mut)}
+.ck .txt input,.ck .txt textarea,.karta .txt input{font:16px "Rubik",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 11px;min-height:44px;width:100%;resize:vertical}
+.ck .txt input:focus,.ck .txt textarea:focus,.karta .txt input:focus{outline:2px solid var(--g);outline-offset:1px}
+.ck .hint{color:var(--mut);font-size:16px;margin:0 0 4px}
+.ck .note{background:var(--g2);border-radius:10px;padding:9px 13px;font-size:16px;margin:8px 0 0}
+.ck .sub{font-weight:700;color:var(--mut);margin:10px 0 0;font-size:15px}
+.ck-out{margin-top:10px;padding:14px 18px;border-radius:12px;background:var(--g2)}
+.ck-out b{font:500 19px "Rubik",serif}
+.ck-out ul{margin:6px 0 0}
+.ck-out li.warn{color:var(--red);font-weight:700}
+.ck-reset{margin-top:12px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--mut);font:500 15px "Rubik",sans-serif;cursor:pointer}
+/* algorithm */
+.algo{margin:22px 0;display:grid;gap:0}
+.st{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.st-n{width:40px;height:40px;border-radius:50%;background:var(--g);color:var(--bg);display:grid;place-items:center;font:500 21px "Rubik",serif;font-variant-numeric:lining-nums}
+.st h4{margin:4px 0 2px;font-size:22px}
+.st-q{font-style:italic;color:var(--g);margin:0 0 8px!important}
+.st-out{background:var(--g2);border-radius:10px;padding:8px 12px;margin-top:8px!important}
+.st p{margin:0 0 8px}
+.qa{list-style:none;padding:0;margin:10px 0 0;counter-reset:q;border-bottom:1px solid var(--line)}
+.qa li{counter-increment:q;display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:4px 20px;padding:11px 0;margin:0;border-top:1px solid var(--line);line-height:1.45}
+.qa li>b{font-weight:700}
+.qa li span b{font-weight:700}
+@media(max-width:600px){.qa li{grid-template-columns:minmax(0,1fr)}}
+.st .warn{border:1.5px solid var(--red);border-radius:10px;padding:8px 12px;margin-top:8px}
+.st .warn b{color:var(--red)}
+/* trees + advice + tree card */
+.tree-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 12px;padding:10px 12px;border-radius:10px;background:var(--g2)}
+.tree-bar label{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px}
+.tree-sel{font:16px "Rubik",sans-serif;min-height:40px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);max-width:240px}
+.tree-add,.k-dl,.k-del,.k-yes,.k-no{min-height:40px;padding:4px 14px;border-radius:8px;border:1px solid var(--g);background:transparent;color:var(--g);font:700 15px "Rubik",sans-serif;cursor:pointer}
+.k-dl{background:var(--g);color:var(--bg);min-height:46px;padding:6px 20px;font-size:16px}
+.k-del,.k-yes{border-color:var(--red);color:var(--red)}
+.k-no{border-color:var(--line);color:var(--mut)}
+.ck-adv{margin-top:12px;padding:12px 16px;border-radius:12px;background:#fff7e8;border:1px solid #f0d9a8}
+:root[data-theme=dark] .ck-adv{background:#2a2414;border-color:#5a4a22}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ck-adv{background:#2a2414;border-color:#5a4a22}}
+.ck-adv b{font:500 19px "Rubik",serif}
+.ck-adv ul{margin:4px 0 0}.ck-adv li{margin:0 0 4px}
+.ck-adv li.warn{color:var(--red);font-weight:700}
+.ck-map{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--g);text-decoration:none}
+.karta{margin:10px 0}
+.k-lead{margin:0 0 14px;color:var(--mut)}
+.k-name{max-width:420px}
+.k-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:10px 0 20px}
+.k-msg{color:var(--mut);font-size:15px}
+.k-st{border-top:1px solid var(--line);padding:16px 0}
+.k-st h4{margin:0 0 8px;font-size:22px}
+.k-g{margin:0 0 6px}.k-g b{display:block;font-size:14px;color:var(--mut)}.k-g p{margin:0}
+.k-empty{color:var(--mut)}
+.k-danger{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.k-confirm{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.k-confirm[hidden]{display:none}
+.k-blank{margin-top:18px;color:var(--mut);font-size:16px}
+/* animations and exercises */
+.anim{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.anim .svgwrap{overflow-x:auto}
+.anim svg{display:block;width:100%;height:auto;min-width:480px}
+.anim .lb{fill:var(--mut);font:13px "Rubik",sans-serif}
+.anim .lh{fill:var(--ink);font:700 16px "Rubik",sans-serif}
+.anim .ctrl{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.anim button{font:15px "Rubik",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:40px;padding:4px 14px;cursor:pointer}
+.anim button:hover{border-color:var(--g)}
+.anim .dots{font-size:14px;color:var(--mut);letter-spacing:.15em;min-width:90px;text-align:center}
+.anim .fplay{margin-left:auto}
+.anim .cap{font-size:16px;display:flex;flex-direction:column;gap:4px}
+.anim .cap .w{color:var(--mut)}
+.cut-l{color:var(--cut);font-weight:700}.keep-l{color:var(--new);font-weight:700}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mut)}
+.legend span{white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:16px;height:4px;border-radius:2px}
+.legend .dot{display:inline-block;width:10px;height:10px;border-radius:50%}
+.dash{display:inline-block;width:16px;border-top:3px dashed var(--cut)}
+.hit{stroke:transparent;stroke-width:22;fill:none;cursor:pointer;stroke-linecap:round;pointer-events:stroke}
+.hit:hover{stroke:color-mix(in srgb,var(--cut) 18%,transparent)}
+.hit.on{stroke:color-mix(in srgb,var(--cut) 40%,transparent)}
+.anim .res{font-size:16px;display:flex;flex-direction:column;gap:4px}
+.anim .ok{color:var(--new);font-weight:700}.anim .bad{color:var(--cut);font-weight:700}
+.anim .err{font-size:14px;color:var(--cut)}
+.exr h4{margin:26px 0 4px;font-size:20px}
+@media(max-width:600px){.anim .fplay{margin-left:0}}
+.pic{margin:22px 0}.pic img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff}
+
+@media(max-width:900px){.pic.wide{margin-inline:0}}
+@media(max-width:600px){.pic.wide a{display:block;overflow-x:auto}.pic.wide img{min-width:720px}}
+/* algorithm scheme */
+.asch{margin:24px 0}
+.asch-flow{display:grid;gap:0}
+.as-card{border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.as-h{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--g2)}
+.as-h b{font-weight:500;font-size:19px}
+.as-n{flex:none;width:32px;height:32px;border-radius:50%;background:var(--g);color:var(--bg);display:grid;place-items:center;font-weight:500}
+.as-b{padding:14px 16px}
+.as-b p{margin:0}
+.as-steps,.as-passes,.as-list,.as-q,.as-chips{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.as-steps{counter-reset:s}
+.as-steps li{counter-increment:s;display:grid;grid-template-columns:28px 1fr;column-gap:10px;padding:8px 12px;border-radius:10px;background:var(--bg);margin:0}
+.as-steps li::before{content:counter(s);grid-row:span 2;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--g);color:var(--g);display:grid;place-items:center;font-size:14px;font-weight:500}
+.as-steps li span{color:var(--mut);font-size:15px}
+.as-warn{margin-top:10px!important;padding:10px 12px;border-radius:10px;border:1.5px solid var(--red);color:var(--red);font-weight:600;font-size:16px}
+.as-q li,.as-list li{padding:9px 12px;border-radius:10px;background:var(--bg);margin:0;font-weight:500}
+.as-lead{font-weight:600;margin-bottom:8px!important}
+.as-chips{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.as-chips li{padding:9px 12px;border-radius:999px;border:1.5px solid var(--g);color:var(--g);text-align:center;margin:0;font-weight:500}
+.as-passes{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:p}
+.as-passes li{counter-increment:p;display:grid;grid-template-columns:28px 1fr;column-gap:10px;padding:8px 12px;border-radius:10px;background:var(--bg);margin:0;align-items:start}
+.as-passes li::before{content:counter(p);grid-row:span 2;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--line);color:var(--mut);display:grid;place-items:center;font-size:14px}
+.as-passes li.al::before{background:var(--g);border-color:var(--g);color:var(--bg)}
+.as-passes li b{font-weight:500;font-size:16px}
+.as-passes li span{color:var(--mut);font-size:14px}
+.as-out{margin-top:10px!important;padding:10px 12px;border-radius:10px;background:var(--g2)}
+.as-arrow{height:26px;position:relative}
+.as-arrow::before{content:"";position:absolute;left:31px;top:3px;bottom:7px;border-left:2px solid var(--g)}
+.as-arrow::after{content:"";position:absolute;left:26px;bottom:2px;border:6px solid transparent;border-top:8px solid var(--g);border-bottom:0}
+.as-qs{margin-top:16px;padding:14px 16px;border-radius:14px;background:#fff7e8;border:1px solid #f0d9a8}
+:root[data-theme=dark] .as-qs{background:#2a2414;border-color:#5a4a22}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .as-qs{background:#2a2414;border-color:#5a4a22}}
+.as-qs b{display:block;font-weight:600;margin-bottom:6px}
+.as-qs ol{margin:0;padding-left:1.3em}.as-qs li{margin:0 0 4px}
+/* skeleton scheme */
+.sksch{margin:24px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.sk-wrap{overflow-x:auto}
+.sksch svg{display:block;width:100%;height:auto;min-width:560px}
+.sk-trunk{fill:none;stroke:var(--trunk);stroke-linecap:round}
+.sk-br{fill:none;stroke:var(--wood3);stroke-linecap:round}
+.sk-bad{fill:none;stroke:var(--cut);stroke-linecap:round}
+.sk-ground{stroke:var(--line);stroke-width:2;fill:none}
+.sk-space{fill:var(--g2);opacity:.8}
+.sk-inset{fill:var(--g2);stroke:var(--g);stroke-width:1.5}
+.sk-hub{fill:var(--g)}
+.sk-h{font:500 20px "Rubik",sans-serif;fill:var(--ink)}
+.sk-l{font:15px "Rubik",sans-serif;fill:var(--ink)}
+.sk-l.bad{fill:var(--cut)}.sk-l.ok{fill:var(--g)}
+.sk-lead-bad,.sk-arc-bad{fill:none;stroke:var(--cut);stroke-width:1.5}
+.sk-lead-ok,.sk-arc-ok,.sk-brace{fill:none;stroke:var(--g);stroke-width:1.5}
+.sk-arh{fill:var(--cut)}.sk-agh{fill:var(--g)}
+/* author hello */
+.hello{padding:clamp(24px,3vw,40px) max(5vw,16px) 0}
+.hello-in{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:center;padding:clamp(18px,2.5vw,28px);border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.hello-ph{width:clamp(110px,13vw,160px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid var(--g2)}
+.hello blockquote{margin:0}
+.hello blockquote p{margin:0 0 10px;font-size:18px;line-height:1.55}
+.hello blockquote footer{background:none;padding:0;display:grid;gap:2px;margin-top:4px}
+.hello blockquote footer b{color:var(--ink);font-weight:600;font-size:17px}
+.hello blockquote footer span{color:var(--mut);font-size:15px}
+.hello-links{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:14px}
+.hello-btn{display:inline-flex;align-items:center;min-height:44px;padding:6px 18px;border-radius:10px;background:var(--g);color:var(--bg);font-weight:600;text-decoration:none}
+.hello-ig{display:inline-flex;align-items:center;min-height:44px;color:var(--g);font-weight:600}
+@media(max-width:600px){.hello-in{grid-template-columns:minmax(0,1fr);justify-items:start}.hello blockquote p{font-size:17px}}
+footer{background:var(--deep);color:#e9e7d6;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}.wide{margin-inline:0}}
+@media(max-width:600px){body{font-size:16.5px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font:400 13px "Rubik"}.stack td:empty{display:none}.crops tr.grp td{padding-inline-start:0}.crops tr.grp td::before{display:none}.crops tr{border-bottom:1px solid var(--line)}}
+@media(prefers-reduced-motion:reduce){.sec.cur{animation:none}html{scroll-behavior:auto}.card{transition:none}.card:hover{transform:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="hero">
+<img class="hero-bg" src="hero.jpg" srcset="hero-m.jpg 900w, hero.jpg 2000w" sizes="100vw" alt="Ветка яблони со спелыми красными яблоками на фоне неба">
+<div class="wrap">
+<div class="hero-t">
+<h1>Обрезка плодовых деревьев</h1>
+<p>Как понять, что нужно дереву, когда его резать и как сделать срез, чтобы оно было здоровым и плодоносило каждый год.</p>
+<p class="by">Курс садовода Даши</p>
+<ul class="facts"><li><b>5</b>этапов обрезки</li><li><b>8</b>проходов по кроне</li><li><b>12</b>культур в таблице</li></ul>
+</div>
+</div>
+<span class="credit">Фото: David Wilson, Unsplash</span>
+</header>
+<section class="hello" aria-label="Приветствие автора">
+<div class="hello-in">
+<img class="hello-ph" src="dasha.jpg" alt="Дарья Борисова в соломенной шляпе в саду">
+<blockquote>
+<p>Привет! Я Даша, садовод. В этом курсе я собрала то, что делаю сама, когда подхожу к дереву с секатором: сначала смотрю, что это за дерево и как оно себя чувствует, решаю, чего я от него хочу, выбираю время — и только потом режу.</p>
+<p>Идите по этапам, заполняйте карту своего дерева, а если что-то непонятно — спрашивайте меня.</p>
+<footer><b>Дарья Борисова</b><span>Эксперт по уходу за частными садами и растениями</span></footer>
+<div class="hello-links"><a class="hello-btn" href="https://t.me/ptitsa_nevelitsa" target="_blank" rel="noopener">Задать вопрос Даше</a><a class="hello-ig" href="https://www.instagram.com/deda.land/" target="_blank" rel="noopener">Instagram · @deda.land</a></div>
+</blockquote>
+</div>
+</section>
+
+<div class="layout">
+<aside class="side">
+<details class="side-d" id="side-d" open>
+<summary><b>Оглавление</b><span id="prog-s">Пройдено 0 из 9</span></summary>
+<div class="side-b">
+<div class="prog"><div class="bar"><i id="bar"></i></div><span id="prog-t">Пройдено 0 из 9</span></div>
+<nav class="toc" aria-label="Разделы курса"><a href="#zachem"><span aria-hidden="true"></span>Зачем резать</a><a href="#algoritm"><span aria-hidden="true"></span>Алгоритм</a><a href="#etap1"><span aria-hidden="true"></span>Этап 1. Осмотр</a><a href="#etap2"><span aria-hidden="true"></span>Этап 2. Задача</a><a href="#etap3"><span aria-hidden="true"></span>Этап 3. Время</a><a href="#etap4"><span aria-hidden="true"></span>Этап 4. Какие ветви</a><a href="#etap5"><span aria-hidden="true"></span>Этап 5. Срез и инструмент</a><a href="#karta"><span aria-hidden="true"></span>Карта дерева</a><a href="#spravochnik"><span aria-hidden="true"></span>Справочник</a></nav>
+<div class="pdfs"><b>Шпаргалки PDF</b><a class="dl" href="algoritm-A4.pdf" data-file="algoritm" data-title="Алгоритм обрезки"><span class="ic" aria-hidden="true"></span><span>Алгоритм обрезки<small>5 этапов: что делаем и что получаем</small></span></a><a class="dl" href="karta-dereva-A4.pdf" data-file="karta-dereva" data-title="Карта дерева — бланк"><span class="ic" aria-hidden="true"></span><span>Карта дерева — бланк<small>Итоги всех этапов, поля можно заполнять</small></span></a><a class="dl" href="kultury-A4.pdf" data-file="kultury" data-title="Культуры: где урожай и когда резать"><span class="ic" aria-hidden="true"></span><span>Культуры: где урожай и когда резать<small>12 культур, два климата</small></span></a><p class="msg" id="msg" role="status"></p></div>
+</div>
+</details>
+</aside>
+<main id="main">
+
+<section class="sec" id="s-zachem" data-id="zachem" aria-labelledby="zachem"><h2 id="zachem">Зачем обрезают плодовые деревья</h2>
+<figure class="video"><div class="video-box"><span class="play" aria-hidden="true"></span><span>Видео появится здесь</span></div><figcaption>Вводное видео: Даша рассказывает, зачем резать плодовые деревья</figcaption></figure>
+
+<p><strong>Обрезка обязательна.</strong> Плодовое дерево, от которого вы хотите здоровья, урожая и удобства, режут каждый год.</p>
+<p>Биологическая задача дерева — дать потомство. Отплодоносило — и считает, что своё дело сделало, можно отдохнуть. Если его не стимулировать, год за годом плодов становится меньше и они хуже, новые побеги постепенно перестают появляться, спящие почки не просыпаются.</p>
+<p>В ответ на срез дерево пробуждает почки и выпускает новые побеги: срезали один — получили несколько. Для дерева обрезка — стресс, и именно этот стресс заставляет его расти и обновляться.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Схема</span></div><figcaption>Как дерево отвечает на срез</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Фото</span></div><figcaption>Ответ дерева на срез</figcaption></figure>
+
+<p>Обрезка — это способ управлять ростом, развитием и плодоношением дерева. <strong>Одна и та же обрезка не подходит всем деревьям:</strong> решение зависит от сформированности скелета, силы и характера роста, состояния кроны, её загущения, типа плодоношения, возраста древесины и того, какой результат мы хотим получить.</p>
+<p>Пока крона формируется, одна из главных задач — создать <strong>крепкий и удобный скелет</strong>, который выдержит будущий урожай. Мы выбираем основные <a href="#t-skelet">скелетные ветви</a>, задаём им правильное направление и не даём им конкурировать друг с другом. Если дерево в первые годы не обрезали, сначала исправляют сформировавшийся каркас (<a href="#e4-p3">подробнее</a>).</p>
+<p>Когда скелет уже сформирован, задачи становятся разнообразнее. Обрезка помогает <strong>поддерживать рост, обновлять плодовую древесину, не допускать загущения, сохранять свет и воздух внутри кроны и регулировать плодоношение</strong>.</p>
+<div class="acc-tools"><button type="button" class="tgl" data-open="1">Развернуть всё</button></div><details class="acc"><summary><h3>Как обрезка влияет на плодоношение</h3></summary><div class="acc-b">
+<p>Обрезкой мы управляем соотношением роста и урожая. Если дерево слишком активно растёт — <strong>сильно вытягивается вверх или в ширину, образует много новых побегов</strong>, — оно направляет много ресурсов на рост, и плодоношение может ослабевать. Если дерево перегружено плодами, оно тратит много ресурсов на урожай и может хуже формировать новый прирост и плодовые почки на следующий год. Это решают не обрезкой, а нормированием урожая (<a href="#etap2">подробнее</a>).</p>
+<p>Кроме того, при загущении ветви затеняют друг друга. Внутрь кроны поступает меньше света, хуже циркулирует воздух, плодовые образования развиваются слабее, а плодоношение постепенно смещается на периферию. Обрезка помогает сохранять хорошо освещённую и проветриваемую крону.</p>
+<p><strong>При этом дереву нужна достаточная листовая поверхность.</strong> В листьях происходит фотосинтез: образуются вещества, необходимые для роста и плодоношения. Часть этих веществ поступает в корни, а корни обеспечивают крону водой и минеральными веществами.</p>
+<p>Поэтому слишком сильная обрезка может нарушить баланс между кроной и корнями. Дерево теряет много листьев и направляет значительную часть ресурсов на восстановление — формирование новых побегов и листьев. <strong>Хорошая обрезка не просто удаляет ветви: она меняет распределение ресурсов дерева, сохраняя его способность расти и плодоносить.</strong> За один раз срезаем не больше 30% кроны (<a href="#e4-p8">подробнее</a>).</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Схема</span></div><figcaption>Сколько можно срезать за раз</figcaption></figure>
+
+<figure class="anim" id="fig-heavy"><div class="svgwrap stage" aria-live="polite"></div><div class="ctrl"><button type="button" class="prev" aria-label="Предыдущий кадр">←</button><span class="dots"></span><button type="button" class="next" aria-label="Следующий кадр">→</button><button type="button" class="fplay">Пауза</button></div><div class="cap"></div><figcaption>Что будет, если сразу сильно обрезать: ветвь взрослой яблони.</figcaption></figure>
+
+<p>Со временем даже хорошо сформированное дерево может стареть: приросты становятся слабее, плодовая древесина теряет продуктивность, плодоношение смещается на периферию. Тогда применяют <strong>омолаживающую обрезку</strong> — постепенно заменяют старые части кроны молодыми (<a href="#e4-p7">подробнее</a>).</p>
+<p><strong>Дальше разберём, как оценить состояние дерева и выбрать нужную обрезку: что формировать, что поддерживать, что удалять и как регулировать плодоношение.</strong></p>
+</div></details><div class="sec-nav"><span class="sp"></span><a class="next" href="#algoritm">Алгоритм →</a></div></section>
+<section class="sec" id="s-algoritm" data-id="algoritm" aria-labelledby="algoritm"><h2 id="algoritm">Алгоритм обрезки</h2>
+<p>Обрезку лучше проводить не по принципу «увидел ветку — решил, куда её срезать», а последовательно: от общего состояния дерева к конкретному срезу.</p>
+<p>Сначала нужно понять, с каким растением мы работаем, что сейчас происходит с его кроной и где оно закладывает плодовые почки. Затем — определить, какую задачу должна решить обрезка, выбрать подходящее время и только после этого решать, какие ветви удалить и каким способом сделать срез.</p>
+<p>Такой порядок помогает не резать лишнее и не применять одну и ту же схему ко всем деревьям. Каждый срез должен быть следствием предыдущего решения: что происходит с деревом → что нужно изменить → какую ветвь для этого убрать или укоротить → как именно её срезать.</p>
+<p>В этой части проговорим весь алгоритм целиком, а дальше пойдём по каждому этапу подробно. В конце каждого этапа вы заполняете итоги для своего дерева — прямо на странице или в PDF. Все итоги собираются в карту дерева с советами: её можно скачать, а деревьев добавить сколько угодно.</p>
+<figure class="pic "><a href="algoritm-shema.jpg" target="_blank" rel="noopener"><img src="algoritm-shema.jpg" alt="Алгоритм обрезки: 5 этапов и три вопроса перед каждым срезом" loading="lazy"></a><figcaption>Алгоритм обрезки: 5 этапов и три вопроса перед каждым срезом · нажмите, чтобы открыть крупно</figcaption></figure>
+
+<div class="algo"><div class="st"><div class="st-n">1</div><div class="st-b"><h4>Осмотр</h4><p class="st-q">Что за дерево перед нами и в каком оно состоянии?</p><ol class="qa"><li><b>Шаг 1. Что это за растение?</b><span>Определяем вид и, если получится, сорт — от этого зависит всё остальное. Помогут приложения, например <a href="https://plantnet.org" target="_blank" rel="noopener">Pl@ntNet</a> и <a href="https://lens.google" target="_blank" rel="noopener">Google Объектив</a>.</span></li><li><b>Шаг 2. Где у дерева плодовая древесина?</b><span>Находим «урожайную зону» — где есть или скоро появятся цветы и плоды, чтобы случайно не срезать будущий урожай.</span></li><li><b>Шаг 3. Какое у него состояние и устройство кроны?</b><span>Здорово ли дерево, сформирован ли скелет, не загущена ли крона, как дерево плодоносит.</span></li></ol><p class="st-out"><b>На выходе:</b> Запись о плодовой древесине и таблица осмотра.</p></div></div><div class="st"><div class="st-n">2</div><div class="st-b"><h4>Задача</h4><p class="st-q">Что должно измениться после обрезки?</p><p>Формулируем задачу по тому, что увидели при осмотре: сформировать скелет, поддержать форму и размер, проредить, обновить плодовую древесину, скорректировать рост, ограничить размер, омолодить. Санитарная обрезка нужна всегда и делается первой.</p><p class="st-out"><b>На выходе:</b> Одна или несколько конкретных задач для этого дерева.</p></div></div><div class="st"><div class="st-n">3</div><div class="st-b"><h4>Время</h4><p class="st-q">Можно резать сейчас или лучше перенести?</p><p>Смотрим на фазу жизненного цикла дерева, сверяемся с культурой, учитываем цель обрезки и погоду: не режем в дождь, сильную жару или мороз.</p><p class="st-out"><b>На выходе:</b> Режу сейчас / делаю только лёгкое прореживание / жду следующего подходящего окна.</p></div></div><div class="st"><div class="st-n">4</div><div class="st-b"><h4>Какие ветви резать</h4><p class="st-q">Какие ветви убрать или укоротить?</p><p>Идём по кроне несколько раз, от крупного к мелкому: сначала убираем сухое, больное и сломанное, потом отмечаем, что не трогаем, дальше — только проходы, нужные для задачи. Всё отмеченное вместе — не больше 30% кроны.</p><p class="st-out"><b>На выходе:</b> План обрезки: ленточки на ветвях или фото с разметкой.</p></div></div><div class="st"><div class="st-n">5</div><div class="st-b"><h4>Срез, инструмент и техника</h4><p class="st-q">Как именно резать?</p><p>Для каждого отмеченного среза выбираем вид среза и инструмент по толщине ветви, представляем, как дерево ответит, режем по плану и обрабатываем срезы.</p><p class="st-out"><b>На выходе:</b> Срезы обработаны, инструмент продезинфицирован, почищен и смазан.</p></div></div></div>
+
+<p><a class="chip dl" href="algoritm-A4.pdf" data-file="algoritm" data-title="Алгоритм обрезки"><span class="ic" aria-hidden="true"></span><span><b>Скачать PDF: Алгоритм обрезки</b><small>5 этапов: что делаем и что получаем · формат подстроится под ваше устройство</small></span></a></p>
+<p>Незнакомые слова — <a href="#t-kolchatki">кольчатки</a>, <a href="#t-volchki">волчки</a>, <a href="#t-provodnik">центральный проводник</a> и другие — объяснены в Справочнике в конце документа (<a href="#spravochnik">подробнее</a>).</p>
+<div class="sec-nav"><span class="sp"></span><a class="prev" href="#zachem">← Зачем резать</a><a class="next" href="#etap1">Этап 1. Осмотр →</a></div></section>
+<section class="sec" id="s-etap1" data-id="etap1" aria-labelledby="etap1"><h2 id="etap1">Этап 1. Осмотр</h2>
+<div class="acc-tools"><button type="button" class="tgl" data-open="1">Развернуть всё</button></div><details class="acc" id="e1-rastenie"><summary><h3>Шаг 1. Что это за растение?</h3></summary><div class="acc-b">
+<p>Определяем вид, а если получится, и сорт: от этого зависит всё остальное. Если вы не ботаник и не можете с первого взгляда определить, что за растение перед вами, — воспользуйтесь готовыми приложениями. Все они работают одинаково: фотографируете растение, нейросеть сравнивает снимок с базой и предлагает несколько вариантов.</p>
+<ul>
+<li>
+<p><strong><a href="https://plantnet.org" target="_blank" rel="noopener">Pl@ntNet</a></strong> — бесплатный, без рекламы, некоммерческий научный проект. При съёмке указываете, что сняли (лист, цветок, плод, кора), и видите несколько вариантов с процентом уверенности. В сравнении 2023 года — лучший результат среди 6 приложений.</p>
+</li>
+<li>
+<p><strong><a href="https://lens.google" target="_blank" rel="noopener">Google Объектив (Google Lens)</a></strong> — бесплатно, встроен в приложение Google и камеру Android. Ищет похожие картинки в интернете и сразу даёт ссылки на описание вида. В сравнении 2020 года — самый точный, но хуже различает местные виды.</p>
+</li>
+<li>
+<p><strong><a href="https://www.inaturalist.org" target="_blank" rel="noopener">iNaturalist</a></strong> (и его упрощённая версия Seek) — бесплатно, некоммерческий. Нейросеть предлагает вариант, а потом его проверяют живые люди из сообщества — медленнее, но надёжнее.</p>
+</li>
+<li>
+<p><strong><a href="https://www.picturethisai.com" target="_blank" rel="noopener">PictureThis</a></strong> — по сути платный: бесплатно только несколько определений и реклама, подписка около 30–40 $ в год. Зато в сравнении на 55 видах деревьев — самый точный, и в подписке есть советы по уходу и диагностика болезней.</p>
+</li>
+</ul>
+<p><strong>Как снимать:</strong> сделайте несколько фото — ветвь с листьями (а не один лист), ствол с отходящими ветвями и, если есть, цветы или плоды. По одной коре приложения ошибаются часто. Проверьте результат в 2 приложениях: род (яблоня, слива) они определяют надёжно, вид — хуже, сорт — не определяют вообще.</p>
+<p>Нашли растение — переходим к следующему шагу: ищем, где у него плодовая древесина (<a href="#e1-plodovaya">подробнее</a>).</p>
+</div></details><details class="acc" id="e1-plodovaya"><summary><h3>Шаг 2. Где у дерева плодовая древесина?</h3></summary><div class="acc-b">
+<p>Мы уже определили, что за дерево перед нами. Теперь нужно понять, <strong>где оно собирается плодоносить</strong>.</p>
+<p>Это важно, потому что плодовая древесина — это та часть кроны, на которой уже есть или скоро появятся цветы и плоды (<a href="#t-plodovaya">подробнее</a>). Если не найти её до обрезки, можно случайно срезать будущий урожай.</p>
+<p><strong>Что делаем прямо у дерева:</strong></p>
+<ol>
+<li>
+<p><strong>Смотрим на ветви и побеги.</strong> Ищем места, где уже есть цветочные почки, цветы, завязи или старые плодовые образования. Цветочная почка крупнее и круглее листовой (<a href="#t-pochka">подробнее</a>).</p>
+</li>
+<li>
+<p><strong>Определяем их возраст.</strong> Смотрим, на каком приросте они находятся: на побегах этого года, прошлого года или на более старой древесине. Возраст считаем по наплывам (<a href="#t-naplyv">подробнее</a>).</p>
+</li>
+<li>
+<p><strong>Сопоставляем с особенностями растения.</strong> По таблице ниже смотрим, какая древесина у этого дерева плодовая и сколько лет она обычно плодоносит.</p>
+</li>
+<li>
+<p><strong>Отмечаем её мысленно как «урожайную зону».</strong></p>
+</li>
+</ol>
+<p>Мы нашли, где у этого дерева формируются плоды. Теперь нужно понять, <strong>что с этой частью кроны делать при обрезке</strong>. Здесь нет одного правила для всех деревьев. Важно знать две вещи: <strong>на какой древесине формируется урожай и сколько лет она остаётся плодоносящей</strong>.</p>
+<figure class="anim" id="fig-years"><div class="svgwrap stage" aria-live="polite"></div><div class="ctrl"><button type="button" class="prev" aria-label="Предыдущий год">←</button><span class="dots"></span><button type="button" class="next" aria-label="Следующий год">→</button><button type="button" class="fplay">Пауза</button></div><div class="cap"></div><div class="legend"><span><i class="sw" style="background:var(--new)"></i>прирост этого года</span><span><i class="sw" style="background:var(--wood2)"></i>двухлетний</span><span><i class="sw" style="background:var(--wood3)"></i>трёхлетний и старше</span><span><i class="dot" style="background:var(--bud)"></i>цветочные почки</span><span><i class="dot" style="background:var(--fruit)"></i>плоды</span><span><i class="sw" style="background:var(--cut)"></i>где можно срезать</span><span><i class="dash"></i>срез для обновления</span></div><figcaption>Ветвь яблони за 5 лет: одна скелетная ветвь взрослой яблони по годам.</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Фото</span></div><figcaption>Почки и плодовые веточки</figcaption></figure>
+
+<ol>
+<li>
+<p><strong>Плоды формируются на старой плодовой древесине.</strong> Так происходит, например, у яблони и груши: урожай находится на <a href="#t-kolchatki">кольчатках</a>, <a href="#t-kopeca">копьецах</a> и <a href="#t-plodushki">плодушках</a>, которые могут плодоносить несколько лет. Такую древесину сохраняем, пока она продуктивна. Если она состарилась, ослабла или слишком загущает крону, постепенно заменяем её более молодой. Ошибка — срезать старую веточку только потому, что она выглядит старой: именно на ней может находиться будущий урожай.</p>
+</li>
+<li>
+<p><strong>Плоды формируются на приросте прошлого года.</strong> Так происходит, например, у персика и нектарина, а также у айвы и оливы. Прирост прошлого года перед цветением сохраняем — именно на нём закладываются будущие плодовые почки. После плодоношения часть отплодоносившей древесины можно удалить, чтобы растение направило силы на новый прирост.</p>
+</li>
+<li>
+<p><strong>Плоды формируются на новом приросте.</strong> У некоторых растений цветы и плоды появляются на <strong>новых побегах, которые вырастают из прошлогодней древесины</strong>. Так устроено плодоношение у <strong>лимона, апельсина, мандарина и хурмы</strong>. Здесь важно не срезать прошлогодний прирост целиком: <strong>из его почек должны вырасти новые плодоносящие побеги</strong>.</p>
+</li>
+<li>
+<p><strong>Растение использует несколько типов плодовой древесины.</strong> Так происходит, например, у <strong>абрикоса, сливы, вишни, инжира и граната</strong>. Здесь нельзя применять одно правило ко всей кроне. Сначала определяем, <strong>какие именно плодовые образования есть у этого растения и какие из них дадут урожай в следующем сезоне</strong>.</p>
+</li>
+</ol>
+<p>Поэтому перед каждым срезом задаём себе три вопроса:</p>
+<ol>
+<li>
+<p>Где у этого дерева будет урожай?</p>
+</li>
+<li>
+<p>Эта древесина ещё будет плодоносить или уже отплодоносила?</p>
+</li>
+<li>
+<p>Если я её срежу, откуда возьмётся следующий урожай?</p>
+</li>
+</ol>
+<p>Ответы подсказывают, <strong>что оставить, что укоротить, а что уже можно убрать</strong>.</p>
+<p><strong>Таблица: где формируется урожай у популярных плодовых и что с этой древесиной делать при обрезке.</strong> Когда резать каждую культуру — в Этапе 3 (<a href="#e3-kultury">подробнее</a>).</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th style="text-align: left;">Культура</th>
+<th style="text-align: left;">Где формируется урожай</th>
+<th style="text-align: left;">Сколько лет плодоносит эта древесина</th>
+<th style="text-align: left;">Что делать при обрезке</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Яблоня, груша</strong></td>
+<td style="text-align: left;">Кольчатки, копьеца, плодушки на 2–4-летней и более старой древесине</td>
+<td style="text-align: left;">При правильной обрезке 5–15 лет</td>
+<td style="text-align: left;">Сохранять продуктивные плодовые образования; старые постепенно обновлять</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Айва</strong></td>
+<td style="text-align: left;">На новом приросте, который вырастает из прошлогоднего</td>
+<td style="text-align: left;">Плодоносит один раз</td>
+<td style="text-align: left;">Не срезать весь прошлогодний прирост — на его конце закладывается плодоносящая почка. При этом требуется регулярная стимуляция новых побегов</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Персик, нектарин</strong></td>
+<td style="text-align: left;">В основном на приросте прошлого года</td>
+<td style="text-align: left;">Плодоносит один раз</td>
+<td style="text-align: left;">Сохранять прошлогодний прирост до плодоношения; ежегодно оставлять новый</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Абрикос</strong></td>
+<td style="text-align: left;">На <a href="#t-buket">букетных веточках</a> и частично на прошлогоднем приросте</td>
+<td style="text-align: left;">Букетные веточки — до 5 лет</td>
+<td style="text-align: left;">Сохранять и букетные веточки, и часть прошлого прироста</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Слива, алыча, черешня</strong></td>
+<td style="text-align: left;">В основном на букетных веточках старше года, частично на прошлом приросте</td>
+<td style="text-align: left;">Букетные веточки — до 5 лет</td>
+<td style="text-align: left;">Не вырезать продуктивные букетные веточки; не срезать весь прошлогодний прирост</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Вишня</strong></td>
+<td style="text-align: left;">Кустовые сорта — на приросте прошлого года; древовидные — на букетных веточках</td>
+<td style="text-align: left;">Букетные веточки — до 5 лет</td>
+<td style="text-align: left;">Для кустовых сохранять часть прошлого прироста; для древовидных — букетные веточки</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Апельсин, мандарин</strong></td>
+<td style="text-align: left;">На новом приросте, выросшем из прошлогодней древесины</td>
+<td style="text-align: left;">Побег плодоносит один раз</td>
+<td style="text-align: left;">Не укорачивать прошлогодний прирост перед цветением; после урожая обновлять отплодоносившие побеги</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Олива</strong></td>
+<td style="text-align: left;">На приросте прошлого года: соцветия растут из пазух листьев</td>
+<td style="text-align: left;">Побег плодоносит один раз</td>
+<td style="text-align: left;">Сохранять прошлогодний прирост до урожая; после сбора обновлять</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Хурма</strong></td>
+<td style="text-align: left;">На новом приросте из почек прошлогоднего; на многолетней скелетной древесине</td>
+<td style="text-align: left;">При правильной обрезке 5-10 лет</td>
+<td style="text-align: left;">Не срезать весь прошлогодний прирост</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Инжир</strong></td>
+<td style="text-align: left;">Первый урожай — на прошлогоднем приросте, второй — на текущем (зависит от сорта)</td>
+<td style="text-align: left;">Один раз</td>
+<td style="text-align: left;">Сильно не укорачивать прошлогодний прирост, если нужен первый урожай; обновлять ежегодно</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Гранат</strong></td>
+<td style="text-align: left;">На коротких плодушках на 2–3-летней древесине и на концах новых побегов</td>
+<td style="text-align: left;">Лучше всего — 2–3-летняя древесина, дальше плодоношение слабеет</td>
+<td style="text-align: left;">Обрезка лёгкая: сохранять 2–3-летние ветви с плодушками, старые постепенно убирать. Сильная обрезка снижает урожай</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Мушмула японская</strong></td>
+<td style="text-align: left;">На концах побегов, которые выросли после сбора урожая; цветёт осенью–зимой</td>
+<td style="text-align: left;">Сильные побеги без укорачивания - до 10 лет</td>
+<td style="text-align: left;">Сохраняем молодые сильные приросты. Обрезаем после сбора урожая. Летние побеги, выросшие после обрезки, не укорачиваем: на их концах появятся соцветия</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>После этого шага у нас должна получиться короткая запись:</strong></p>
+<ul>
+<li>
+<p><strong>Плодовая древесина:</strong> где именно формируется урожай.</p>
+</li>
+<li>
+<p><strong>Срок жизни:</strong> сколько лет она обычно остаётся продуктивной.</p>
+</li>
+<li>
+<p><strong>Сейчас:</strong> плодоносит / будет плодоносить / уже отплодоносила.</p>
+</li>
+</ul>
+<p><strong>Например, мандарин после сбора урожая:</strong></p>
+<ul>
+<li>
+<p><strong>Плодовая древесина:</strong> молодые побеги этого года, выросшие из прошлогодних.</p>
+</li>
+<li>
+<p><strong>Срок жизни:</strong> побег плодоносит один раз.</p>
+</li>
+<li>
+<p><strong>Сейчас:</strong> отплодоносившие побеги — обновляем; прошлогодние побеги, которые ещё не плодоносили, сохраняем: из их почек вырастет новый плодоносящий прирост.</p>
+</li>
+</ul>
+<p><strong>Или яблоня в конце зимы:</strong></p>
+<ul>
+<li>
+<p><strong>Плодовая древесина:</strong> кольчатки, копьеца и плодушки на старой древесине.</p>
+</li>
+<li>
+<p><strong>Срок жизни:</strong> 5–15 лет при правильной обрезке.</p>
+</li>
+<li>
+<p><strong>Сейчас:</strong> будут плодоносить — сохраняем. Кольчатки с мелкими плодами постепенно заменяем молодыми.</p>
+</li>
+</ul>
+<p>Так у нас появляется <strong>конкретное правило для этого дерева</strong>, с которым можно переходить к оценке состояния и устройства кроны (<a href="#e1-sostoyanie">подробнее</a>).</p>
+</div></details><details class="acc" id="e1-sostoyanie"><summary><h3>Шаг 3. Какое у него состояние и устройство кроны?</h3></summary><div class="acc-b">
+<p>Перед обрезкой осмотрите дерево целиком. Нужно понять четыре вещи: здорово ли оно, сформирован ли скелет, не загущена ли крона и как дерево плодоносит. Разбираем их по порядку.</p>
+<h4 id="e1-zdorovo">Здорово ли дерево?</h4>
+<p>Здоровое дерево быстро отвечает на обрезку ростом — при весенней обрезке уже в этом сезоне. Больное от срезов слабеет ещё сильнее: каждая обрезка отнимает силы на заживление и привлекает вредителей и болезни.</p>
+<p>Осмотрите ствол, основные ветви и побеги. Ищите:</p>
+<ul>
+<li>
+<p>сухие и отмирающие ветви, засохшие молодые побеги и цветы;</p>
+</li>
+<li>
+<p>поломы и трещины;</p>
+</li>
+<li>
+<p>признаки гниения;</p>
+</li>
+<li>
+<p>отслоение коры;</p>
+</li>
+<li>
+<p>колонии насекомых на коре и под корой;</p>
+</li>
+<li>
+<p>следы грибковых болезней.</p>
+</li>
+</ul>
+<p><strong>Проверьте корневую шейку</strong> — место, где ствол переходит в мощные корни. Часто она оказывается заглублена: засыпана землёй или мульчей. Это тормозит развитие дерева и медленно его убивает. Как выглядит корневая шейка — в Справочнике (<a href="#t-sheyka">подробнее</a>).</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Фото</span></div><figcaption>Признаки больного дерева</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Фото</span></div><figcaption>Корневая шейка</figcaption></figure>
+
+<p><strong>Дерево больное или сильно ослаблено — сначала лечим, потом режем.</strong> Не добивайте его формирующей или омолаживающей обрезкой: ему нужны силы на заживление ран. Убираем только больные, поломанные и засохшие ветви (<a href="#e4-p1">подробнее</a>). До начала сезона дерево обрабатывают фунгицидами, потом инсектицидами — подробно об этом в курсе по защите растений. Остальную обрезку откладываем, пока дерево не восстановится.</p>
+<p><strong>Дерево в целом здорово, но где-то подгнило, треснуло или сломалось.</strong> Если проблем нет на толстых ветвях, <a href="#t-shtamb">штамбе</a> и <a href="#t-provodnik">центральном проводнике</a> — жить будет. Делаем санитарную обрезку и переходим к остальной (<a href="#e4-p1">подробнее</a>).</p>
+<h4 id="e1-skelet">Сформирован ли скелет?</h4>
+<p>Скелет ещё формируется, если:</p>
+<ul>
+<li>
+<p>основных ветвей мало и/или они тонкие;</p>
+</li>
+<li>
+<p>несколько ветвей конкурируют друг с другом или с <a href="#t-provodnik">центральным проводником</a>;</p>
+</li>
+<li>
+<p>ветви отходят от ствола под слишком острым углом, поэтому в будущем могут не выдержать нагрузку;</p>
+</li>
+<li>
+<p>ещё не понятно, какие ветви должны стать основными, а какие лучше убрать или подчинить — укоротить, чтобы они не мешали росту основных.</p>
+</li>
+</ul>
+<p><strong>Как понять, что основные ветви уже выбраны?</strong> Посмотрите на дерево целиком: основные ветви должны быть равномерно распределены по стволу и пространству кроны, не мешать друг другу и не конкурировать за роль главной ветви. Если несколько ветвей претендуют на одно место или одна явно мешает другой, скелет ещё нужно формировать (<a href="#e4-p3">подробнее</a>).</p>
+<p><strong>Скелет сформирован, когда основных ветвей достаточно, чтобы равномерно распределить крону и нагрузку, но не настолько много, чтобы они конкурировали, пересекались и загущали дерево.</strong></p>
+<figure class="pic "><a href="skelet-shema.jpg" target="_blank" rel="noopener"><img src="skelet-shema.jpg" alt="Слева скелет не сформирован, справа — сформирован" loading="lazy"></a><figcaption>Слева скелет не сформирован, справа — сформирован · нажмите, чтобы открыть крупно</figcaption></figure>
+
+<h4 id="e1-krona">Не загущена ли крона?</h4>
+<p>Смотрите не на отдельную ветку, а на всю крону.</p>
+<p>Крона загущена, если ветвей слишком много для её объёма: они пересекаются, трутся друг о друга, растут внутрь, собираются в плотные группы или образуют много вертикальных побегов — <a href="#t-volchki">волчков</a>. В результате внутри кроны становится мало света и воздуха.</p>
+<p>Нам не нужна просто «пустая» крона. Цель — чтобы основные ветви и плодовые зоны были распределены равномерно, между ними оставалось свободное пространство, а внутри кроны не было лишних пересечений и плотных скоплений ветвей.</p>
+<p>Если крона загущена, прореживаем её, сохраняя сформированный скелет и продуктивную плодовую древесину (<a href="#e4-p4">подробнее</a>).</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Анимация</span></div><figcaption>От загущённой кроны к прозрачной</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Фото</span></div><figcaption>Загущённая крона</figcaption></figure>
+
+<h4 id="e1-plodonoshenie">Как дерево плодоносит?</h4>
+<p>Посмотрите на количество и размер плодов, регулярность урожая и на то, где именно формируются плоды.</p>
+<p>Если дерево хорошо и регулярно плодоносит, не вырезаем без необходимости продуктивную плодовую древесину. Где она находится, мы определили в Шаге 2 (<a href="#e1-plodovaya">подробнее</a>).</p>
+<p>Если плодоношение слабое, нерегулярное или плоды мельчают, причины могут быть разными. Не обязательно дело в возрасте: так может плодоносить и старое дерево, и молодое, которое неправильно формировали или за которым плохо ухаживали. Определите, есть ли у вашего дерева:</p>
+<ul>
+<li>
+<p>загущенная крона;</p>
+</li>
+<li>
+<p>избыток/недостаток вегетативного роста;</p>
+</li>
+<li>
+<p>старая или истощённая плодовая древесина;</p>
+</li>
+<li>
+<p>неправильно/недостаточно сформированная крона молодого дерева;</p>
+</li>
+<li>
+<p>перегрузка урожаем: ветви гнутся, плоды мелкие.</p>
+</li>
+</ul>
+<p>Если плодоношения пока нет, сначала обязательно проверяем уровень корневой шейки при посадке, а потом смотрим, сформирован ли скелет и правильно ли он развивается. Обрезкой создаём основу для будущего плодоношения.</p>
+</div></details><details class="acc" id="e1-itog"><summary><h3>Итог этапа 1</h3></summary><div class="acc-b">
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th style="text-align: left;">Что проверяем</th>
+<th style="text-align: left;">Что увидели</th>
+<th style="text-align: left;">Что это меняет в обрезке</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Здоровье</strong></td>
+<td style="text-align: left;">здорово / ослаблено / есть болезни или повреждения / заглублена корневая шейка</td>
+<td style="text-align: left;">можно ли переходить к обычной обрезке или сначала нужны лечение и санитарная обрезка</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Скелет</strong></td>
+<td style="text-align: left;">формируется / сформирован</td>
+<td style="text-align: left;">формировать каркас или поддерживать его</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Крона</strong></td>
+<td style="text-align: left;">не загущена / загущена, указать где</td>
+<td style="text-align: left;">сохранять или прореживать</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Плодоношение</strong></td>
+<td style="text-align: left;">хорошее / слабое / нерегулярное / плоды мельчают / перегружено / пока нет</td>
+<td style="text-align: left;">сохранять продуктивную древесину или определить, что можно скорректировать обрезкой</td>
+</tr>
+</tbody>
+</table></div>
+<div class="ck" data-ck="1"><div class="ck-head"><b>Итоги этапа 1. Осмотр</b><span>Заполните для своего дерева — всё сохраняется в этом браузере и собирается в карту дерева.</span></div><div class="tree-bar"><label>Дерево <select class="tree-sel" aria-label="Выберите дерево"></select></label><button type="button" class="tree-add">+ Добавить дерево</button></div><div class="ck-top"><label class="txt"><span>Дерево</span><input type="text" name="tree"></label><label class="txt"><span>Дата</span><input type="text" name="date"></label></div><div class="ck-body"><p class="sub">Растение</p><label class="txt"><span>Вид</span><input type="text" name="s1_species"></label><label class="txt"><span>Сорт, если известен</span><input type="text" name="s1_cultivar"></label><p class="sub">Плодовая древесина</p><label class="txt"><span>Где именно формируется урожай</span><textarea name="s1_where" rows="2"></textarea></label><label class="txt"><span>Сколько лет она обычно остаётся продуктивной</span><input type="text" name="s1_life"></label><label class="row"><input type="checkbox" name="s1_now_bearing"><span>Сейчас плодоносит</span></label><label class="row"><input type="checkbox" name="s1_now_will"><span>Будет плодоносить</span></label><label class="row"><input type="checkbox" name="s1_now_done"><span>Уже отплодоносила</span></label><p class="sub">Здоровье</p><label class="row"><input type="checkbox" name="s1_h_ok"><span>Здорово</span></label><label class="row"><input type="checkbox" name="s1_h_weak"><span>Ослаблено</span></label><label class="row"><input type="checkbox" name="s1_h_sick"><span>Есть болезни или повреждения</span></label><label class="row"><input type="checkbox" name="s1_h_neck"><span>Заглублена корневая шейка</span></label><p class="note"><b>Что это меняет:</b> можно ли переходить к обычной обрезке или сначала нужны лечение и санитарная обрезка.</p><p class="sub">Скелет</p><label class="row"><input type="checkbox" name="s1_sk_forming"><span>Формируется</span></label><label class="row"><input type="checkbox" name="s1_sk_done"><span>Сформирован</span></label><p class="note"><b>Что это меняет:</b> формировать каркас или поддерживать его.</p><p class="sub">Крона</p><label class="row"><input type="checkbox" name="s1_cr_ok"><span>Не загущена</span></label><label class="row"><input type="checkbox" name="s1_cr_dense"><span>Загущена</span></label><label class="txt"><span>Где загущена</span><input type="text" name="s1_cr_where"></label><p class="note"><b>Что это меняет:</b> сохранять или прореживать.</p><p class="sub">Плодоношение</p><label class="row"><input type="checkbox" name="s1_f_good"><span>Хорошее</span></label><label class="row"><input type="checkbox" name="s1_f_weak"><span>Слабое</span></label><label class="row"><input type="checkbox" name="s1_f_irreg"><span>Нерегулярное</span></label><label class="row"><input type="checkbox" name="s1_f_small"><span>Плоды мельчают</span></label><label class="row"><input type="checkbox" name="s1_f_over"><span>Перегружено</span></label><label class="row"><input type="checkbox" name="s1_f_none"><span>Пока нет</span></label><p class="note"><b>Что это меняет:</b> сохранять продуктивную древесину или определить, что можно скорректировать обрезкой.</p></div><div class="ck-adv" data-adv="1" aria-live="polite"></div><div class="ck-foot"><a class="ck-map" href="#karta">Открыть карту дерева →</a><button type="button" class="ck-reset">Очистить этот этап</button></div></div>
+
+</div></details><div class="sec-nav"><span class="sp"></span><a class="prev" href="#algoritm">← Алгоритм</a><a class="next" href="#etap2">Этап 2. Задача →</a></div></section>
+<section class="sec" id="s-etap2" data-id="etap2" aria-labelledby="etap2"><h2 id="etap2">Этап 2. Определяем, какую задачу решаем</h2>
+<p>После осмотра сформулируйте, <strong>что должно измениться после обрезки</strong>. Ориентируйтесь на то, что вы увидели в Этапе 1. В последнем столбце — какой проход Этап 4 решает эту задачу.</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th style="text-align: left;">Что увидели</th>
+<th style="text-align: left;">Задача обрезки</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Скелет ещё формируется: основных ветвей недостаточно, они конкурируют или расположены неудачно</td>
+<td style="text-align: left;"><strong>Сформировать скелет</strong> — выбрать основные ветви и подчинить им остальные</td>
+</tr>
+<tr>
+<td style="text-align: left;">Скелет сформирован, но отдельные ветви нарушают форму кроны или слишком разрослись</td>
+<td style="text-align: left;"><strong>Поддержать форму и размер кроны</strong> — соподчинить и обрезать на перевод выбивающиеся ветви или побеги</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ветвей слишком много, они пересекаются, растут внутрь, образуют плотные участки</td>
+<td style="text-align: left;"><strong>Проредить крону</strong> — освободить пространство, свет и воздух</td>
+</tr>
+<tr>
+<td style="text-align: left;">Плодовая древесина стареет или уже не обеспечивает нормального плодоношения</td>
+<td style="text-align: left;"><strong>Обновить плодовую древесину</strong> — сохранить продуктивную, постепенно заменить стареющую стимулирующей обрезкой</td>
+</tr>
+<tr>
+<td style="text-align: left;">Дерево даёт слишком много сильных вертикальных побегов</td>
+<td style="text-align: left;"><strong>Скорректировать рост</strong> — проредить <a href="#t-volchki">волчки</a>, перевести часть из них на формирование плодовой древесины</td>
+</tr>
+<tr>
+<td style="text-align: left;">Рост ослаб: приросты короткие, новых побегов мало</td>
+<td style="text-align: left;"><strong>Скорректировать рост</strong> — пробудить спящие почки более глубокими срезами</td>
+</tr>
+<tr>
+<td style="text-align: left;">Дерево стало слишком высоким или широким для участка</td>
+<td style="text-align: left;"><strong>Ограничить размер</strong> — перевести рост на более низкие подходящие ветви</td>
+</tr>
+<tr>
+<td style="text-align: left;">Отдельные части кроны стареют, плодоношение смещается на периферию</td>
+<td style="text-align: left;"><strong>Омолодить</strong> — перевести рост на расположенные ближе к проводнику ветви</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ветви гнутся под урожаем, плоды мелкие</td>
+<td style="text-align: left;"><strong>Нормировать урожай</strong> — это не обрезка: снимаем часть будущего урожая</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Нормирование</strong> — доведение количества завязей или уже растущих плодов до нормы: лишнее удаляем после цветения или на этапе созревания плода. Ветви становится легче, а силы, которые шли на 100 яблок, достаются 50: плодов будет меньше, и общий вес урожая тоже, но качество урожая станет выше.</p>
+<p>Одно дерево может требовать сразу нескольких действий. <strong>Важно:</strong> не нужно пытаться решить все проблемы одной обрезкой. Сначала определите главную задачу, затем выбирайте ветви и срезы, которые помогут её решить. Санитарная обрезка нужна всегда и делается первой.</p>
+<div class="acc-tools"><button type="button" class="tgl" data-open="1">Развернуть всё</button></div><details class="acc" id="e2-itog"><summary><h3>Итог этапа 2</h3></summary><div class="acc-b">
+<div class="ck" data-ck="2"><div class="ck-head"><b>Итоги этапа 2. Задача</b><span>Заполните для своего дерева — всё сохраняется в этом браузере и собирается в карту дерева.</span></div><div class="tree-bar"><label>Дерево <select class="tree-sel" aria-label="Выберите дерево"></select></label><button type="button" class="tree-add">+ Добавить дерево</button></div><div class="ck-body"><p class="hint">Отметьте задачи, которые нужно решить. Санитарная обрезка нужна всегда и делается первой.</p><label class="row"><input type="checkbox" name="s2_skeleton"><span>Сформировать скелет</span></label><label class="row"><input type="checkbox" name="s2_shape"><span>Поддержать форму и размер кроны</span></label><label class="row"><input type="checkbox" name="s2_thin"><span>Проредить крону</span></label><label class="row"><input type="checkbox" name="s2_renew"><span>Обновить плодовую древесину</span></label><label class="row"><input type="checkbox" name="s2_growth"><span>Скорректировать рост</span></label><label class="row"><input type="checkbox" name="s2_size"><span>Ограничить размер</span></label><label class="row"><input type="checkbox" name="s2_rejuv"><span>Омолодить</span></label><label class="row"><input type="checkbox" name="s2_norm"><span>Нормировать урожай — это не обрезка</span></label><p class="sub">Главная задача</p><label class="txt"><span>Что хочу изменить</span><textarea name="s2_what" rows="2"></textarea></label><label class="txt"><span>Зачем</span><textarea name="s2_why" rows="2"></textarea></label><p class="note">Не знаете, чего хотите от дерева? Цель по умолчанию для домашнего сада — никаких больных элементов в кроне и прозрачная крона, в которую свободно проникают свет и воздух.</p></div><div class="ck-adv" data-adv="2" aria-live="polite"></div><div class="ck-foot"><a class="ck-map" href="#karta">Открыть карту дерева →</a><button type="button" class="ck-reset">Очистить этот этап</button></div></div>
+
+</div></details><div class="sec-nav"><span class="sp"></span><a class="prev" href="#etap1">← Этап 1. Осмотр</a><a class="next" href="#etap3">Этап 3. Время →</a></div></section>
+<section class="sec" id="s-etap3" data-id="etap3" aria-labelledby="etap3"><h2 id="etap3">Этап 3. Выбираем время обрезки</h2>
+<p><strong>Задача:</strong> определить, можно ли проводить нужную обрезку сейчас или её лучше перенести.</p>
+<p>Время обрезки зависит не только от месяца. Сначала смотрим на <strong>фазу жизненного цикла дерева</strong>, затем — на культуру и цель обрезки.</p>
+<p><strong>Базовые правила</strong></p>
+<ul>
+<li>
+<p><strong>Основную обрезку</strong> большинства плодовых проводят в период покоя — после окончания <a href="#t-vegetaciya">вегетации</a> и до начала нового роста. <strong>Исключение — косточковые</strong> (персик, нектарин, слива, алыча, черешня, вишня): их не режут поздней осенью и зимой. Через свежие срезы в холодную сырую погоду заходят грибковые болезни, например млечный блеск. Их режем в конце зимы — весной до пробуждения почек, взрослые деревья можно летом.</p>
+</li>
+<li>
+<p><strong>Весной</strong> режем до пробуждения почек. Как только почки начали раскрываться, основную обрезку не проводим.</p>
+</li>
+<li>
+<p><strong>Летом</strong> обрезают мягче: в основном прореживают крону и удаляют лишние молодые побеги и завязи плодов.</p>
+</li>
+<li>
+<p><strong>Осенью</strong> листопадные режем не сразу после листопада, а хотя бы через 2 недели; в тёплом климате — через месяц. Осеннее окно подходит не всем культурам — смотрите таблицу ниже.</p>
+</li>
+<li>
+<p><strong>Вечнозелёные</strong> (лимон, апельсин, мандарин, олива, мушмула) ориентируются не на почки, а на урожай: основная обрезка — через несколько недель после сбора урожая.</p>
+</li>
+<li>
+<p><strong>Санитарную обрезку</strong> — сухие, больные и сломанные ветви — проводят независимо от сезона.</p>
+</li>
+<li>
+<p>Всегда учитываем <strong>погоду</strong>: не режем в дождь, сильную жару или мороз. После обрезки желательно несколько сухих дней без экстремальных температур.</p>
+</li>
+</ul>
+<p><strong>Как принять решение сейчас</strong></p>
+<ol>
+<li>
+<p><strong>Определяю текущую фазу дерева.</strong></p>
+<ul>
+<li>
+<p>Почки спят → возможна основная обрезка, если это подходящее окно для культуры.</p>
+</li>
+<li>
+<p>Почки начали раскрываться → основную обрезку уже не проводим.</p>
+</li>
+<li>
+<p>Дерево активно растёт → при необходимости делаем летнее прореживание.</p>
+</li>
+<li>
+<p>Рост закончился → проверяем, подходит ли для этой культуры осенняя обрезка.</p>
+</li>
+<li>
+<p>Вечнозелёное дерево → смотрим, собран ли урожай.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Сверяюсь с культурой</strong> по таблице ниже: когда её резать и что важно учесть по срокам.</p>
+</li>
+<li>
+<p><strong>Учитываю цель обрезки.</strong> Сформировать скелет или серьёзно изменить крону → нужна основная обрезка в подходящее окно. Убрать загущение → в период активного роста можно ограничиться прореживанием. Убрать сухие, больные или сломанные ветви → санитарная обрезка в любое время.</p>
+</li>
+<li>
+<p><strong>Проверяю погоду.</strong> Выбираю сухой день без сильной жары, дождя и мороза.</p>
+</li>
+</ol>
+<p><strong>Итог:</strong> принимаю одно из трёх решений — <strong>режу сейчас / делаю только лёгкое прореживание / жду следующего подходящего окна</strong>.</p>
+<div class="acc-tools"><button type="button" class="tgl" data-open="1">Развернуть всё</button></div><details class="acc" id="e3-kultury"><summary><h3>Когда резать разные культуры</h3></summary><div class="acc-b">
+<p><a class="chip dl" href="kultury-A4.pdf" data-file="kultury" data-title="Культуры: где урожай и когда резать"><span class="ic" aria-hidden="true"></span><span><b>Скачать PDF: Культуры: где урожай и когда резать</b><small>12 культур, два климата · формат подстроится под ваше устройство</small></span></a></p>
+<p>Где у каждой культуры урожай и что при обрезке беречь — в таблице Шага 2 (<a href="#e1-plodovaya">подробнее</a>). Здесь — только сроки.</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th style="text-align: left;">Культура</th>
+<th style="text-align: left;">Средняя полоса</th>
+<th style="text-align: left;">Мягкий климат / субтропики</th>
+<th style="text-align: left;">Важно по срокам</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Яблоня</strong></td>
+<td style="text-align: left;">Март, до пробуждения почек</td>
+<td style="text-align: left;">Февраль, до пробуждения почек, или осенью после листопада</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Груша</strong></td>
+<td style="text-align: left;">Март, до пробуждения почек</td>
+<td style="text-align: left;">Февраль, до пробуждения почек, или осенью после листопада</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Айва</strong></td>
+<td style="text-align: left;">Март, до пробуждения почек</td>
+<td style="text-align: left;">Февраль, до пробуждения почек, или осенью после листопада</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Персик, нектарин</strong></td>
+<td style="text-align: left;">Март, до пробуждения почек</td>
+<td style="text-align: left;">Февраль, до пробуждения почек</td>
+<td style="text-align: left;">Поздней осенью и зимой не режем</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Абрикос</strong></td>
+<td style="text-align: left;">Март, до пробуждения почек; взрослые деревья можно летом</td>
+<td style="text-align: left;">Февраль, до пробуждения почек; взрослые деревья можно летом после сбора урожая</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Слива, алыча, черешня</strong></td>
+<td style="text-align: left;">Март, до пробуждения почек; взрослые деревья можно летом</td>
+<td style="text-align: left;">Февраль, до пробуждения почек; взрослые деревья можно летом после сбора урожая</td>
+<td style="text-align: left;">Поздней осенью и зимой не режем</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Вишня</strong></td>
+<td style="text-align: left;">Март, до пробуждения почек</td>
+<td style="text-align: left;">Февраль, до пробуждения почек; взрослые деревья можно летом после сбора урожая</td>
+<td style="text-align: left;">Поздней осенью и зимой не режем</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Апельсин, мандарин</strong></td>
+<td style="text-align: left;">В открытом грунте не растут</td>
+<td style="text-align: left;">Через неделю–месяц после сбора урожая; часто подходят «февральские окна»</td>
+<td style="text-align: left;">Перед цветением не укорачиваем концы прироста прошлого года</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Олива</strong></td>
+<td style="text-align: left;">В открытом грунте не растёт</td>
+<td style="text-align: left;">После сбора урожая, в период покоя</td>
+<td style="text-align: left;">Во время цветения не режем</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Хурма</strong></td>
+<td style="text-align: left;">В средней полосе не растёт</td>
+<td style="text-align: left;">Зимой, в покое</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Инжир</strong></td>
+<td style="text-align: left;">В открытом грунте не растёт</td>
+<td style="text-align: left;">Конец зимы, до пробуждения почек</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Гранат</strong></td>
+<td style="text-align: left;">В открытом грунте не растёт</td>
+<td style="text-align: left;">Конец зимы, до пробуждения почек</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Мушмула японская</strong></td>
+<td style="text-align: left;">В открытом грунте не растёт</td>
+<td style="text-align: left;">Примерно через 2 недели после сбора урожая, пока не заложились новые цветки</td>
+<td style="text-align: left;">—</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Важная оговорка:</strong> даты в таблице — ориентиры, а не календарная команда к действию. Если погода или фаза дерева не совпадают с ожидаемыми сроками, ориентируемся прежде всего на <strong>состояние дерева и рекомендации для конкретной культуры</strong>.</p>
+</div></details><details class="acc" id="e3-itog"><summary><h3>Итог этапа 3</h3></summary><div class="acc-b">
+<p>Фиксирую <strong>окно обрезки для конкретного дерева</strong>: когда режу — сейчас или в следующий подходящий период, и что могу делать в это время — основную обрезку, лёгкое прореживание или только санитарную.</p>
+<div class="ck" data-ck="3"><div class="ck-head"><b>Итоги этапа 3. Время</b><span>Заполните для своего дерева — всё сохраняется в этом браузере и собирается в карту дерева.</span></div><div class="tree-bar"><label>Дерево <select class="tree-sel" aria-label="Выберите дерево"></select></label><button type="button" class="tree-add">+ Добавить дерево</button></div><div class="ck-body"><p class="sub">Фаза дерева</p><label class="row"><input type="checkbox" name="s3_sleep"><span>Почки спят</span></label><label class="row"><input type="checkbox" name="s3_open"><span>Почки начали раскрываться</span></label><label class="row"><input type="checkbox" name="s3_grow"><span>Дерево активно растёт</span></label><label class="row"><input type="checkbox" name="s3_end"><span>Рост закончился</span></label><label class="row"><input type="checkbox" name="s3_ever"><span>Вечнозелёное, урожай собран</span></label><label class="txt"><span>Сроки для этой культуры по таблице</span><input type="text" name="s3_crop"></label><p class="sub">Решение</p><label class="row"><input type="checkbox" name="s3_now"><span>Сейчас — основная обрезка</span></label><label class="row"><input type="checkbox" name="s3_thin"><span>Сейчас — только лёгкое прореживание</span></label><label class="row"><input type="checkbox" name="s3_san"><span>Сейчас — только санитарная обрезка</span></label><label class="row"><input type="checkbox" name="s3_wait"><span>Жду следующего подходящего окна</span></label><label class="txt"><span>Когда режу</span><input type="text" name="s3_when"></label><label class="row"><input type="checkbox" name="s3_weather"><span>Сухой день без сильной жары, дождя и мороза</span></label></div><div class="ck-adv" data-adv="3" aria-live="polite"></div><div class="ck-foot"><a class="ck-map" href="#karta">Открыть карту дерева →</a><button type="button" class="ck-reset">Очистить этот этап</button></div></div>
+
+</div></details><div class="sec-nav"><span class="sp"></span><a class="prev" href="#etap2">← Этап 2. Задача</a><a class="next" href="#etap4">Этап 4. Какие ветви →</a></div></section>
+<section class="sec" id="s-etap4" data-id="etap4" aria-labelledby="etap4"><h2 id="etap4">Этап 4. Определяем, какие ветви будем резать</h2>
+<p>К этому моменту у нас есть три вещи: запись о плодовой древесине, таблица осмотра и главная задача обрезки. Теперь переводим их в конкретные срезы.</p>
+<p>Идём по кроне несколько раз, от крупного к мелкому. Каждый проход отвечает на один вопрос. Если вашей задаче этот проход не нужен, пропускаем его.</p>
+<div class="acc-tools"><button type="button" class="tgl" data-open="1">Развернуть всё</button></div><details class="acc" id="e4-p1"><summary><h3>Проход 1. Убираем сухое, больное и сломанное</h3></summary><div class="acc-b">
+<p>Делаем всегда и первым.</p>
+<ul>
+<li>
+<p>Засохшие ветви удаляем полностью, на кольцо.</p>
+</li>
+<li>
+<p>Ветви с гниением срезаем до живой незаражённой ткани. Потом отступаем ещё 10–15 см и режем на нижнюю внешнюю почку, чтобы новый побег рос наружу.</p>
+</li>
+<li>
+<p>При бактериальном ожоге — ветви, листья и цветки чернеют, будто обожжённые, — отступаем больше: на 20–30 см ниже видимого поражения. Инструмент дезинфицируем после каждого среза.</p>
+</li>
+<li>
+<p>Поломанные ветви режем до ближайшей нижней внешней почки.</p>
+</li>
+</ul>
+<p>Если при осмотре дерево было ослаблено или больно, на этом останавливаемся (<a href="#e1-zdorovo">подробнее</a>).</p>
+<p><em>Зачем первым:</em> через сухие и больные ветви в дерево заходят болезни и вредители. Заодно освобождается место и видно, с чем работать дальше.</p>
+</div></details><details class="acc" id="e4-p2"><summary><h3>Проход 2. Отмечаем, что не трогаем</h3></summary><div class="acc-b">
+<p>Ничего не режем, только смотрим.</p>
+<ul>
+<li>
+<p><strong>Скелет:</strong> основные ветви, которые мы выбрали или уже сформировали.</p>
+</li>
+<li>
+<p><strong>Урожайная зона:</strong> продуктивная плодовая древесина из записи после осмотра (<a href="#e1-plodovaya">подробнее</a>). Например, <a href="#t-kolchatki">кольчатки</a> и <a href="#t-plodushki">плодушки</a> у яблони, <a href="#t-buket">букетные веточки</a> у сливы, прирост прошлого года у персика и оливы.</p>
+</li>
+<li>
+<p><strong>Будущий урожай:</strong> молодые побеги, на которых в следующем сезоне будут цветы. Например, двухлетние участки с цветочными почками у яблони или молодые вертикальные побеги у мандарина.</p>
+</li>
+</ul>
+<p><em>Зачем:</em> дальше каждое решение сверяем с этой «картой», чтобы случайно не срезать скелет или урожай.</p>
+</div></details><details class="acc" id="e4-p3"><summary><h3>Проход 3. Скелет: убираем конкурентов</h3></summary><div class="acc-b">
+<p>Нужен, если задача — сформировать скелет или исправить каркас дерева, которое в первые годы не обрезали.</p>
+<ul>
+<li>
+<p>Из ветвей, которые претендуют на одно место, оставляем одну, остальные удаляем или подчиняем — укорачиваем, чтобы они росли слабее.</p>
+</li>
+<li>
+<p>Убираем ветви, которые конкурируют с <a href="#t-provodnik">центральным проводником</a>. У <a href="#t-chasha">чаши</a> проводника нет, ориентируемся на воображаемую вертикаль в центре (<a href="#t-chasha">подробнее</a>).</p>
+</li>
+<li>
+<p>Следим, чтобы у каждой основной ветви было своё «личное пространство»: обычно 2–4 ветви на <a href="#t-yarus">ярусе</a>, крона равномерна со всех сторон.</p>
+</li>
+<li>
+<p>У молодого дерева укорачиваем побеги, чтобы они утолщались, а не тянулись в длину. Молодое дерево режем смело, не жалея — даже ценой раннего урожая.</p>
+</li>
+</ul>
+</div></details><details class="acc" id="e4-p4"><summary><h3>Проход 4. Прореживание</h3></summary><div class="acc-b">
+<p>Нужен, если крона загущена или дерево даёт слишком много сильных вертикальных побегов.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Схема</span></div><figcaption>Какие волчки оставить</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Фото</span></div><figcaption>Волчки</figcaption></figure>
+
+<ul>
+<li>
+<p>Строго вертикальные волчки из верхней точки ветви убираем целиком (<a href="#t-volchki">подробнее</a>).</p>
+</li>
+<li>
+<p>Остальные волчки не вырезаем подряд: побеги кормят и ветвь, без них она останется тонкой. Из пучка оставляем те, что отклоняются наружу, и не самые мощные, а потоньше. Расстояние между оставленными — 15–20 см. Сильно их не укорачиваем: чем сильнее укоротим, тем мощнее прирост.</p>
+</li>
+<li>
+<p>Убираем ветви, которые пересекаются, трутся друг о друга или растут внутрь кроны.</p>
+</li>
+<li>
+<p>Лишние молодые побеги, пока они мягкие, можно выломать.</p>
+</li>
+<li>
+<p>Держим баланс: примерно поровну плодовой и <a href="#t-listovaya">листовой древесины</a>.</p>
+</li>
+</ul>
+</div></details><details class="acc" id="e4-p5"><summary><h3>Проход 5. Размер и форма</h3></summary><div class="acc-b">
+<p>Нужен, если задача — ограничить размер или поддержать форму.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Анимация</span></div><figcaption>Понижающая обрезка</figcaption></figure>
+
+<ul>
+<li>
+<p>Чтобы направить рост, режем на перевод: над почкой, которая смотрит в нужную сторону (<a href="#e5-s2">подробнее</a>).</p>
+</li>
+<li>
+<p>Чтобы дерево стало ниже, режем ветви в центре кроны, чтобы новые побеги пошли на 1–2 <a href="#t-yarus">яруса</a> ниже.</p>
+</li>
+<li>
+<p>Чтобы крона стала компактнее, постепенно укорачиваем боковые ветви. Весь молодой прирост сразу не срезаем — пропустим плодоношение.</p>
+</li>
+<li>
+<p>Из двух ветвей в одном пространстве оставляем более молодую — это срез на замещение.</p>
+</li>
+</ul>
+</div></details><details class="acc" id="e4-p6"><summary><h3>Проход 6. Обновляем плодовую древесину</h3></summary><div class="acc-b">
+<p>Нужен, если задача — обновить плодовую древесину. Правило зависит от типа плодоношения (<a href="#e1-plodovaya">подробнее</a>).</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th style="text-align: left;">Где урожай</th>
+<th style="text-align: left;">Что режем</th>
+<th style="text-align: left;">Что не режем</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">На старой плодовой древесине (яблоня, груша)</td>
+<td style="text-align: left;">Укорачиваем концы прироста. <a href="#t-kolchatki">Кольчатки</a> с мелкими плодами режем глубже, к основанию, и не все сразу</td>
+<td style="text-align: left;">Продуктивные кольчатки и <a href="#t-plodushki">плодушки</a>, двухлетние участки с цветочными почками</td>
+</tr>
+<tr>
+<td style="text-align: left;">На приросте прошлого года (персик, нектарин, олива)</td>
+<td style="text-align: left;">После урожая — отплодоносившую древесину</td>
+<td style="text-align: left;">Прирост прошлого года до плодоношения</td>
+</tr>
+<tr>
+<td style="text-align: left;">На новом приросте из прошлогоднего: лимон, апельсин, мандарин</td>
+<td style="text-align: left;">Отплодоносившие побеги — до места, где растут молодые вертикальные. Самые длинные — глубоко</td>
+<td style="text-align: left;">Молодые вертикальные побеги и прошлогодний прирост перед цветением</td>
+</tr>
+<tr>
+<td style="text-align: left;">На новом приросте из прошлогоднего: айва, хурма</td>
+<td style="text-align: left;">Укорачиваем только часть прироста прошлого года</td>
+<td style="text-align: left;">Весь прошлогодний прирост сразу — из него вырастут плодоносящие побеги</td>
+</tr>
+<tr>
+<td style="text-align: left;">Несколько типов древесины (абрикос, слива, вишня, инжир, гранат)</td>
+<td style="text-align: left;">По каждому типу отдельно, по таблице Шага 2</td>
+<td style="text-align: left;"><a href="#t-buket">Букетные веточки</a>, плодушки граната и часть прироста прошлого года</td>
+</tr>
+</tbody>
+</table></div>
+<p>Для всех типов урожай чередуем: часть плодоносящих побегов оставляем, часть срезаем, чтобы выросли следующие. Если срезать всё сразу, год будет без урожая.</p>
+<figure class="anim" id="fig-ever"><div class="svgwrap stage" aria-live="polite"></div><div class="ctrl"><button type="button" class="prev" aria-label="Предыдущий кадр">←</button><span class="dots"></span><button type="button" class="next" aria-label="Следующий кадр">→</button><button type="button" class="fplay">Пауза</button></div><div class="cap"></div><div class="legend"><span><i class="sw" style="background:var(--new)"></i>побег этого года</span><span><i class="sw" style="background:var(--wood2)"></i>двухлетний побег</span><span><i class="sw" style="background:var(--wood3)"></i>скелетные ветви и штамб</span><span><i class="dot" style="background:var(--fruit)"></i>плоды</span><span><i class="sw" style="background:var(--cut)"></i>где режем</span></div><figcaption>Чаша вечнозелёного дерева: каждый год побеги сменяют друг друга.</figcaption></figure>
+<figure class="anim" id="fig-ever-heavy"><div class="svgwrap stage" aria-live="polite"></div><div class="ctrl"><button type="button" class="prev" aria-label="Предыдущий кадр">←</button><span class="dots"></span><button type="button" class="next" aria-label="Следующий кадр">→</button><button type="button" class="fplay">Пауза</button></div><div class="cap"></div><figcaption>Если вместе с отплодоносившими срезать и молодые побеги, на следующий год плодоносить будет нечему: новые побеги только вырастут, а урожай вернётся лишь через год.</figcaption></figure>
+<div class="exr"><h4>Потренируйтесь: что срезать у яблони</h4><p>Нажмите на то, что срежете или укоротите, потом «Проверить».</p><figure class="anim"><div class="svgwrap" id="exsvg" aria-label="Ветвь яблони"></div><div class="ctrl"><button type="button" id="ex-check">Проверить</button><button type="button" id="ex-reset">Сбросить</button><span class="err" id="ex-err" role="alert"></span></div><div class="res" id="ex-res"></div></figure></div>
+<div class="exr"><h4>Потренируйтесь: что срезать у мандарина</h4><p>Основной урожай собран, на одном побеге плоды ещё дозревают. Нажмите на то, что срежете, потом «Проверить».</p><figure class="anim"><div class="svgwrap" id="exsvg2" aria-label="Чаша мандарина"></div><div class="ctrl"><button type="button" id="ex2-check">Проверить</button><button type="button" id="ex2-reset">Сбросить</button><span class="err" id="ex2-err" role="alert"></span></div><div class="res" id="ex2-res"></div></figure></div>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Фото</span></div><figcaption>Цитрусовое дерево-чаша</figcaption></figure>
+
+<p>Если рост ослаб, режем глубже: чем сильнее укорачиваем побег, тем мощнее отвечает дерево.</p>
+</div></details><details class="acc" id="e4-p7"><summary><h3>Проход 7. Омоложение</h3></summary><div class="acc-b">
+<p>Нужен, если задача — омолодить дерево: новых побегов мало, урожай мельчает, плодоношение сместилось на периферию.</p>
+<p>Срезаем старые участки ветвей, чтобы проснулись спящие почки. Дерево выпустит новые побеги и снова начнёт расти и плодоносить.</p>
+<p><strong>Растягиваем на 3 года.</strong> Это самый стрессовый вид обрезки: здесь легче всего погубить дерево. Поэтому делим крону на 3 зоны и обновляем по одной в год. Так у дерева всегда остаётся часть плодовой древесины, и урожай будет каждый год.</p>
+<p><strong>Резко, за один год, — только если урожай в ближайшие годы не важен.</strong> Вместе со старыми ветвями уходит и плодовая древесина, а новая начнёт плодоносить через 2–3 года. С лимоном, апельсином и мандарином так можно. Но у резкого омоложения 2 риска:</p>
+<ul>
+<li>
+<p>на стрессе вырастет очень много молодых побегов, и крона сильно загустится;</p>
+</li>
+<li>
+<p>дерево может не справиться: корни остались прежними, а листвы мало, и её не хватит, чтобы прокормить корни. Особенно это опасно для вечнозелёных — дерево может погибнуть.</p>
+</li>
+</ul>
+<p><strong>Перед омоложением</strong> оцените состояние дерева: больное или ослабленное не омолаживаем, сначала лечение и санитарная обрезка (<a href="#e1-zdorovo">подробнее</a>). Оцените и какую долю древесины вырезаете.</p>
+<p><strong>После омоложения</strong> летом убирайте лишние молодые побеги, подкармливайте и хорошо поливайте.</p>
+</div></details><details class="acc" id="e4-p8"><summary><h3>Проход 8. Проверяем перед тем, как резать</h3></summary><div class="acc-b">
+<ol>
+<li>
+<p><strong>Объём:</strong> всё отмеченное вместе — не больше 30% кроны. Если получается больше, часть срезов переносим на следующий год. При омоложении можно срезать больше, но лучше растянуть его на 3 года (<a href="#e4-p7">подробнее</a>).</p>
+</li>
+<li>
+<p><strong>Каждый срез:</strong> задаём себе три вопроса — где у этого дерева будет урожай, будет ли эта древесина ещё плодоносить и откуда возьмётся следующий урожай, если её срезать (<a href="#e1-plodovaya">подробнее</a>).</p>
+</li>
+<li>
+<p><strong>Ответ дерева:</strong> на месте среза вырастет несколько побегов. Чем сильнее укорачиваем побег, тем мощнее будет прирост.</p>
+</li>
+</ol>
+</div></details><details class="acc" id="e4-itog"><summary><h3>Итог этапа 4</h3></summary><div class="acc-b">
+<p>Фиксируем план обрезки, чтобы не держать его в голове. Есть два способа:</p>
+<ol>
+<li>
+<p><strong>Метки на дереве.</strong> Повяжите цветные ленточки или садовый скотч на ветви, которые будете резать.</p>
+</li>
+<li>
+<p><strong>Фото с разметкой.</strong> Сфотографируйте дерево и отметьте срезы в редакторе телефона: красная черта — срез, крестик — удалить ветвь целиком, зелёный кружок — не трогать. Фото сохраните: через год по нему видно, как дерево ответило на обрезку.</p>
+</li>
+</ol>
+<p>С этим планом переходим к выбору вида среза и инструмента (<a href="#etap5">подробнее</a>).</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Фото</span></div><figcaption>План обрезки</figcaption></figure>
+
+<div class="ck" data-ck="4"><div class="ck-head"><b>Итоги этапа 4. Какие ветви резать</b><span>Заполните для своего дерева — всё сохраняется в этом браузере и собирается в карту дерева.</span></div><div class="tree-bar"><label>Дерево <select class="tree-sel" aria-label="Выберите дерево"></select></label><button type="button" class="tree-add">+ Добавить дерево</button></div><div class="ck-body"><p class="hint">Отмечайте проходы, которые сделали. Ненужные для вашей задачи пропускаем.</p><label class="row"><input type="checkbox" name="s4_p1"><span>1. Убрал сухое, больное и сломанное — всегда и первым</span></label><label class="row"><input type="checkbox" name="s4_p2"><span>2. Отметил, что не трогаю: скелет, урожайная зона, будущий урожай</span></label><label class="txt"><span>Не трогаю</span><textarea name="s4_keep" rows="2"></textarea></label><label class="row"><input type="checkbox" name="s4_p3"><span>3. Скелет: убрал конкурентов</span></label><label class="row"><input type="checkbox" name="s4_p4"><span>4. Проредил</span></label><label class="row"><input type="checkbox" name="s4_p5"><span>5. Размер и форма</span></label><label class="row"><input type="checkbox" name="s4_p6"><span>6. Обновил плодовую древесину</span></label><label class="row"><input type="checkbox" name="s4_p7"><span>7. Омоложение</span></label><label class="txt"><span>Зона омоложения в этом году</span><input type="text" name="s4_zone"></label><p class="sub">8. Проверка перед тем, как резать</p><label class="row"><input type="checkbox" name="s4_c30"><span>Всё отмеченное — не больше 30% кроны</span></label><label class="row"><input type="checkbox" name="s4_c3q"><span>Для каждого среза ответил на три вопроса</span></label><label class="row"><input type="checkbox" name="s4_cresp"><span>Представил, как ответит дерево</span></label><p class="sub">План обрезки</p><label class="row"><input type="checkbox" name="s4_tape"><span>Ленточки на ветвях</span></label><label class="row"><input type="checkbox" name="s4_photo"><span>Фото с разметкой</span></label></div><div class="ck-adv" data-adv="4" aria-live="polite"></div><div class="ck-foot"><a class="ck-map" href="#karta">Открыть карту дерева →</a><button type="button" class="ck-reset">Очистить этот этап</button></div></div>
+
+</div></details><div class="sec-nav"><span class="sp"></span><a class="prev" href="#etap3">← Этап 3. Время</a><a class="next" href="#etap5">Этап 5. Срез и инструмент →</a></div></section>
+<section class="sec" id="s-etap5" data-id="etap5" aria-labelledby="etap5"><h2 id="etap5">Этап 5. Выбираем вид среза, инструмент и технику</h2>
+<figure class="video"><div class="video-box"><span class="play" aria-hidden="true"></span><span>Видео появится здесь</span></div><figcaption>Даша показывает обрезку у живого дерева: виды среза и техника</figcaption></figure>
+
+<p>Неправильный срез вредит больше, чем его отсутствие. Поэтому у каждого среза должна быть задача, и мы её уже знаем: она отмечена в плане (<a href="#e4-itog">подробнее</a>). Теперь для каждого отмеченного среза выбираем вид, инструмент и технику, а после обрезки защищаем срезы.</p>
+<div class="acc-tools"><button type="button" class="tgl" data-open="1">Развернуть всё</button></div><details class="acc" id="e5-s1"><summary><h3>Шаг 1. Готовим инструменты</h3></summary><div class="acc-b">
+<ul>
+<li>
+<p><strong>Секатор</strong> — удобный, по размеру руки. Частая ошибка — взять слишком большой.</p>
+</li>
+<li>
+<p><strong>Сучкорез</strong> — двуручный секатор для ветвей толщиной примерно от 2,5–3 до 4 см, точнее зависит от модели.</p>
+</li>
+<li>
+<p><strong>Садовая пила</strong>, не самая большая, — для ветвей толще, чем берёт сучкорез.</p>
+</li>
+<li>
+<p><strong>Средство для дезинфекции:</strong> спирт, хлоргексидин, перекись водорода или йодсодержащий антисептик. Удобнее всего налить его в небольшой флакон с пульверизатором.</p>
+</li>
+<li>
+<p><strong>Наждачка или мелкозернистый точильный камень</strong>, чтобы регулярно затачивать инструмент.</p>
+</li>
+<li>
+<p><strong>Масло для смазки механизмов:</strong> лучше всего масло для швейных машин, можно WD-40.</p>
+</li>
+<li>
+<p><strong>Опрыскиватель</strong>, чтобы после обрезки обработать дерево защитными препаратами.</p>
+</li>
+<li>
+<p><strong>Тряпочки и аптечка</strong> на случай, если порежетесь.</p>
+</li>
+</ul>
+<p>Перед началом работы инструмент нужно наточить и продезинфицировать.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Фото</span></div><figcaption>Инструменты</figcaption></figure>
+
+</div></details><details class="acc" id="e5-s2"><summary><h3>Шаг 2. Выбираем вид среза</h3></summary><div class="acc-b">
+<figure class="ph"><div class="ph-box"><span class="ph-k">Схема</span></div><figcaption>Виды среза</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Схема</span></div><figcaption>Срез на перевод и на замещение</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Фото</span></div><figcaption>Срезы</figcaption></figure>
+
+<p>Для каждой отмеченной ветви смотрим, зачем мы её режем:</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th style="text-align: left;">Чего хотим</th>
+<th style="text-align: left;">Вид среза</th>
+<th style="text-align: left;">Как</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Ветвь на этом месте больше не нужна: сухая, лишняя, <a href="#t-volchki">волчок</a>, конкурент</td>
+<td style="text-align: left;">На кольцо</td>
+<td style="text-align: left;">Режем по кольцевому наплыву у основания ветви, пенёк не оставляем</td>
+</tr>
+<tr>
+<td style="text-align: left;">На этом месте нужна новая плодовая древесина или надо заполнить пустоту в кроне</td>
+<td style="text-align: left;">На сучок (на пенёк)</td>
+<td style="text-align: left;">Оставляем пенёк с почками, обычно 15–20 см</td>
+</tr>
+<tr>
+<td style="text-align: left;">Укоротить побег, чтобы новый рост пошёл наружу</td>
+<td style="text-align: left;">На почку</td>
+<td style="text-align: left;">Режем над нижней внешней почкой</td>
+</tr>
+<tr>
+<td style="text-align: left;">Направить рост ветви в нужную сторону</td>
+<td style="text-align: left;">На перевод</td>
+<td style="text-align: left;">Укорачиваем над почкой на нужной высоте, которая смотрит в нужную сторону</td>
+</tr>
+<tr>
+<td style="text-align: left;">Две ветви в одном пространстве, оставить одну</td>
+<td style="text-align: left;">На замещение</td>
+<td style="text-align: left;">Срезаем старшую, молодая занимает её место</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ветвь с гнилью</td>
+<td style="text-align: left;">Санитарный</td>
+<td style="text-align: left;">До живой ткани плюс 10–15 см, на нижнюю внешнюю почку</td>
+</tr>
+<tr>
+<td style="text-align: left;">Ветвь с бактериальным ожогом</td>
+<td style="text-align: left;">Санитарный</td>
+<td style="text-align: left;">На 20–30 см ниже видимого поражения, инструмент дезинфицируем после каждого среза</td>
+</tr>
+<tr>
+<td style="text-align: left;">Сломанная ветвь</td>
+<td style="text-align: left;">Санитарный</td>
+<td style="text-align: left;">До ближайшей нижней внешней почки</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>На кольцо.</strong> Частая ошибка — отпилить ветвь не до конца и оставить пенёк-огрызок. Правильный угол Даша показывает на видео.</p>
+<p><strong>На сучок.</strong> Побеги вырастут из сучка в заданном месте, и их проще контролировать: выламываем, пока молодые. Если срез повредится, пенёк не даст болезни или вредителю легко проникнуть вглубь ветви.</p>
+<ul>
+<li>
+<p>В умеренном, не слишком влажном климате, например в средней полосе России, весной такой срез можно делать специально.</p>
+</li>
+<li>
+<p>Во влажном субтропическом климате за такими срезами нужно внимательно следить: выше риск гнили и болезней.</p>
+</li>
+</ul>
+<p>Какой длины оставлять сучок:</p>
+<ul>
+<li>
+<p>универсально около 15–20 см; если за зиму с ним что-то случилось, весной подкорректируйте;</p>
+</li>
+<li>
+<p>толстая ветвь — чуть длиннее, тонкая — чуть короче;</p>
+</li>
+<li>
+<p>чтобы замена выросла быстрее и сильнее, — короче, 7–10 см; если не к спеху — 15–20 см.</p>
+</li>
+</ul>
+<p><strong>На перевод и на замещение.</strong> При срезе на перевод выбираем почку, куда пойдёт рост. При срезе на замещение выбираем, что убрать: срезаем часть ветви, а не побег.</p>
+</div></details><details class="acc" id="e5-s3"><summary><h3>Шаг 3. Выбираем инструмент по толщине ветви</h3></summary><div class="acc-b">
+<ul>
+<li>
+<p>Тонкие побеги и ветви режем секатором.</p>
+</li>
+<li>
+<p>Ветви примерно от 2,5–3 до 4 см — сучкорезом.</p>
+</li>
+<li>
+<p>Ветви толще — садовой пилой.</p>
+</li>
+</ul>
+</div></details><details class="acc" id="e5-s4"><summary><h3>Шаг 4. Представляем, как дерево ответит</h3></summary><div class="acc-b">
+<p>Прежде чем резать, проверьте, нужен ли вам такой результат:</p>
+<ul>
+<li>
+<p>Один срез — несколько новых побегов. Срезали один — получили два и больше.</p>
+</li>
+<li>
+<p>Новый побег скорее всего вырастет из ближайшей к срезу почки. Поэтому режем на внешнюю почку, чтобы побег рос наружу.</p>
+</li>
+<li>
+<p>Чем сильнее укорачиваем побег, тем мощнее прирост и ветвление. Чем меньше укорачиваем, тем спокойнее рост.</p>
+</li>
+<li>
+<p>Молодой побег, укороченный во время <a href="#t-vegetaciya">вегетации</a>, мощно ветвится: просыпаются сразу несколько почек ниже среза.</p>
+</li>
+<li>
+<p>Сильная или запоздалая обрезка даёт много побегов на стрессе, и летом понадобится прореживание.</p>
+</li>
+</ul>
+</div></details><details class="acc" id="e5-s5"><summary><h3>Шаг 5. Режем</h3></summary><div class="acc-b">
+<p>Идём по плану и снимаем ленточки с ветвей по мере того, как их срезаем (<a href="#e4-itog">подробнее</a>).</p>
+</div></details><details class="acc" id="e5-s6"><summary><h3>Шаг 6. Обрабатываем срезы</h3></summary><div class="acc-b">
+<ol>
+<li>
+<p>После весенней или осенней обрезки опрыскиваем всю крону фунгицидом, лучше медьсодержащим. Это защита всех срезов, больших и маленьких. Опрыскиваем, пока дерево ещё сонное.</p>
+</li>
+<li>
+<p>Срезы меньше крупной монеты, примерно до 2 см, отдельно не замазываем: дерево само быстро их затянет.</p>
+</li>
+<li>
+<p>Срезы от 2 см дополнительно защищаем. Есть три варианта:</p>
+<ul>
+<li>
+<p>густой клей ПВА даёт плёнку, которая защищает и от пересыхания, и от намокания. Подходит для весенней обрезки, когда заморозков уже не будет: на морозе плёнка трескается;</p>
+</li>
+<li>
+<p>«РанНет» — чёрная паста с фунгицидом. Наносим кисточкой на спил, стараясь не задеть внешние ткани, чтобы их не прижечь. Продаётся только в России;</p>
+</li>
+<li>
+<p>водоэмульсионная краска хорошо закрывает спилы и не содержит лишней химии. При желании её можно смыть и подобрать оттенок под цвет коры.</p>
+</li>
+</ul>
+</li>
+<li>
+<p>Летом срезы замазываем фунгицидами.</p>
+</li>
+</ol>
+<p>Чем нельзя обрабатывать срезы:</p>
+<ul>
+<li>
+<p>садовый вар: его используют только для прививок, предварительно растопив;</p>
+</li>
+<li>
+<p>побелка: известь разъедает древесину и прижигает повреждённые ткани.</p>
+</li>
+</ul>
+</div></details><details class="acc" id="e5-s7"><summary><h3>Шаг 7. После работы</h3></summary><div class="acc-b">
+<ul>
+<li>
+<p>Перед каждым новым деревом дезинфицируем инструмент, иначе болезни переходят с дерева на дерево.</p>
+</li>
+<li>
+<p>В конце работы инструмент чистим, смазываем механизмы и регулярно затачиваем.</p>
+</li>
+</ul>
+<div class="ck" data-ck="5"><div class="ck-head"><b>Итоги этапа 5. Срез, инструмент и техника</b><span>Заполните для своего дерева — всё сохраняется в этом браузере и собирается в карту дерева.</span></div><div class="tree-bar"><label>Дерево <select class="tree-sel" aria-label="Выберите дерево"></select></label><button type="button" class="tree-add">+ Добавить дерево</button></div><div class="ck-body"><label class="row"><input type="checkbox" name="s5_tools"><span>Инструмент наточен и продезинфицирован</span></label><p class="sub">Виды среза в моём плане</p><label class="row"><input type="checkbox" name="s5_ring"><span>На кольцо</span></label><label class="row"><input type="checkbox" name="s5_stub"><span>На сучок</span></label><label class="row"><input type="checkbox" name="s5_bud"><span>На почку</span></label><label class="row"><input type="checkbox" name="s5_trans"><span>На перевод</span></label><label class="row"><input type="checkbox" name="s5_repl"><span>На замещение</span></label><label class="row"><input type="checkbox" name="s5_san"><span>Санитарный</span></label><p class="sub">Работа</p><label class="row"><input type="checkbox" name="s5_resp"><span>Представил, как дерево ответит</span></label><label class="row"><input type="checkbox" name="s5_cut"><span>Обрезал по плану, ленточки сняты</span></label><label class="row"><input type="checkbox" name="s5_fung"><span>Крона опрыснута фунгицидом</span></label><label class="row"><input type="checkbox" name="s5_seal"><span>Срезы от 2 см защищены</span></label><label class="row"><input type="checkbox" name="s5_dis"><span>Перед следующим деревом инструмент продезинфицирован</span></label><label class="row"><input type="checkbox" name="s5_clean"><span>В конце работы инструмент почищен и смазан</span></label><label class="txt"><span>Заметки: как дерево ответило через год</span><textarea name="s5_notes" rows="2"></textarea></label></div><div class="ck-adv" data-adv="5" aria-live="polite"></div><div class="ck-foot"><a class="ck-map" href="#karta">Открыть карту дерева →</a><button type="button" class="ck-reset">Очистить этот этап</button></div></div>
+
+</div></details><div class="sec-nav"><span class="sp"></span><a class="prev" href="#etap4">← Этап 4. Какие ветви</a><a class="next" href="#karta">Карта дерева →</a></div></section>
+<section class="sec" id="s-karta" data-id="karta" aria-labelledby="karta"><h2 id="karta">Карта дерева — план обрезки ваших деревьев и сада</h2>
+<div class="karta" id="karta-box"><p class="k-lead">Здесь собираются итоги всех пяти этапов по каждому дереву и советы, что делать. Заведите карту на каждое дерево — получится план обрезки всего сада. Карту можно скачать в PDF.</p><div class="tree-bar"><label>Дерево <select class="tree-sel" aria-label="Выберите дерево"></select></label><button type="button" class="tree-add">+ Добавить дерево</button></div><div class="k-name"><label class="txt"><span>Название дерева</span><input type="text" class="k-tree" placeholder="Например, яблоня у калитки"></label></div><div class="k-actions"><button type="button" class="k-dl">Скачать карту дерева (PDF)</button><span class="k-msg" role="status"></span></div><div class="k-body"></div><div class="k-danger"><button type="button" class="k-del">Удалить это дерево</button><span class="k-confirm" hidden>Удалить карту без возможности восстановить? <button type="button" class="k-yes">Да, удалить</button> <button type="button" class="k-no">Отмена</button></span></div><p class="k-blank">Нужен бумажный вариант? <a class="dl" href="karta-dereva-A4.pdf" data-file="karta-dereva" data-title="Карта дерева — бланк">Скачать пустой бланк карты дерева (PDF)</a></p></div>
+
+<div class="sec-nav"><span class="sp"></span><a class="prev" href="#etap5">← Этап 5. Срез и инструмент</a><a class="next" href="#spravochnik">Справочник →</a></div></section>
+<section class="sec" id="s-spravochnik" data-id="spravochnik" aria-labelledby="spravochnik"><h2 id="spravochnik">Справочник</h2>
+<p>Здесь собраны термины, которые встречаются в тексте. Если слово в тексте — ссылка, нажмите на него, чтобы прочитать определение.</p>
+<div class="acc-tools"><button type="button" class="tgl" data-open="1">Развернуть всё</button></div><details class="acc" id="sp-chasti"><summary><h3>Части дерева</h3></summary><div class="acc-b">
+<h4 id="t-sheyka">Корневая шейка</h4>
+<p>Массивный наплыв коры в месте соединения ствола и мощных якорных корней. Шейку нельзя заглублять: засыпанная землёй или мульчей, она тормозит развитие дерева и медленно его убивает.</p>
+<h4 id="t-shtamb">Штамб</h4>
+<p>Ствол от корневой шейки до начала кроны.</p>
+<h4 id="t-provodnik">Центральный проводник</h4>
+<p>Основной побег, задающий высоту растения. Он смотрит строго вверх, и его кончик всегда выше всех. Со временем проводник утолщается и превращается в ствол, от которого идут скелетные ветви. Изначально проводник есть у любого дерева, но после формирования он остаётся не у всех форм кроны: у <a href="#t-chasha">чаши</a> его нет.</p>
+<h4 id="t-skelet">Скелетные ветви</h4>
+<p>Основные многолетние толстые ветви, которые отходят от ствола и несут всю крону.</p>
+<h4 id="t-yarus">Ярус</h4>
+<p>Уровень по высоте ствола, на котором от него отходят скелетные ветви. На одном ярусе обычно 2–4 ветви: две могут быть в одной плоскости, четыре — крест-накрест, грубо говоря по сторонам света.</p>
+<h4 id="t-krona">Крона</h4>
+<p>Все ветви и вся зелёная масса растения. Начинается скелетными ветвями и заканчивается крайними почками молодых побегов.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Схема</span></div><figcaption>Части дерева</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Фото</span></div><figcaption>Дерево целиком</figcaption></figure>
+
+</div></details><details class="acc" id="sp-pobegi"><summary><h3>Побеги и ветви</h3></summary><div class="acc-b">
+<h4 id="t-pobeg">Побег</h4>
+<p>Прирост одного года. Основная единица обрезки: мы укорачиваем или удаляем побеги, а дерево в ответ выпускает новые.</p>
+<ul>
+<li>
+<p><strong>Прирост этого года</strong> — побеги, которые выросли этой весной и растут сейчас.</p>
+</li>
+<li>
+<p><strong>Прирост прошлого года</strong> — побеги, выросшие в прошлом сезоне: к зимней обрезке им как раз год.</p>
+</li>
+</ul>
+<p>Слово «однолетний» в садовых книгах означает то одно, то другое, поэтому в курсе мы его не используем.</p>
+<h4 id="t-vetv">Ветвь</h4>
+<p>Побеги всех лет вместе. Каждый её сегмент — побег своего года. Возраст ветви считают по <a href="#t-naplyv">наплывам</a>: от самого молодого побега на конце до скелетной ветви.</p>
+<h4 id="t-naplyv">Наплыв</h4>
+<p>Утолщение на границе побегов разных лет, его ещё называют рубцом от почечных чешуй или годичным кольцом. Когда растение пробуждается, почка на конце побега раскрывает чешуйки и выпускает новый побег — на этом месте и остаётся наплыв. Не путайте с наплывом на месте старого зажившего среза.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Фото</span></div><figcaption>Наплывы</figcaption></figure>
+
+</div></details><details class="acc" id="sp-formy"><summary><h3>Формы кроны</h3></summary><div class="acc-b">
+<h4 id="t-vereteno">Веретено</h4>
+<p>Крона с центральным проводником: один главный ствол, от него ветви в 2 зонах.</p>
+<h4 id="t-chasha">Чаша</h4>
+<p>Крона без центрального проводника: она раскрыта, все основные ветви идут от <a href="#t-shtamb">штамба</a> и расходятся по периметру. Форма удобна для вечнозелёных, у которых плоды оказываются по краям кроны.</p>
+<p>Как обрезка отличается у разных форм кроны и как из одной сформировать другую — тема для отдельного курса.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Схема</span></div><figcaption>Формы кроны</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Фото</span></div><figcaption>Формы кроны</figcaption></figure>
+
+</div></details><details class="acc" id="sp-drevesina"><summary><h3>Виды древесины</h3></summary><div class="acc-b">
+<p>Древесина бывает 2 видов — плодовая и листовая. Перед каждым срезом определяем, какая перед нами. Иначе можно срезать лишнее — и остаться без плодов.</p>
+<h4 id="t-plodovaya">Плодовая древесина</h4>
+<p>Та, что уже несколько лет или в этом году даёт урожай. У яблони и груши это <a href="#t-kolchatki">кольчатки</a>, <a href="#t-plodushki">плодушки</a> и <a href="#t-kopeca">копьеца</a>, у косточковых — <a href="#t-buket">букетные веточки</a>. Где плодовая древесина у других культур — в таблице Шага 2 (<a href="#e1-plodovaya">подробнее</a>).</p>
+<h4 id="t-kolchatki">Кольчатки</h4>
+<p>Самые короткие многолетние веточки, от нескольких миллиметров до 3–5 см. На них из года в год образуются плоды. Нарастают на несколько миллиметров в год и несут кольцевые рубцы от старых листьев.</p>
+<h4 id="t-plodushki">Плодушки</h4>
+<p>Разветвлённые кольчатки. Живут много лет.</p>
+<h4 id="t-kopeca">Копьеца</h4>
+<p>Короткие веточки, от нескольких сантиметров до 10–12 см. Заканчиваются острой колючей или цветочной почкой.</p>
+<h4 id="t-buket">Букетные веточки</h4>
+<p>Короткие плодовые веточки косточковых — вишни, черешни, сливы, абрикоса — длиной несколько сантиметров. На верхушке одна ростовая почка, вокруг неё пучком цветочные — как букет. Это аналог кольчаток у яблони и груши: на них из года в год образуется основной урожай. Живут и плодоносят до 5 лет.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Схема</span></div><figcaption>Виды древесины</figcaption></figure>
+
+<h4 id="t-listovaya">Листовая древесина</h4>
+<p>Она же ростовая. Побеги этого года с листьями, без цветков и цветочных почек. Такая древесина питает дерево через фотосинтез в листьях, а в последующие годы на ней появятся цветочные почки.</p>
+<h4 id="t-volchki">Волчки</h4>
+<p>Разновидность листовой древесины: обычные побеги этого года, выросшие на стрессе — на месте среза или в самой верхней точке ветви. Растут быстрее всех, строго вертикально, часто кучкой. Забирают много питания, а плодовые почки закладывают поздно и высоко. Строго вертикальный волчок становится конкурентом <a href="#t-provodnik">центральному проводнику</a>.</p>
+<h4 id="t-pochka">Цветочная и листовая почка</h4>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th style="text-align: left;">Признак</th>
+<th style="text-align: left;">Плодовая древесина (цветочная)</th>
+<th style="text-align: left;">Листовая древесина (ростовая)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Почки</strong></td>
+<td style="text-align: left;">Крупные, округлые, опушённые или более «дутые»</td>
+<td style="text-align: left;">Мелкие, узкие, плотно прижатые к побегу</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Длина побега</strong></td>
+<td style="text-align: left;">Чаще очень короткая: кольчатки, копьеца</td>
+<td style="text-align: left;">Обычно длинные, гибкие побеги этого года</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Расположение</strong></td>
+<td style="text-align: left;">Отходят под прямым или тупым углом от скелетных ветвей</td>
+<td style="text-align: left;">Направлены вверх или в стороны, активно удлиняют крону</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><details class="acc" id="sp-sezon"><summary><h3>Сезон</h3></summary><div class="acc-b">
+<h4 id="t-vegetaciya">Вегетационный период</h4>
+<p>Время активной жизни дерева: от раскрытия почек весной до остановки роста осенью. У листопадных он заканчивается листопадом. Вечнозелёные полностью не засыпают, но зимой сильно замедляются.</p></div></details><div class="sec-nav"><span class="sp"></span><a class="prev" href="#karta">← Карта дерева</a></div></section>
+</main>
+</div>
+
+<footer class="band"><div class="wrap"><span>Курс «Обрезка плодовых деревьев» · Дарья Борисова</span><span>Вопросы по курсу — <a href="https://t.me/ptitsa_nevelitsa" target="_blank" rel="noopener" style="color:inherit">написать Даше</a> · <a href="https://www.instagram.com/deda.land/" target="_blank" rel="noopener" style="color:inherit">Instagram @deda.land</a></span></div></footer>
+
+<script type="application/json" id="ck-data">[{"n": "1", "title": "Осмотр", "items": [{"k": "sub", "name": "", "label": "Растение"}, {"k": "txt", "name": "s1_species", "label": "Вид"}, {"k": "txt", "name": "s1_cultivar", "label": "Сорт, если известен"}, {"k": "sub", "name": "", "label": "Плодовая древесина"}, {"k": "txt", "name": "s1_where", "label": "Где именно формируется урожай"}, {"k": "txt", "name": "s1_life", "label": "Сколько лет она обычно остаётся продуктивной"}, {"k": "cb", "name": "s1_now_bearing", "label": "Сейчас плодоносит"}, {"k": "cb", "name": "s1_now_will", "label": "Будет плодоносить"}, {"k": "cb", "name": "s1_now_done", "label": "Уже отплодоносила"}, {"k": "sub", "name": "", "label": "Здоровье"}, {"k": "cb", "name": "s1_h_ok", "label": "Здорово"}, {"k": "cb", "name": "s1_h_weak", "label": "Ослаблено"}, {"k": "cb", "name": "s1_h_sick", "label": "Есть болезни или повреждения"}, {"k": "cb", "name": "s1_h_neck", "label": "Заглублена корневая шейка"}, {"k": "note", "name": "", "label": "Что это меняет: можно ли переходить к обычной обрезке или сначала нужны лечение и санитарная обрезка."}, {"k": "sub", "name": "", "label": "Скелет"}, {"k": "cb", "name": "s1_sk_forming", "label": "Формируется"}, {"k": "cb", "name": "s1_sk_done", "label": "Сформирован"}, {"k": "note", "name": "", "label": "Что это меняет: формировать каркас или поддерживать его."}, {"k": "sub", "name": "", "label": "Крона"}, {"k": "cb", "name": "s1_cr_ok", "label": "Не загущена"}, {"k": "cb", "name": "s1_cr_dense", "label": "Загущена"}, {"k": "txt", "name": "s1_cr_where", "label": "Где загущена"}, {"k": "note", "name": "", "label": "Что это меняет: сохранять или прореживать."}, {"k": "sub", "name": "", "label": "Плодоношение"}, {"k": "cb", "name": "s1_f_good", "label": "Хорошее"}, {"k": "cb", "name": "s1_f_weak", "label": "Слабое"}, {"k": "cb", "name": "s1_f_irreg", "label": "Нерегулярное"}, {"k": "cb", "name": "s1_f_small", "label": "Плоды мельчают"}, {"k": "cb", "name": "s1_f_over", "label": "Перегружено"}, {"k": "cb", "name": "s1_f_none", "label": "Пока нет"}, {"k": "note", "name": "", "label": "Что это меняет: сохранять продуктивную древесину или определить, что можно скорректировать обрезкой."}]}, {"n": "2", "title": "Задача", "items": [{"k": "hint", "name": "", "label": "Отметьте задачи, которые нужно решить. Санитарная обрезка нужна всегда и делается первой."}, {"k": "cb", "name": "s2_skeleton", "label": "Сформировать скелет"}, {"k": "cb", "name": "s2_shape", "label": "Поддержать форму и размер кроны"}, {"k": "cb", "name": "s2_thin", "label": "Проредить крону"}, {"k": "cb", "name": "s2_renew", "label": "Обновить плодовую древесину"}, {"k": "cb", "name": "s2_growth", "label": "Скорректировать рост"}, {"k": "cb", "name": "s2_size", "label": "Ограничить размер"}, {"k": "cb", "name": "s2_rejuv", "label": "Омолодить"}, {"k": "cb", "name": "s2_norm", "label": "Нормировать урожай — это не обрезка"}, {"k": "sub", "name": "", "label": "Главная задача"}, {"k": "txt", "name": "s2_what", "label": "Что хочу изменить"}, {"k": "txt", "name": "s2_why", "label": "Зачем"}, {"k": "note", "name": "", "label": "Не знаете, чего хотите от дерева? Цель по умолчанию для домашнего сада — никаких больных элементов в кроне и прозрачная крона, в которую свободно проникают свет и воздух."}]}, {"n": "3", "title": "Время", "items": [{"k": "sub", "name": "", "label": "Фаза дерева"}, {"k": "cb", "name": "s3_sleep", "label": "Почки спят"}, {"k": "cb", "name": "s3_open", "label": "Почки начали раскрываться"}, {"k": "cb", "name": "s3_grow", "label": "Дерево активно растёт"}, {"k": "cb", "name": "s3_end", "label": "Рост закончился"}, {"k": "cb", "name": "s3_ever", "label": "Вечнозелёное, урожай собран"}, {"k": "txt", "name": "s3_crop", "label": "Сроки для этой культуры по таблице"}, {"k": "sub", "name": "", "label": "Решение"}, {"k": "cb", "name": "s3_now", "label": "Сейчас — основная обрезка"}, {"k": "cb", "name": "s3_thin", "label": "Сейчас — только лёгкое прореживание"}, {"k": "cb", "name": "s3_san", "label": "Сейчас — только санитарная обрезка"}, {"k": "cb", "name": "s3_wait", "label": "Жду следующего подходящего окна"}, {"k": "txt", "name": "s3_when", "label": "Когда режу"}, {"k": "cb", "name": "s3_weather", "label": "Сухой день без сильной жары, дождя и мороза"}]}, {"n": "4", "title": "Какие ветви резать", "items": [{"k": "hint", "name": "", "label": "Отмечайте проходы, которые сделали. Ненужные для вашей задачи пропускаем."}, {"k": "cb", "name": "s4_p1", "label": "1. Убрал сухое, больное и сломанное — всегда и первым"}, {"k": "cb", "name": "s4_p2", "label": "2. Отметил, что не трогаю: скелет, урожайная зона, будущий урожай"}, {"k": "txt", "name": "s4_keep", "label": "Не трогаю"}, {"k": "cb", "name": "s4_p3", "label": "3. Скелет: убрал конкурентов"}, {"k": "cb", "name": "s4_p4", "label": "4. Проредил"}, {"k": "cb", "name": "s4_p5", "label": "5. Размер и форма"}, {"k": "cb", "name": "s4_p6", "label": "6. Обновил плодовую древесину"}, {"k": "cb", "name": "s4_p7", "label": "7. Омоложение"}, {"k": "txt", "name": "s4_zone", "label": "Зона омоложения в этом году"}, {"k": "sub", "name": "", "label": "8. Проверка перед тем, как резать"}, {"k": "cb", "name": "s4_c30", "label": "Всё отмеченное — не больше 30% кроны"}, {"k": "cb", "name": "s4_c3q", "label": "Для каждого среза ответил на три вопроса"}, {"k": "cb", "name": "s4_cresp", "label": "Представил, как ответит дерево"}, {"k": "sub", "name": "", "label": "План обрезки"}, {"k": "cb", "name": "s4_tape", "label": "Ленточки на ветвях"}, {"k": "cb", "name": "s4_photo", "label": "Фото с разметкой"}]}, {"n": "5", "title": "Срез, инструмент и техника", "items": [{"k": "cb", "name": "s5_tools", "label": "Инструмент наточен и продезинфицирован"}, {"k": "sub", "name": "", "label": "Виды среза в моём плане"}, {"k": "cb", "name": "s5_ring", "label": "На кольцо"}, {"k": "cb", "name": "s5_stub", "label": "На сучок"}, {"k": "cb", "name": "s5_bud", "label": "На почку"}, {"k": "cb", "name": "s5_trans", "label": "На перевод"}, {"k": "cb", "name": "s5_repl", "label": "На замещение"}, {"k": "cb", "name": "s5_san", "label": "Санитарный"}, {"k": "sub", "name": "", "label": "Работа"}, {"k": "cb", "name": "s5_resp", "label": "Представил, как дерево ответит"}, {"k": "cb", "name": "s5_cut", "label": "Обрезал по плану, ленточки сняты"}, {"k": "cb", "name": "s5_fung", "label": "Крона опрыснута фунгицидом"}, {"k": "cb", "name": "s5_seal", "label": "Срезы от 2 см защищены"}, {"k": "cb", "name": "s5_dis", "label": "Перед следующим деревом инструмент продезинфицирован"}, {"k": "cb", "name": "s5_clean", "label": "В конце работы инструмент почищен и смазан"}, {"k": "txt", "name": "s5_notes", "label": "Заметки: как дерево ответило через год"}]}]</script>
+<script>
+{
+const msg = document.getElementById('msg');
+let dl = null;
+const say = t => { msg.textContent = t; };
+if (window.claude && claude.use) claude.use('downloads').then(d => { dl = d; }).catch(() => {});
+const isPhone = () => matchMedia('(max-width: 760px)').matches || (matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) < 600);
+const pdfFor = a => a.dataset.file + (isPhone() ? '-telefon' : '-A4') + '.pdf';
+const setHrefs = () => document.querySelectorAll('a.dl[data-file]').forEach(a => { a.href = pdfFor(a); a.download = (a.dataset.title || a.dataset.file) + (isPhone() ? ' (для телефона)' : ' (A4)') + '.pdf'; });
+setHrefs(); matchMedia('(max-width: 760px)').addEventListener('change', setHrefs);
+document.addEventListener('click', async e => {
+  const a = e.target.closest('a.dl');
+  if (!a || !dl) return;
+  e.preventDefault();
+  try {
+    const file = pdfFor(a);
+    const r = await fetch(file);
+    if (!r.ok) throw new Error('fetch');
+    const blob = await r.blob();
+    const name = (a.dataset.title || a.dataset.file) + (isPhone() ? ' (для телефона)' : ' (A4)') + '.pdf';
+    await dl.save({ filename: name, data: blob });
+    say('Файл сохранён: ' + name);
+  } catch (err) {
+    if (err && err.code === 'declined') return;
+    if (err && err.code === 'host_unavailable') { say('Здесь файл не сохранить — откройте страницу в браузере на компьютере.'); return; }
+    say('Не получилось скачать. Попробуйте ещё раз чуть позже.');
+  }
+});
+const links = [...document.querySelectorAll('.toc a')];
+const secs = [...document.querySelectorAll('section.sec')];
+const sideD = document.getElementById('side-d');
+const mq = matchMedia('(min-width: 901px)');
+const syncSide = () => { sideD.open = mq.matches; };
+syncSide(); mq.addEventListener('change', syncSide);
+sideD.querySelector('summary').addEventListener('click', e => { if (mq.matches) e.preventDefault(); });
+let first = true;
+const show = () => {
+  const id = decodeURIComponent(location.hash.slice(1));
+  let i = secs.findIndex(s => s.dataset.id === id), target = null;
+  if (i < 0 && id) { target = document.getElementById(id); if (target) i = secs.indexOf(target.closest('section.sec')); }
+  if (i < 0) { let last = null; try { last = localStorage.getItem('pruning-last'); } catch(e) {} i = Math.max(0, secs.findIndex(s => s.dataset.id === last)); target = null; }
+  secs.forEach((s, j) => s.classList.toggle('cur', i === j));
+  links.forEach((l, j) => { l.classList.toggle('on', i === j); if (i === j) l.setAttribute('aria-current', 'page'); else l.removeAttribute('aria-current'); });
+  try { localStorage.setItem('pruning-last', secs[i].dataset.id); } catch(e) {}
+  if (target) {
+    let d = target.closest('details'); while (d) { d.open = true; d = d.parentElement.closest('details'); }
+    if (target.tagName === 'DETAILS') target.open = true;
+    setTimeout(() => target.scrollIntoView({ block: 'start' }), 30);
+    if (!mq.matches) sideD.open = false;
+  } else if (!first) { const m = document.getElementById('main'); window.scrollTo({ top: m.getBoundingClientRect().top + window.scrollY - 16 }); if (!mq.matches) sideD.open = false; }
+  first = false;
+};
+window.addEventListener('hashchange', show);
+show();
+
+
+const store = { get(k){ try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } }, set(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} } };
+let done = new Set(store.get('pruning-done') || []);
+const ids = secs.map(s => s.dataset.id);
+const paint = () => {
+  links.forEach(l => l.classList.toggle('ok', done.has(l.getAttribute('href').slice(1))));
+  const n = ids.filter(k => done.has(k)).length;
+  document.getElementById('bar').style.width = (n / ids.length * 100) + '%';
+  const txt = n === ids.length ? 'Курс пройден' : 'Пройдено ' + n + ' из ' + ids.length;
+  document.getElementById('prog-t').textContent = txt;
+  const ps = document.getElementById('prog-s'); if (ps) ps.textContent = txt;
+};
+/* раздел считается пройденным, когда его долистали до конца */
+let scrolledSince = false, dwell = null;
+const markDone = sec => { if (!sec || done.has(sec.dataset.id)) return; done.add(sec.dataset.id); store.set('pruning-done', [...done]); paint(); };
+window.addEventListener('scroll', () => { scrolledSince = true; }, { passive: true });
+window.addEventListener('hashchange', () => { scrolledSince = false; });
+const endIO = new IntersectionObserver(es => es.forEach(en => {
+  const sec = en.target.closest('section.sec');
+  if (!sec.classList.contains('cur')) return;
+  clearTimeout(dwell);
+  if (!en.isIntersecting) return;
+  if (scrolledSince) markDone(sec);
+  else dwell = setTimeout(() => { if (sec.classList.contains('cur')) markDone(sec); }, 6000);
+}), { threshold: 0.6 });
+document.querySelectorAll('section.sec .sec-nav').forEach(n => endIO.observe(n));
+paint();
+document.querySelectorAll('.tgl').forEach(t => t.addEventListener('click', () => {
+  const open = t.dataset.open === '1';
+  t.closest('section').querySelectorAll('details.acc').forEach(d => d.open = open);
+  t.dataset.open = open ? '0' : '1'; t.textContent = open ? 'Свернуть всё' : 'Развернуть всё';
+}));
+const STAGES = JSON.parse(document.getElementById('ck-data').textContent);
+const cks = [...document.querySelectorAll('.ck')];
+const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let db = store.get('pruning-trees-v1');
+if (!db || !Array.isArray(db.trees) || !db.trees.length) {
+  const old = store.get('pruning-ck3') || {};
+  db = { cur: 't1', trees: [{ id: 't1', data: old }] };
+}
+const saveDb = () => store.set('pruning-trees-v1', db);
+const curTree = () => db.trees.find(t => t.id === db.cur) || db.trees[0];
+const tname = (t, i) => (t.data.tree || '').trim() || ('Дерево ' + (i + 1));
+const els = cks.flatMap(c => [...c.querySelectorAll('input,textarea')]);
+const fill = () => {
+  const d = curTree().data;
+  els.forEach(e => { if (e.type === 'checkbox') e.checked = !!d[e.name]; else e.value = d[e.name] || ''; });
+  const kt = document.querySelector('.k-tree'); if (kt) kt.value = d.tree || '';
+};
+const renderSel = () => document.querySelectorAll('.tree-sel').forEach(sel => {
+  sel.innerHTML = db.trees.map((t, i) => '<option value="' + esc(t.id) + '">' + esc(tname(t, i)) + '</option>').join('');
+  sel.value = curTree().id;
+});
+
+/* советы — по правилам из текста курса */
+const advise = d => {
+  const h = n => !!d[n], has = (...a) => a.some(h), tx = n => (d[n] || '').trim();
+  const A = { 1: [], 2: [], 3: [], 4: [], 5: [] };
+  const sick = has('s1_h_sick', 's1_h_weak');
+  if (sick) A[1].push(['Дерево больное или ослаблено — сначала лечим, потом режем. Убираем только больные, поломанные и засохшие ветви, остальную обрезку откладываем, пока дерево не восстановится.', 1]);
+  if (h('s1_h_neck')) A[1].push(['Корневая шейка заглублена: засыпанная землёй или мульчей, она тормозит развитие дерева и медленно его убивает.', 1]);
+  if (h('s1_sk_forming')) A[1].push(['Скелет формируется — главная задача: сформировать скелет (этап 4, проход 3).']);
+  if (h('s1_cr_dense')) A[1].push(['Крона загущена — прореживаем, сохраняя сформированный скелет и продуктивную плодовую древесину (проход 4).']);
+  if (h('s1_now_will')) A[1].push(['Плодовая древесина будет плодоносить — сохраняем её, это урожайная зона.']);
+  if (h('s1_f_good')) A[1].push(['Дерево хорошо плодоносит — не вырезаем без необходимости продуктивную плодовую древесину.']);
+  if (has('s1_f_weak', 's1_f_irreg', 's1_f_small')) A[1].push(['Плодоношение слабое, нерегулярное или плоды мельчают. Проверьте, нет ли загущения, избытка или недостатка роста, старой или истощённой плодовой древесины, неправильно сформированной кроны.']);
+  if (h('s1_f_over')) A[1].push(['Дерево перегружено урожаем — это решают не обрезкой, а нормированием урожая.']);
+  if (h('s1_f_none')) A[1].push(['Плодоношения пока нет — сначала проверьте уровень корневой шейки, потом смотрите, сформирован ли скелет и правильно ли он развивается.']);
+
+  const T = { s2_skeleton: ['Сформировать скелет', 3], s2_shape: ['Поддержать форму и размер кроны', 5], s2_thin: ['Проредить крону', 4], s2_renew: ['Обновить плодовую древесину', 6], s2_size: ['Ограничить размер', 5], s2_rejuv: ['Омолодить', 7] };
+  const tasks = Object.keys(T).filter(h);
+  tasks.forEach(k => A[2].push([T[k][0] + ' — в этапе 4 это проход ' + T[k][1] + '.']));
+  if (h('s2_growth')) A[2].push(['Скорректировать рост: много сильных вертикальных побегов — прореживаем волчки (проход 4); рост ослаб — пробуждаем спящие почки более глубокими срезами (проход 6).']);
+  if (h('s2_norm')) A[2].push(['Нормирование — не обрезка: лишние завязи или плоды удаляем после цветения или на этапе созревания.']);
+  if (h('s2_rejuv') && sick) A[2].push(['Больное или ослабленное дерево не омолаживаем — сначала лечение и санитарная обрезка.', 1]);
+  if (tasks.length + (h('s2_growth') ? 1 : 0) > 1 && !tx('s2_what')) A[2].push(['Не пытайтесь решить все проблемы одной обрезкой: определите главную задачу и запишите её.']);
+  if (!tasks.length && !has('s2_growth', 's2_norm') && Object.keys(d).some(k => k.startsWith('s1_') && d[k])) A[2].push(['Задача не выбрана? Цель по умолчанию для домашнего сада — никаких больных элементов в кроне и прозрачная крона, в которую свободно проникают свет и воздух.']);
+  if (tasks.length || has('s2_growth')) A[2].push(['Санитарная обрезка нужна всегда и делается первой.']);
+
+  if (h('s3_open')) A[3].push(['Почки начали раскрываться — основную обрезку уже не проводим.', 1]);
+  if (h('s3_sleep')) A[3].push(['Почки спят — возможна основная обрезка, если это подходящее окно для культуры. Косточковые поздней осенью и зимой не режем.']);
+  if (h('s3_grow')) A[3].push(['Дерево активно растёт — при необходимости делаем летнее прореживание.']);
+  if (h('s3_end')) A[3].push(['Рост закончился — проверьте по таблице, подходит ли этой культуре осенняя обрезка. Листопадные режем не раньше чем через 2 недели после листопада, в тёплом климате — через месяц.']);
+  if (h('s3_ever')) A[3].push(['Вечнозелёное: основная обрезка — через несколько недель после сбора урожая.']);
+  if (h('s3_now') && h('s3_open')) A[3].push(['Основная обрезка сейчас не подходит: почки уже раскрываются. Перенесите её на следующее окно.', 1]);
+  if (h('s3_now') && sick) A[3].push(['Дерево ослаблено — сейчас только санитарная обрезка.', 1]);
+  if (has('s3_now', 's3_thin', 's3_san') && !h('s3_weather')) A[3].push(['Выберите сухой день без сильной жары, дождя и мороза; после обрезки желательно несколько сухих дней.']);
+
+  const passes = ['s4_p1','s4_p2','s4_p3','s4_p4','s4_p5','s4_p6','s4_p7'].filter(h);
+  if (passes.length && !h('s4_p1')) A[4].push(['Проход 1 — сухое, больное и сломанное — делаем всегда и первым.', 1]);
+  if (sick && passes.some(p => p !== 's4_p1' && p !== 's4_p2')) A[4].push(['Дерево ослаблено или больно — после прохода 1 останавливаемся.', 1]);
+  Object.keys(T).forEach(k => { if (h(k) && !h('s4_p' + T[k][1])) A[4].push(['Задача «' + T[k][0] + '» — не забудьте проход ' + T[k][1] + '.']); });
+  if (h('s4_p7')) A[4].push(['Омоложение растягиваем на 3 года: делим крону на 3 зоны и обновляем по одной в год.']);
+  if (passes.length && !h('s4_c30')) A[4].push(['Проверьте объём: всё отмеченное вместе — не больше 30% кроны. Если больше, часть срезов переносим на следующий год.']);
+  if (passes.length && !has('s4_tape', 's4_photo')) A[4].push(['Зафиксируйте план: ленточки на ветвях или фото с разметкой.']);
+
+  const any5 = Object.keys(d).some(k => k.startsWith('s5_') && d[k]);
+  if (any5 && !h('s5_tools')) A[5].push(['Перед началом работы наточите и продезинфицируйте инструмент.']);
+  if (h('s5_stub')) A[5].push(['Срез на сучок во влажном субтропическом климате требует внимания: выше риск гнили и болезней.']);
+  if (h('s5_cut') && !h('s5_fung')) A[5].push(['После весенней или осенней обрезки опрыскайте всю крону фунгицидом, лучше медьсодержащим.']);
+  if (h('s5_cut') && !h('s5_seal')) A[5].push(['Срезы от 2 см защитите: густой клей ПВА, «РанНет» или водоэмульсионная краска. Садовый вар и побелку не используем.']);
+  if (h('s5_cut') && !h('s5_dis')) A[5].push(['Перед следующим деревом продезинфицируйте инструмент, иначе болезни переходят с дерева на дерево.']);
+  return A;
+};
+const advHtml = list => list.length ? '<b>Совет</b><ul>' + list.map(([t, w]) => '<li' + (w ? ' class="warn"' : '') + '>' + esc(t) + '</li>').join('') + '</ul>' : '';
+
+/* карта дерева: собранные ответы */
+const summary = d => STAGES.map(st => {
+  const groups = []; let g = { title: '', rows: [] };
+  st.items.forEach(it => {
+    if (it.k === 'sub') { if (g.rows.length) groups.push(g); g = { title: it.label, rows: [] }; }
+    else if (it.k === 'cb' && d[it.name]) g.rows.push(it.label);
+    else if (it.k === 'txt' && (d[it.name] || '').trim()) g.rows.push(it.label + ': ' + d[it.name].trim());
+  });
+  if (g.rows.length) groups.push(g);
+  return { n: st.n, title: st.title, groups };
+});
+const renderAll = () => {
+  const d = curTree().data, A = advise(d);
+  document.querySelectorAll('.ck-adv[data-adv]').forEach(x => { const html = advHtml(A[x.dataset.adv]); x.innerHTML = html; x.hidden = !html; });
+  const kb = document.querySelector('.k-body'); if (!kb) return;
+  const S = summary(d);
+  kb.innerHTML = S.map(s => {
+    const rows = s.groups.map(g => '<div class="k-g">' + (g.title ? '<b>' + esc(g.title) + '</b>' : '') + '<p>' + g.rows.map(esc).join('; ') + '</p></div>').join('');
+    return '<div class="k-st"><h4>Этап ' + s.n + '. ' + esc(s.title) + '</h4>' + (rows || '<p class="k-empty">Пока не заполнено — <a href="#e' + s.n + '-itog' + '">заполнить итоги этапа</a></p>') + (A[s.n].length ? '<div class="ck-adv">' + advHtml(A[s.n]) + '</div>' : '') + '</div>';
+  }).join('');
+};
+const saveField = e => {
+  const d = curTree().data;
+  d[e.name] = e.type === 'checkbox' ? e.checked : e.value;
+  if (e.name === 'tree') { const kt = document.querySelector('.k-tree'); if (kt && kt !== e) kt.value = e.value; renderSel(); }
+  saveDb(); renderAll();
+};
+cks.forEach(c => {
+  c.addEventListener('input', e => { if (e.target.name) saveField(e.target); });
+  c.addEventListener('change', e => { if (e.target.name) saveField(e.target); });
+  c.querySelector('.ck-reset').addEventListener('click', () => { c.querySelectorAll('input,textarea').forEach(e => { if (e.type === 'checkbox') e.checked = false; else e.value = ''; saveField(e); }); });
+});
+document.addEventListener('change', e => { if (e.target.classList.contains('tree-sel')) { db.cur = e.target.value; saveDb(); renderSel(); fill(); renderAll(); } });
+document.addEventListener('click', e => {
+  if (e.target.closest('.tree-add')) {
+    const id = 't' + Date.now(); db.trees.push({ id, data: { tree: 'Дерево ' + (db.trees.length + 1) } }); db.cur = id;
+    saveDb(); renderSel(); fill(); renderAll();
+    const box = e.target.closest('.ck,.karta'); const inp = box && (box.querySelector('[name="tree"]') || box.querySelector('.k-tree')); if (inp) { inp.focus(); inp.select(); }
+  }
+});
+const kt = document.querySelector('.k-tree');
+if (kt) kt.addEventListener('input', () => { curTree().data.tree = kt.value; const f = document.querySelector('.ck [name="tree"]'); if (f) f.value = kt.value; saveDb(); renderSel(); });
+const kdel = document.querySelector('.k-del'), kconf = document.querySelector('.k-confirm');
+if (kdel) {
+  kdel.addEventListener('click', () => { kconf.hidden = false; kdel.hidden = true; });
+  document.querySelector('.k-no').addEventListener('click', () => { kconf.hidden = true; kdel.hidden = false; });
+  document.querySelector('.k-yes').addEventListener('click', () => {
+    db.trees = db.trees.filter(t => t.id !== db.cur);
+    if (!db.trees.length) db.trees = [{ id: 't' + Date.now(), data: {} }];
+    db.cur = db.trees[0].id; saveDb(); renderSel(); fill(); renderAll(); kconf.hidden = true; kdel.hidden = false;
+  });
+}
+
+/* PDF карты дерева: рисуем страницы на canvas и собираем PDF через pdf-lib */
+const loadLib = () => window.PDFLib ? Promise.resolve() : new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'pdf-lib.min.js'; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
+const makePdf = async () => {
+  await loadLib(); try { await document.fonts.ready; } catch (e) {}
+  const t = curTree(), d = t.data, A = advise(d), S = summary(d);
+  const PH = isPhone(); const W = PH ? 1080 : 1240, H = PH ? 1920 : 1754, M = PH ? 72 : 110, pages = [];
+  let cv, ctx, y;
+  const SERIF = '"Rubik", Arial, sans-serif', SANS = '"Rubik", Arial, sans-serif';
+  const newPage = () => { cv = document.createElement('canvas'); cv.width = W; cv.height = H; ctx = cv.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, W, H); pages.push(cv); y = M; };
+  const wrap = (text, font, maxW) => { ctx.font = font; const out = []; text.split('\n').forEach(par => { let line = ''; par.split(' ').forEach(w => { const tst = line ? line + ' ' + w : w; if (ctx.measureText(tst).width > maxW && line) { out.push(line); line = w; } else line = tst; }); out.push(line); }); return out; };
+  const text = (str, { font = '30px ' + SANS, color = '#26261a', lh = 44, x = M, maxW = W - 2 * M, gap = 0 } = {}) => {
+    const lines = wrap(str, font, maxW);
+    lines.forEach(l => { if (y + lh > H - M) newPage(); ctx.font = font; ctx.fillStyle = color; ctx.fillText(l, x, y + lh * 0.75); y += lh; });
+    y += gap;
+  };
+  newPage();
+  text('Карта дерева', { font: '500 76px ' + SERIF, color: '#5b5a2e', lh: 90 });
+  text('План обрезки ваших деревьев и сада', { font: '30px ' + SANS, color: '#66644f', lh: 44, gap: 6 });
+  text(tname(t, db.trees.indexOf(t)) + (d.date ? ' · ' + d.date : ''), { font: '500 40px ' + SERIF, lh: 56, gap: 10 });
+  text('Курс «Обрезка плодовых деревьев» · садовод Даша', { font: '26px ' + SANS, color: '#66644f', lh: 38, gap: 30 });
+  S.forEach(s => {
+    if (y > H - M - 200) newPage();
+    ctx.fillStyle = '#5b5a2e'; ctx.fillRect(M, y, W - 2 * M, 4); y += 24;
+    text('Этап ' + s.n + '. ' + s.title, { font: '500 46px ' + SERIF, lh: 60, gap: 8 });
+    if (!s.groups.length) text('Не заполнено', { color: '#66644f', gap: 10 });
+    s.groups.forEach(g => {
+      if (g.title) text(g.title, { font: '700 28px ' + SANS, color: '#66644f', lh: 40 });
+      text(g.rows.join('; '), { gap: 14 });
+    });
+    if (A[s.n].length) {
+      text('Совет', { font: '700 30px ' + SANS, color: '#5b5a2e', lh: 44 });
+      A[s.n].forEach(([tt, w]) => text('— ' + tt, { color: w ? '#c8402b' : '#26261a', x: M + 10, maxW: W - 2 * M - 10, gap: 6 }));
+    }
+    y += 30;
+  });
+  const { PDFDocument } = window.PDFLib;
+  const pdf = await PDFDocument.create();
+  pdf.setTitle('Карта дерева — ' + tname(t, db.trees.indexOf(t)));
+  for (const c of pages) {
+    const bytes = await new Promise(r => c.toBlob(b => b.arrayBuffer().then(r), 'image/png'));
+    const img = await pdf.embedPng(bytes);
+    const pw = PH ? 405 : 595.28, ph = PH ? 720 : 841.89;
+    const p = pdf.addPage([pw, ph]);
+    p.drawImage(img, { x: 0, y: 0, width: pw, height: ph });
+  }
+  return await pdf.save();
+};
+window.__makeTreePdf = makePdf;
+const kdl = document.querySelector('.k-dl'), kmsg = document.querySelector('.k-msg');
+if (kdl) kdl.addEventListener('click', async () => {
+  kmsg.textContent = 'Готовлю PDF…';
+  try {
+    const bytes = await makePdf();
+    const name = 'Карта дерева — ' + tname(curTree(), db.trees.indexOf(curTree())).replace(/[\\/:*?"<>|]/g, '') + (isPhone() ? ' (для телефона)' : '') + '.pdf';
+    if (!dl) {
+      const url = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' }));
+      const a = document.createElement('a'); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 30000); kmsg.textContent = 'Готово: ' + name; return;
+    }
+    await dl.save({ filename: name, data: new Blob([bytes], { type: 'application/pdf' }) });
+    kmsg.textContent = 'Готово: ' + name;
+  } catch (err) {
+    if (err && err.code === 'declined') { kmsg.textContent = ''; return; }
+    if (err && err.code === 'host_unavailable') { kmsg.textContent = 'Здесь файл не сохранить — откройте страницу в браузере на компьютере.'; return; }
+    kmsg.textContent = 'Не получилось собрать PDF. Попробуйте ещё раз.';
+  }
+});
+renderSel(); fill(); renderAll(); saveDb();
+
+}
+</script>
+<script>
+(function(){
+if(!document.getElementById('fig-years'))return;
+const reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+const L=(x1,y1,x2,y2,c,w,d)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:var(--${c})" stroke-width="${w}" stroke-linecap="round"${d?` stroke-dasharray="${d}"`:''}/>`;
+const C=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" style="fill:var(--${c})"/>`;
+const T=(x,y,t,a,cls)=>`<text class="${cls||'lb'}" x="${x}" y="${y}" text-anchor="${a||'middle'}">${t}</text>`;
+function seg(p,q,bend,c,w){const mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2,dx=q[0]-p[0],dy=q[1]-p[1],l=Math.hypot(dx,dy)||1;return `<path d="M${p[0]} ${p[1]} Q${mx-dy/l*bend} ${my+dx/l*bend} ${q[0]} ${q[1]}" fill="none" style="stroke:var(--${c})" stroke-width="${w}" stroke-linecap="round"/>`}
+const col=a=>a==1?'new':a==2?'wood2':'wood3';
+function feats(p,q,a,late,small){let s='';const at=t=>[p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t];
+ if(a==2+late)[.35,.75].forEach(t=>{const[x,y]=at(t);s+=C(x,y-6,4,'bud')});
+ if(a>=3+late)[.3,.75].forEach(t=>{const[x,y]=at(t);s+=L(x,y,x,y+14,'wood3',2.5)+C(x,y+20,(a>=5||small)?4:6,'fruit')});
+ return s}
+function cut(p,q,t,d){const x=p[0]+(q[0]-p[0])*t,y=p[1]+(q[1]-p[1])*t,dx=q[0]-p[0],dy=q[1]-p[1],l=Math.hypot(dx,dy);return L(x-dy/l*11,y+dx/l*11,x+dy/l*11,y-dx/l*11,'cut',3,d)}
+const S=[[300,200],[368,172],[432,156],[498,128],[556,113],[620,92]],SB=[5,-4,4,-3,3];
+const SH=[
+ {b:1,o:[110,295],v:[[45,-40,5],[40,-15,-4],[35,-25,4],[30,-6,-3],[30,-18,3]]},
+ {b:2,o:[335,185],late:1,v:[[28,-50,-5],[40,-16,4],[24,-30,-3],[30,-10,3]]},
+ {b:2,o:[170,265],v:[[-32,30,5],[-22,16,-4],[-14,12,3],[-10,6,0]]},
+ {b:3,o:[90,305],only:3,v:[[4,-95,3]]},
+ {b:4,o:[465,140],v:[[28,-40,-4],[30,-12,3]]}];
+const names=['побег этого года','двухлетний побег','трёхлетний побег','четырёхлетний побег','пятилетний побег'];
+const open=s=>`<svg viewBox="0 0 680 365" role="img" aria-label="${s}">`;
+function yearFrame(n){
+ let s=open('Год '+n)+T(650,30,'Год '+n,'end','lh');
+ s+=seg([40,330],S[0],4,'trunk',12)+T(40,355,'старая часть скелетной ветви, растёт много лет','start');
+ let lab='';
+ for(let j=0;j<n;j++){const a=n-j,p=S[j],q=S[j+1];s+=seg(p,q,SB[j],col(a),Math.min(3+a*0.9,10))+feats(p,q,a,0);
+  if(j<n-1)s+=L(q[0],q[1]-8,q[0],q[1]+8,'trunk',2);
+  const mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2,row=[250,275,300][j%3],nm=names[a-1],w=nm.length*7,lx=Math.min(mx,650-w/2);
+  lab+=`<line x1="${mx}" y1="${my+30}" x2="${mx}" y2="${row-14}" style="stroke:var(--mut)" stroke-width="0.6" stroke-dasharray="3 3"/>`+T(lx,row,nm);}
+ s+=cut(S[n-1],S[n],.8);
+ SH.forEach((h,k)=>{if(n<h.b||(h.only&&n>h.only))return;const cnt=Math.min(n-h.b+1,h.v.length);let p=h.o;
+  for(let j=0;j<cnt;j++){const v=h.v[j],q=[p[0]+v[0],p[1]+v[1]],a=n-(h.b+j)+1;s+=seg(p,q,v[2],col(a),2+a*0.6)+feats(p,q,a,h.late||0);
+   if(j<cnt-1)s+=L(q[0],q[1]-6,q[0],q[1]+6,'trunk',1.5);
+   if(k==0&&j==cnt-1)s+=cut(p,q,.8);
+   if(k==0&&n==5&&j==2)s+=L(q[0]-8,q[1]-9,q[0]+8,q[1]+9,'cut',3,'4 3');
+   p=q}
+  if(h.only&&n==h.only)s+=L(h.o[0]-11,h.o[1]-14,h.o[0]+11,h.o[1]-14,'cut',3);});
+ return s+lab+'</svg>'}
+const yearCaps=[
+ {w:'Скелетная ветвь приросла на конце. На ней появились новые побеги, на них пока только листья.',y:'Понемногу укорачиваем прирост на конце ветви и самые длинные побеги.',n:'Старую часть скелетной ветви.'},
+ {w:'На двухлетних участках закладываются цветочные почки. Ветвь и побеги снова приросли, появились новые побеги.',y:'Немного укорачиваем прирост этого года, самые длинные побеги убираем.',n:'Двухлетние участки с цветочными почками.'},
+ {w:'На трёхлетних участках первые плоды. Из верхней точки старой части вырос строго вертикальный волчок.',y:'Волчок убираем целиком. Понемногу укорачиваем прирост этого года.',n:'Кольчатки с плодами и участки с цветочными почками.'},
+ {w:'Плоды на том же месте, что в прошлом году. Побег, который растёт круче вверх, развивается медленнее: цветочные почки на нём только сейчас. Волчка нет — мы его убрали.',y:'Понемногу укорачиваем прирост этого года, чтобы сила не уходила на концы.',n:'Кольчатки с плодами и участки с цветочными почками.'},
+ {w:'Медленный побег наконец плодоносит. Сила уходит на концы, кольчатки у основания слабеют, плоды на них мельче.',y:'Укорачиваем прирост. Где плоды у основания мельчают, обновляем: режем глубже (пунктир). Постепенно, на части побегов.',n:'Кольчатки, которые ещё хорошо плодоносят.'}];
+function full(){let s=seg([40,330],S[0],4,'trunk',12);const n=5;
+ for(let j=0;j<n;j++){const a=n-j;s+=seg(S[j],S[j+1],SB[j],col(a),Math.min(3+a*0.9,10))+feats(S[j],S[j+1],a,0);}
+ SH.forEach(h=>{if(h.only)return;const cnt=Math.min(n-h.b+1,h.v.length);let p=h.o;for(let j=0;j<cnt;j++){const v=h.v[j],q=[p[0]+v[0],p[1]+v[1]],a=n-(h.b+j)+1;s+=seg(p,q,v[2],col(a),2+a*0.6)+feats(p,q,a,h.late||0);p=q}});
+ return s}
+function stump(){let s=seg([40,330],S[0],4,'trunk',12)+seg(S[0],S[1],SB[0],'wood3',9)+feats(S[0],S[1],5,0,1);
+ s+=seg([110,295],[155,255],5,'wood3',5)+feats([110,295],[155,255],5,0,1);
+ return s+L(335,185,339,178,'wood3',3)+L(170,265,163,271,'wood3',3)}
+const W=[{o:[368,172],v:[[-12,-70],[0,-88],[13,-76],[27,-60]]},{o:[155,255],v:[[-7,-60],[4,-74],[16,-56]]},{o:[339,178],v:[[-5,-55],[8,-66],[19,-50]]},{o:[163,271],v:[[-9,-45],[3,-52]]}];
+function wolves(k){let s='';W.forEach(w=>w.v.forEach(v=>{const p=w.o,q=[p[0]+v[0],p[1]+v[1]];
+ if(k==1)s+=seg(p,q,2,'new',2.5);else{const q2=[p[0]+v[0]*1.45,p[1]+v[1]*1.45];s+=seg(p,q,2,'wood2',3.5)+seg(q,q2,-2,'new',2.5);}}));
+ if(k==2)[[380,150,[[-20,-30],[20,-35]]],[160,220,[[-22,-25],[18,-30]]]].forEach(([x,y,vs])=>vs.forEach(v=>s+=seg([x,y],[x+v[0],y+v[1]],2,'new',2)));
+ return s}
+const heavyCaps=[
+ {h:'До обрезки',w:'Взрослая ветвь: прирост на конце, побеги разного возраста, цветочные почки и плоды.'},
+ {h:'Срезаем всё сразу',w:'Убираем весь молодой прирост и почти все побеги вместе с цветочными почками. Это гораздо больше 30%.'},
+ {h:'Следующий сезон',w:'Корни дают столько же сил, сколько раньше, а листьев стало мало. Из мест срезов лезут пучки вертикальных волчков. Цветочные почки срезаны, урожая почти нет, на оставшихся кольчатках плоды мелкие.'},
+ {h:'Ещё через год',w:'Волчки выросли и загустили крону. Цветочные почки на них закладываются поздно и высоко. На местах срезов урожая не будет около 3 лет, а летом придётся прореживать.'}];
+function heavyFrame(n){let s=open(heavyCaps[n-1].h)+T(650,30,heavyCaps[n-1].h,'end','lh');
+ if(n==1)s+=full();
+ if(n==2){s+=full();[[368,172],[155,255],[339,178],[163,271]].forEach(([x,y])=>s+=L(x-10,y-12,x+10,y+12,'cut',3.5));}
+ if(n==3)s+=stump()+wolves(1);
+ if(n==4)s+=stump()+wolves(2);
+ return s+'</svg>'}
+function stepper(id,count,frame,capHtml,label){
+ const root=document.getElementById(id);if(!root)return;
+ const stage=root.querySelector('.stage'),cap=root.querySelector('.cap'),dots=root.querySelector('.dots'),play=root.querySelector('.fplay');
+ let cur=1,timer=null;
+ function draw(){stage.innerHTML=frame(cur);cap.innerHTML=capHtml(cur);dots.textContent=Array.from({length:count},(_,i)=>i+1==cur?'●':'○').join(' ');dots.setAttribute('aria-label',label+' '+cur+' из '+count)}
+ function go(n){cur=((n-1)%count+count)%count+1;draw()}
+ function start(){timer=setInterval(()=>go(cur+1),4500);play.textContent='Пауза'}
+ function stop(){clearInterval(timer);timer=null;play.textContent='Запустить'}
+ root.querySelector('.prev').onclick=()=>{stop();go(cur-1)};
+ root.querySelector('.next').onclick=()=>{stop();go(cur+1)};
+ play.onclick=()=>{timer?stop():start()};
+ draw(); if(reduce){play.textContent='Запустить'}else start();
+}
+const capRYN=c=>`<span class="w">${c.w}</span><span><span class="cut-l">Режем:</span> ${c.y}</span><span><span class="keep-l">Не режем:</span> ${c.n}</span>`;
+stepper('fig-years',5,yearFrame,n=>capRYN(yearCaps[n-1]),'Год');
+stepper('fig-heavy',4,heavyFrame,n=>`<span class="w">${heavyCaps[n-1].w}</span>`,'Кадр');
+
+function exercise(svgId,checkId,resetId,errId,resId,items,svg,badges){
+ const box=document.getElementById(svgId);if(!box)return;
+ let s=svg;
+ items.forEach((e,i)=>s+=`<path class="hit" data-k="${i}" d="${e[2]}" tabindex="0" role="checkbox" aria-checked="false" aria-label="Элемент ${i+1}"/>`);
+ badges.forEach(([x,y],i)=>s+=`<circle data-b="${i}" cx="${x}" cy="${y}" r="11" fill="none" style="stroke:var(--mut)" stroke-width="1"/><text class="lb" x="${x}" y="${y+4}" text-anchor="middle">${i+1}</text>`);
+ box.innerHTML=s+'</svg>';
+ const hits=[...box.querySelectorAll('.hit')],err=document.getElementById(errId),res=document.getElementById(resId);
+ const tog=h=>{h.classList.toggle('on');h.setAttribute('aria-checked',h.classList.contains('on'));err.textContent=''};
+ hits.forEach(h=>{h.addEventListener('click',()=>tog(h));h.addEventListener('keydown',e=>{if(e.key==' '||e.key=='Enter'){e.preventDefault();tog(h)}})});
+ document.getElementById(checkId).onclick=()=>{
+  const sel=new Set(hits.filter(h=>h.classList.contains('on')).map(h=>+h.dataset.k));
+  if(!sel.size){err.textContent='Сначала отметьте хотя бы одну ветвь';return}
+  let ok=0,html='';
+  items.forEach((e,k)=>{const right=(sel.has(k)?1:0)===e[0];if(right)ok++;
+   const b=box.querySelector(`[data-b="${k}"]`);b.style.stroke=right?'var(--new)':'var(--cut)';b.setAttribute('stroke-width','2.5');
+   html+=`<div><span class="${right?'ok':'bad'}">${k+1}. ${right?'Верно':'Неверно'}.</span> ${e[1]}</div>`});
+  res.innerHTML=`<div style="font-weight:700">Правильно: ${ok} из ${items.length}</div>`+html};
+ document.getElementById(resetId).onclick=()=>{hits.forEach(h=>{h.classList.remove('on');h.setAttribute('aria-checked','false')});box.querySelectorAll('[data-b]').forEach(b=>{b.style.stroke='var(--mut)';b.setAttribute('stroke-width','1')});res.innerHTML='';err.textContent=''};
+}
+exercise('exsvg','ex-check','ex-reset','ex-err','ex-res',[
+ [0,'Кольчатки с плодами — плодовая древесина, при правильной обрезке даёт урожай 5–15 лет. Не режем.','M150 270 L230 215 M170 256 L167 231 M205 232 L208 208'],
+ [0,'Двухлетний побег с цветочными почками — урожай следующего года. Не режем.','M232 214 L298 181'],
+ [1,'Длинный прирост этого года можно немного укоротить, чтобы сила шла ближе к центру.','M302 179 L400 135'],
+ [1,'Строго вертикальный волчок из верхней точки ветви. Убираем.','M470 240 L475 80'],
+ [1,'Сухая ветвь. Санитарная обрезка: убираем в любое время.','M362 256 L395 300 L415 296'],
+ [0,'Молодой побег отклоняется наружу — будущая плодовая древесина. Оставляем.','M562 235 L625 180']],
+ `<svg viewBox="0 0 680 340" role="img" aria-label="Ветвь взрослой яблони с шестью элементами для упражнения">`+
+ L(40,280,640,230,'trunk',12)+T(40,315,'старая скелетная ветвь','start')+
+ L(150,270,230,215,'wood3',5)+L(170,256,167,238,'wood3',3)+L(205,232,208,215,'wood3',3)+C(167,231,7,'fruit')+C(208,208,7,'fruit')+
+ L(230,215,300,180,'wood2',4)+C(252,204,4,'bud')+C(279,190,4,'bud')+
+ L(300,180,400,135,'new',3)+L(470,244,475,80,'new',4)+
+ `<polyline points="360,253 395,300 415,296" fill="none" style="stroke:var(--wood2)" stroke-width="3" stroke-dasharray="2 3" stroke-linecap="round"/>`+L(395,300,390,316,'wood2',2)+
+ L(560,237,625,180,'new',2.5),
+ [[140,222],[258,172],[415,122],[500,82],[435,312],[643,168]]);
+
+const X=(s,x)=>s==1?x:680-x;
+function stem(top,g){
+ const m=(top+g)/2;
+ let s=`<path d="M331 ${g} Q336 ${m} 335 ${top} L345 ${top} Q344 ${m} 349 ${g} Z" style="fill:var(--trunk)"/>`;
+ s+=`<path d="M322 ${g} Q332 ${g-4} 334 ${g-14} M358 ${g} Q348 ${g-4} 346 ${g-14}" fill="none" style="stroke:var(--trunk)" stroke-width="3" stroke-linecap="round"/>`;
+ s+=L(240,g,440,g,'mut',1.2)+L(270,g+6,410,g+6,'line',1);
+ s+=L(368,top,368,g,'mut',1)+L(363,top,368,top,'mut',1)+L(363,g,368,g,'mut',1);
+ return s+T(376,m-3,'штамб —','start')+T(376,m+13,'ствол до первых ветвей','start');
+}
+const BR=[
+ {s:[338,296],t:[232,232],b:14,e:[176,272],eb:16,v:[[[242,230],[236,168],3]],tw:[[.5,[-20,-14]]]},
+ {s:[340,290],t:[296,172],b:9,e:[262,192],eb:10,v:[[[304,172],[308,102],3]],tw:[]},
+ {s:[342,296],t:[446,226],b:-16,e:[506,262],eb:-16,v:[[[438,224],[444,152],-3],[[452,226],[468,180],4]],tw:[[.55,[16,16]]]},
+ {s:[340,290],t:[392,176],b:-8,e:[426,200],eb:-10,v:[[[386,176],[380,106],-3]],tw:[]}];
+function qpt(p,q,bend,t){const mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2,dx=q[0]-p[0],dy=q[1]-p[1],l=Math.hypot(dx,dy)||1,c=[mx-dy/l*bend,my+dx/l*bend],u=1-t;return [u*u*p[0]+2*u*t*c[0]+t*t*q[0],u*u*p[1]+2*u*t*c[1]+t*t*q[1]]}
+const at=(p,q,f)=>[p[0]+(q[0]-p[0])*f,p[1]+(q[1]-p[1])*f];
+function cutAt(p,q,f){const c=at(p,q,f),dx=q[0]-p[0],dy=q[1]-p[1],l=Math.hypot(dx,dy);return L(c[0]-dy/l*10,c[1]+dx/l*10,c[0]+dy/l*10,c[1]-dx/l*10,'cut',3)}
+function chalice(st){
+ let s=stem(290,352);
+ BR.forEach((r,i)=>{
+  const out=r.t[0]<340?-1:1;
+  s+=seg(r.s,r.t,r.b,'wood3',i%2?5:7);
+  r.tw.forEach(([f,d])=>{const a=qpt(r.s,r.t,r.b,f);s+=seg(a,[a[0]+d[0],a[1]+d[1]],2,'wood3',2)});
+  const fr=i==1||i==3?5:6;
+  const fs=(pt,sz)=>{const q=[pt[0]+out*9,pt[1]+10];return seg(pt,q,2*out,'new',2)+C(q[0],q[1]+sz+2,sz,'fruit')};
+  const bent=(f)=>seg(r.t,r.e,r.eb,'wood2',3)+(f?fs(r.e,fr+1)+fs(at(r.t,r.e,.68),fr)+seg(at(r.t,r.e,.4),[at(r.t,r.e,.4)[0]+out*3,at(r.t,r.e,.4)[1]-11],2,'new',2):'');
+  const verts=()=>r.v.map(([a,c,b])=>seg(a,c,b,'new',i%2?2.5:3.2)).join('');
+  if(st=='y1')s+=verts();
+  if(st=='y2'||st=='y4')s+=bent(true)+verts();
+  if(st=='harv')s+=bent(false)+verts()+cutAt(r.t,r.e,.18);
+  if(st=='hb')s+=bent(false)+verts();
+  if(st=='hcut')s+=bent(false)+verts()+cutAt(r.t,r.e,.18)+r.v.map(([a,c])=>cutAt(a,c,.15)).join('');
+  if(st=='hnew'||st=='hfruit'){
+   [[out*22,-46],[out*4,-58],[-out*14,-50]].forEach((v,j)=>{const p=[r.t[0]-out*j*5,r.t[1]+1];
+    if(st=='hnew')s+=seg(p,[p[0]+v[0],p[1]+v[1]],3*out,'new',2.2);
+    else{const q=[p[0]+out*(50-j*16),p[1]+(36-j*7)];const g=[q[0]+out*7,q[1]+8];s+=seg(p,q,-10*out,'wood2',2.2)+seg(q,g,2*out,'new',1.8)+C(g[0],g[1]+6,4.5,'fruit')}});
+   if(st=='hfruit')s+=seg([r.t[0]-out*8,r.t[1]],[r.t[0]-out*10,r.t[1]-62],3,'new',2.6);
+  }
+ });
+ if(['y1','y2','harv','y4'].includes(st))s+=T(236,154,'побег этого года');
+ if(['y2','harv','y4'].includes(st))s+=T(150,306,'двухлетний побег');
+ return s;
+}
+const everCaps=[
+ {h:'Год 1',st:'y1',w:'Ближе к центру кроны выросли молодые, почти вертикальные побеги. На них только листья.',y:'Ничего. Летом немного прореживаем, если загущено.',n:'Молодые вертикальные побеги — урожай следующего года.'},
+ {h:'Год 2: урожай',st:'y2',w:'Весной у концов прошлогодних побегов выросли короткие побеги с цветками, на них плоды. Под их весом побеги склонились к краю кроны. Рядом выросли новые вертикальные побеги.',y:'Пока ничего, ждём сбора урожая.',n:'Новые вертикальные побеги.'},
+ {h:'После сбора урожая',st:'harv',w:'Плоды собраны. На отплодоносившем побеге их больше не будет.',y:'Отплодоносивший побег — до места, где растёт молодой вертикальный.',n:'Молодой вертикальный побег.'},
+ {h:'Год 3: урожай',st:'y4',w:'Прошлогодний вертикальный побег дал у конца короткие побеги с плодами и склонился под урожаем. В центре снова выросли новые. Цикл повторяется каждый год.',y:'После сбора — снова отплодоносившие побеги.',n:'Новые вертикальные побеги.'}];
+stepper('fig-ever',4,n=>open(everCaps[n-1].h)+T(650,30,everCaps[n-1].h,'end','lh')+chalice(everCaps[n-1].st)+'</svg>',n=>capRYN(everCaps[n-1]),'Кадр');
+const everHeavy=[
+ {h:'До обрезки',st:'hb',w:'Урожай собран. Есть отплодоносившие побеги и молодые вертикальные — урожай следующего года.'},
+ {h:'Срезаем всё сразу',st:'hcut',w:'Срезаем и отплодоносившие, и молодые вертикальные побеги.'},
+ {h:'Следующий год',st:'hnew',w:'Из мест срезов выросли новые побеги, но плодоносить им только через год. Урожая нет.'},
+ {h:'Ещё через год',st:'hfruit',w:'Новые побеги склонились под урожаем. Урожай вернулся, но год потерян. Дерево не отдыхало: просто срезали все побеги на смену.'}];
+stepper('fig-ever-heavy',4,n=>open(everHeavy[n-1].h)+T(650,30,everHeavy[n-1].h,'end','lh')+chalice(everHeavy[n-1].st)+'</svg>',n=>`<span class="w">${everHeavy[n-1].w}</span>`,'Кадр');
+
+exercise('exsvg2','ex2-check','ex2-reset','ex2-err','ex2-res',[
+ [1,'Отплодоносивший побег: плодов на нём больше не будет. Срезаем до молодого вертикального.','M250 220 L190 265'],
+ [0,'Молодой вертикальный побег — урожай следующего года. Не режем.','M262 222 L258 145'],
+ [0,'Скелетная ветвь — основа чаши. Не режем.','M345 296 L428 222'],
+ [1,'Сухая ветвь. Санитарная обрезка: убираем в любое время.','M302 253 L280 283 L264 289'],
+ [1,'Три побега из одной точки — загущение. Один лишний убираем, остальные оставляем на смену.','M424 218 L424 140'],
+ [0,'На этом побеге плоды ещё дозревают. Режем после сбора.','M432 220 L492 262']],
+ `<svg viewBox="0 0 680 350" role="img" aria-label="Чаша мандарина с шестью элементами для упражнения">`+
+ stem(300,336)+seg([340,300],[250,220],20,'wood3',7)+seg([340,300],[430,220],-20,'wood3',7)+seg([340,300],[298,184],8,'wood3',5)+seg([340,300],[388,182],-8,'wood3',5)+seg([298,184],[304,116],3,'new',2.6)+seg([388,182],[384,120],-3,'new',2.6)+
+ seg([250,220],[190,265],15,'wood2',3.5)+seg([262,222],[258,145],4,'new',3.5)+
+ `<polyline points="302,253 280,283 264,289" fill="none" style="stroke:var(--wood2)" stroke-width="3" stroke-dasharray="2 3" stroke-linecap="round"/>`+
+ seg([420,222],[410,152],-3,'new',3)+seg([424,220],[424,140],0,'new',3)+seg([428,222],[440,154],3,'new',3)+
+ seg([432,220],[492,262],-15,'wood2',3.5)+seg([489,259],[498,269],2,'new',2)+C(499,278,7,'fruit')+seg([474,248],[482,258],2,'new',2)+C(483,266,6,'fruit'),
+ [[170,236],[238,140],[395,282],[252,300],[424,120],[520,256]]);
+})();
+
+</script>
+</body>
+</html>
