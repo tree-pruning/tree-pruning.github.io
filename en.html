@@ -1,0 +1,1916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pruning fruit trees — a course by Daria Borisova</title>
+<meta name="description" content="A course on pruning fruit trees: 5 stages from inspection to the cut, a tree card with tips and PDF cheat sheets. By gardener Daria Borisova.">
+<meta property="og:title" content="Pruning fruit trees — a course by Daria Borisova">
+<meta property="og:description" content="5 stages from inspection to the cut, a tree card with tips and PDF cheat sheets.">
+<meta property="og:image" content="hero.jpg">
+<meta name="theme-color" content="#3b3a20">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: спокойный садовый учебник — уверенно, по делу, с Дашиной интонацией
+   IDEA: полевая тетрадь садовода, которую берут с собой к дереву
+   PICTURE: ветвь яблони по годам приростов с красной чертой среза
+   COLOUR and TYPE: листовая зелень + кора, красный — только для срезов; Rubik — мягкий, дружелюбный
+   LAYOUT: зелёная шапка с ветвью → полка шпаргалок → оглавление → спокойная колонка текста */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f5ee,#14140e);--ink:light-dark(#26261a,#ecebdf);--mut:light-dark(#66644f,#b0ae98);
+--g:light-dark(#5b5a2e,#c2bf86);--g2:light-dark(#ebe9d8,#24241a);--line:light-dark(#dad7c3,#35352a);
+--deep:light-dark(#3b3a20,#1a1a10);--card:light-dark(#ffffff,#1c1c14);--red:light-dark(#c8402b,#ff7a62);--fruit:#e8893a;--new:light-dark(#5a962a,#8dc650);--wood2:light-dark(#9c978c,#7d7970);--wood3:light-dark(#5e5a52,#b7b1a5);--trunk:light-dark(#46423b,#d3cdc1);--bud:light-dark(#cf4c7a,#e86a97);--cut:light-dark(#d63f38,#f2625a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Rubik",system-ui,sans-serif;font-variant-numeric:lining-nums;overflow-x:clip}
+h1,h2,h3,h4{font-variant-numeric:lining-nums;font-family:"Rubik",serif;font-weight:500;line-height:1.15;text-wrap:balance}
+a{color:var(--g)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:#2f6fa3;color:#fff;min-height:clamp(380px,46vw,560px);display:flex;align-items:center;padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:20% 35%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,40,64,0) 30%,rgba(18,40,64,.55) 62%,rgba(18,40,64,.7) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;max-width:1180px;display:flex;justify-content:flex-end}
+.hero-t{max-width:480px;text-shadow:0 1px 12px rgba(10,25,40,.35)}
+.credit{position:absolute;z-index:1;right:12px;bottom:8px;font-size:12px;color:rgba(255,255,255,.75)}
+@media(max-width:760px){.hero{display:block;padding:0;min-height:0;background:var(--deep)}.hero-bg{position:relative;height:240px;object-position:15% 30%}.hero::after{display:none}.hero .wrap{padding:22px max(5vw,16px) 28px}.hero-t{text-shadow:none}.credit{top:214px;bottom:auto}}
+.hero h1{font-size:clamp(34px,4vw,50px);line-height:1.05;margin:0 0 14px;font-weight:500}
+.hero p{margin:0 0 10px;max-width:30em;color:#eef4f8;font-size:18px;line-height:1.45}
+.hero .by{color:#fff;font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:16px;padding:0;list-style:none;color:#eef4f8;font-size:15px}
+.facts b{color:#fff;font-family:"Rubik";font-weight:500;font-size:20px;margin-right:6px}
+
+/* pdf shelf */
+.shelf{background:var(--g2)}
+.shelf h2{font-size:clamp(26px,3vw,34px);margin:0 0 6px}
+.shelf>.wrap>p{margin:0 0 22px;color:var(--mut)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{position:relative;display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 20px 20px;text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px -14px rgb(0 0 0/.35)}
+.card:focus-visible,.chip:focus-visible,.toc a:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.card b{font:500 19px/1.2 "Rubik",serif;padding-right:48px}
+.card>span{color:var(--mut);font-size:15px}
+.card .pg{position:absolute;top:20px;right:18px;font-size:13px;white-space:nowrap}
+.btn{margin-top:auto;padding-top:14px;display:flex;align-items:center;gap:8px;color:var(--g)!important;font-weight:600;font-size:16px!important}
+.ic{width:18px;height:18px;flex:none;background:currentColor;-webkit-mask:var(--dl) center/contain no-repeat;mask:var(--dl) center/contain no-repeat;
+--dl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12M6 10l6 6 6-6M4 21h16'/%3E%3C/svg%3E")}
+.msg{min-height:1.5em;margin:12px 0 0;font-size:15px;color:var(--mut)}
+
+
+/* article */
+.layout{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:270px minmax(0,760px);gap:clamp(32px,5vw,64px);justify-content:center;padding:clamp(24px,4vw,48px) max(5vw,16px) 80px}
+.side{position:sticky;top:20px;align-self:start;max-height:calc(100vh - 40px);overflow:auto;scrollbar-width:thin}
+.side-d summary{list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:12px}
+.side-d summary::-webkit-details-marker{display:none}
+.side-d summary b{font:500 23px "Rubik",serif}
+#prog-s{display:none;color:var(--mut);font-size:15px}
+.prog{display:grid;gap:6px;margin-bottom:14px;font-size:15px;color:var(--mut)}
+.bar{height:4px;border-radius:2px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--g);transition:width .4s}
+.toc{display:grid;gap:2px}
+.toc a{display:grid;grid-template-columns:22px 1fr;align-items:center;gap:10px;min-height:44px;padding:6px 10px;border-radius:10px;text-decoration:none;color:var(--ink);font-size:17px;line-height:1.25}
+.toc a span{width:18px;height:18px;justify-self:center;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--line);font:500 14px "Rubik",sans-serif;color:var(--g)}
+.toc a:hover{background:var(--g2)}
+.toc a.on{background:var(--g2);font-weight:500}
+.toc a.on span{border-color:var(--g)}
+.toc a.ok span{background:var(--g);border-color:var(--g);color:var(--bg);font-size:0}
+.toc a.ok span::after{content:"✓";font-size:12px}
+.toc a:focus-visible,.pdfs a:focus-visible,.sec-nav a:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.pdfs{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);display:grid;gap:4px}
+.pdfs b{font:500 18px "Rubik",serif;margin-bottom:4px}
+.pdfs a{display:grid;grid-template-columns:18px 1fr;gap:10px;align-items:start;padding:6px 0;text-decoration:none;color:var(--ink);font-size:15px;line-height:1.3}
+.pdfs a .ic{color:var(--g);margin-top:1px}
+.pdfs a:hover{color:var(--g)}
+.pdfs a small{display:block;color:var(--mut);font-size:13px}
+.msg{font-size:14px;margin:6px 0 0}
+main{min-width:0}
+.sec{display:none}
+.sec.cur{display:block;animation:fade .3s}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sec-nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:44px;padding-top:20px;border-top:1px solid var(--line)}
+.sec-nav .sp{flex:1}
+.done{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:4px 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--mut);font:500 15px "Rubik",sans-serif;cursor:pointer}
+.done .box{width:16px;height:16px;border:1.5px solid currentColor;border-radius:4px;display:grid;place-items:center;font-size:12px;line-height:1}
+.done:hover{border-color:var(--g);color:var(--g)}
+.done.on{border-color:var(--g);color:var(--g)}
+.done.on .box{background:var(--g);border-color:var(--g);color:var(--bg)}
+.done.on .box::after{content:"✓"}
+.sec-nav a{display:inline-flex;align-items:center;min-height:44px;padding:6px 18px;border-radius:10px;text-decoration:none;font-weight:700;font-size:16px}
+.sec-nav .prev{color:var(--g)}
+.sec-nav .next{background:var(--g);color:var(--bg)}
+@media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr);gap:20px}.side{position:static;max-height:none;overflow:visible;border:1px solid var(--line);border-radius:14px;padding:12px 16px;background:var(--card)}.side-d summary{margin:0;cursor:pointer;min-height:36px;align-items:center}.side-d[open] summary{margin-bottom:12px}#prog-s{display:inline}.side-d[open] #prog-s{display:none}.sec-nav .sp{display:none}.sec-nav .done{width:100%;justify-content:center}.sec-nav a{flex:1;justify-content:center}}
+h2{font-size:clamp(28px,3.4vw,40px);margin:0 0 20px;display:flex;gap:14px;align-items:baseline}
+.sn{font-family:"Rubik",sans-serif;font-weight:500;flex:none;display:inline-grid;place-items:center;width:1.25em;height:1.25em;border-radius:50%;background:var(--g);color:var(--bg);font-size:.8em;transform:translateY(.05em)}
+h3{font-size:24px;margin:38px 0 12px}
+h4{font-size:19px;margin:28px 0 8px}
+p,ul,ol{margin:0 0 14px}
+ul,ol{padding-left:1.3em}
+li{margin:0 0 6px}
+li::marker{color:var(--g)}
+ol li::marker{font-weight:600}
+strong,b{font-weight:600}
+em{color:var(--g);font-style:normal;font-weight:600}
+
+.ph{margin:24px 0}
+.ph-box{height:110px;border:2px dashed var(--line);border-radius:14px;display:grid;place-items:center;
+background:repeating-linear-gradient(135deg,transparent 0 14px,color-mix(in srgb,var(--g2) 70%,transparent) 14px 15px)}
+.ph-k{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--mut);white-space:nowrap}
+figcaption{margin-top:8px;font-size:15px;color:var(--mut)}
+.video{margin:24px 0}
+.video-box{aspect-ratio:16/9;border-radius:14px;background:var(--deep);color:#e9e7d6;display:grid;place-content:center;justify-items:center;gap:12px;font-size:15px}
+.play{width:68px;height:68px;border-radius:50%;background:#f3f2e8;position:relative}
+.play::after{content:"";position:absolute;left:27px;top:21px;border:13px solid transparent;border-left:20px solid var(--deep);border-right:0}
+
+.myth{margin:26px 0;padding:18px 20px;border-radius:14px;background:var(--g2)}
+.myth p{margin:0}
+.myth-q{font:500 19px/1.35 "Rubik",serif;margin-bottom:8px!important}
+.tag{display:inline-block;margin-right:10px;padding:2px 9px;border-radius:6px;background:var(--red);color:#fff;font:600 13px/1.6 "Rubik";vertical-align:2px}
+
+.chip{display:flex;align-items:center;gap:14px;margin:20px 0;padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:var(--card);text-decoration:none;color:var(--ink)}
+.chip .ic{width:22px;height:22px;color:var(--g)}
+.chip b{display:block;font-weight:600}
+.chip small{display:block;color:var(--mut);font-size:14px}
+.chip:hover{border-color:var(--g)}
+
+.scroll{overflow-x:auto;margin:16px 0 20px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}
+th{text-align:left;font-weight:600;background:var(--g);color:var(--bg);padding:9px 12px;vertical-align:bottom}
+td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.wide{margin-inline:calc(50% - min(48vw,620px))}
+.crops{font-size:14px}
+.crops td:first-child{font:500 16px "Rubik",serif}
+.crops tr.grp td{background:var(--g2);color:var(--g);font:600 14px "Rubik";padding:6px 12px}
+.notes{font-size:15px;color:var(--mut)}
+.notes b{color:var(--ink)}
+.src{font-size:13px}
+
+/* progress */
+.done:focus-visible,.tgl:focus-visible,.acc summary:focus-visible,.ck-reset:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+/* accordion */
+.acc-tools{display:flex;justify-content:flex-end;margin:22px 0 6px}
+.tgl{background:none;border:0;color:var(--g);font:500 15px "Rubik",sans-serif;cursor:pointer;min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:3px}
+.acc{border-top:1px solid var(--line)}
+.acc:last-of-type{border-bottom:1px solid var(--line)}
+.acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:10px 2px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary h3{margin:0;font-size:23px}
+.acc summary::after{content:"";flex:none;width:30px;height:30px;border-radius:50%;background:var(--g2) no-repeat center/14px;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235b5a2e' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E");transition:transform .25s}
+.acc[open] summary::after{transform:rotate(45deg)}
+.acc summary:hover h3{color:var(--g)}
+.acc-b{padding:2px 0 22px}
+.acc-b>h4:first-child{margin-top:8px}
+
+/* checklist */
+.ck{margin:22px 0;padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.ck-head{display:grid;gap:2px;margin-bottom:12px}
+.ck-tag{justify-self:start;font-size:13px;font-weight:700;color:var(--g);background:var(--g2);border-radius:6px;padding:1px 8px}.ck-head b{font:500 24px/1.15 "Rubik",serif}.ck-head span{color:var(--mut);font-size:16px}
+.ck-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0 16px;margin-bottom:6px}
+.ck-body{border-top:1px solid var(--line);padding-top:6px}
+.ck-foot{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin-top:14px}
+.ck-foot .ck-reset{margin:0}
+.ck-pdf{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--g);font-weight:700;text-decoration:none}
+.ck fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:14px 0 10px;display:grid;gap:0}
+.ck legend{float:left;width:100%;font:500 21px "Rubik",serif;margin-bottom:6px;display:flex;gap:10px;align-items:baseline}
+.ck legend span{color:var(--g);font-variant-numeric:lining-nums}
+.ck .row{display:flex;gap:12px;align-items:flex-start;min-height:40px;padding:7px 0;cursor:pointer;line-height:1.35}
+.ck .row input{flex:none;width:22px;height:22px;margin:0;accent-color:var(--g)}
+.ck .txt,.karta .txt{display:grid;gap:4px;margin:6px 0 8px;font-size:15px;color:var(--mut)}
+.ck .txt input,.ck .txt textarea,.karta .txt input{font:16px "Rubik",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 11px;min-height:44px;width:100%;resize:vertical}
+.ck .txt input:focus,.ck .txt textarea:focus,.karta .txt input:focus{outline:2px solid var(--g);outline-offset:1px}
+.ck .hint{color:var(--mut);font-size:16px;margin:0 0 4px}
+.ck .note{background:var(--g2);border-radius:10px;padding:9px 13px;font-size:16px;margin:8px 0 0}
+.ck .sub{font-weight:700;color:var(--mut);margin:10px 0 0;font-size:15px}
+.ck-out{margin-top:10px;padding:14px 18px;border-radius:12px;background:var(--g2)}
+.ck-out b{font:500 19px "Rubik",serif}
+.ck-out ul{margin:6px 0 0}
+.ck-out li.warn{color:var(--red);font-weight:700}
+.ck-reset{margin-top:12px;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--mut);font:500 15px "Rubik",sans-serif;cursor:pointer}
+/* algorithm */
+.algo{margin:22px 0;display:grid;gap:0}
+.st{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.st-n{width:40px;height:40px;border-radius:50%;background:var(--g);color:var(--bg);display:grid;place-items:center;font:500 21px "Rubik",serif;font-variant-numeric:lining-nums}
+.st h4{margin:4px 0 2px;font-size:22px}
+.st-q{font-style:italic;color:var(--g);margin:0 0 8px!important}
+.st-out{background:var(--g2);border-radius:10px;padding:8px 12px;margin-top:8px!important}
+.st p{margin:0 0 8px}
+.qa{list-style:none;padding:0;margin:10px 0 0;counter-reset:q;border-bottom:1px solid var(--line)}
+.qa li{counter-increment:q;display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:4px 20px;padding:11px 0;margin:0;border-top:1px solid var(--line);line-height:1.45}
+.qa li>b{font-weight:700}
+.qa li span b{font-weight:700}
+@media(max-width:600px){.qa li{grid-template-columns:minmax(0,1fr)}}
+.st .warn{border:1.5px solid var(--red);border-radius:10px;padding:8px 12px;margin-top:8px}
+.st .warn b{color:var(--red)}
+/* trees + advice + tree card */
+.tree-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 12px;padding:10px 12px;border-radius:10px;background:var(--g2)}
+.tree-bar label{display:flex;align-items:center;gap:10px;font-weight:700;font-size:16px}
+.tree-sel{font:16px "Rubik",sans-serif;min-height:40px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);max-width:240px}
+.tree-add,.k-dl,.k-del,.k-yes,.k-no{min-height:40px;padding:4px 14px;border-radius:8px;border:1px solid var(--g);background:transparent;color:var(--g);font:700 15px "Rubik",sans-serif;cursor:pointer}
+.k-dl{background:var(--g);color:var(--bg);min-height:46px;padding:6px 20px;font-size:16px}
+.k-del,.k-yes{border-color:var(--red);color:var(--red)}
+.k-no{border-color:var(--line);color:var(--mut)}
+.ck-adv{margin-top:12px;padding:12px 16px;border-radius:12px;background:#fff7e8;border:1px solid #f0d9a8}
+:root[data-theme=dark] .ck-adv{background:#2a2414;border-color:#5a4a22}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ck-adv{background:#2a2414;border-color:#5a4a22}}
+.ck-adv b{font:500 19px "Rubik",serif}
+.ck-adv ul{margin:4px 0 0}.ck-adv li{margin:0 0 4px}
+.ck-adv li.warn{color:var(--red);font-weight:700}
+.ck-map{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--g);text-decoration:none}
+.karta{margin:10px 0}
+.k-lead{margin:0 0 14px;color:var(--mut)}
+.k-name{max-width:420px}
+.k-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:10px 0 20px}
+.k-msg{color:var(--mut);font-size:15px}
+.k-st{border-top:1px solid var(--line);padding:16px 0}
+.k-st h4{margin:0 0 8px;font-size:22px}
+.k-g{margin:0 0 6px}.k-g b{display:block;font-size:14px;color:var(--mut)}.k-g p{margin:0}
+.k-empty{color:var(--mut)}
+.k-danger{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.k-confirm{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.k-confirm[hidden]{display:none}
+.k-blank{margin-top:18px;color:var(--mut);font-size:16px}
+/* animations and exercises */
+.anim{margin:22px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.anim .svgwrap{overflow-x:auto}
+.anim svg{display:block;width:100%;height:auto;min-width:480px}
+.anim .lb{fill:var(--mut);font:13px "Rubik",sans-serif}
+.anim .lh{fill:var(--ink);font:700 16px "Rubik",sans-serif}
+.anim .ctrl{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.anim button{font:15px "Rubik",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;min-height:40px;padding:4px 14px;cursor:pointer}
+.anim button:hover{border-color:var(--g)}
+.anim .dots{font-size:14px;color:var(--mut);letter-spacing:.15em;min-width:90px;text-align:center}
+.anim .fplay{margin-left:auto}
+.anim .cap{font-size:16px;display:flex;flex-direction:column;gap:4px}
+.anim .cap .w{color:var(--mut)}
+.cut-l{color:var(--cut);font-weight:700}.keep-l{color:var(--new);font-weight:700}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mut)}
+.legend span{white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:16px;height:4px;border-radius:2px}
+.legend .dot{display:inline-block;width:10px;height:10px;border-radius:50%}
+.dash{display:inline-block;width:16px;border-top:3px dashed var(--cut)}
+.hit{stroke:transparent;stroke-width:22;fill:none;cursor:pointer;stroke-linecap:round;pointer-events:stroke}
+.hit:hover{stroke:color-mix(in srgb,var(--cut) 18%,transparent)}
+.hit.on{stroke:color-mix(in srgb,var(--cut) 40%,transparent)}
+.anim .res{font-size:16px;display:flex;flex-direction:column;gap:4px}
+.anim .ok{color:var(--new);font-weight:700}.anim .bad{color:var(--cut);font-weight:700}
+.anim .err{font-size:14px;color:var(--cut)}
+.exr h4{margin:26px 0 4px;font-size:20px}
+@media(max-width:600px){.anim .fplay{margin-left:0}}
+.pic{margin:22px 0}.pic img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff}
+
+@media(max-width:900px){.pic.wide{margin-inline:0}}
+@media(max-width:600px){.pic.wide a{display:block;overflow-x:auto}.pic.wide img{min-width:720px}}
+/* algorithm scheme */
+.asch{margin:24px 0}
+.asch-flow{display:grid;gap:0}
+.as-card{border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden}
+.as-h{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--g2)}
+.as-h b{font-weight:500;font-size:19px}
+.as-n{flex:none;width:32px;height:32px;border-radius:50%;background:var(--g);color:var(--bg);display:grid;place-items:center;font-weight:500}
+.as-b{padding:14px 16px}
+.as-b p{margin:0}
+.as-steps,.as-passes,.as-list,.as-q,.as-chips{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.as-steps{counter-reset:s}
+.as-steps li{counter-increment:s;display:grid;grid-template-columns:28px 1fr;column-gap:10px;padding:8px 12px;border-radius:10px;background:var(--bg);margin:0}
+.as-steps li::before{content:counter(s);grid-row:span 2;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--g);color:var(--g);display:grid;place-items:center;font-size:14px;font-weight:500}
+.as-steps li span{color:var(--mut);font-size:15px}
+.as-warn{margin-top:10px!important;padding:10px 12px;border-radius:10px;border:1.5px solid var(--red);color:var(--red);font-weight:600;font-size:16px}
+.as-q li,.as-list li{padding:9px 12px;border-radius:10px;background:var(--bg);margin:0;font-weight:500}
+.as-lead{font-weight:600;margin-bottom:8px!important}
+.as-chips{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.as-chips li{padding:9px 12px;border-radius:999px;border:1.5px solid var(--g);color:var(--g);text-align:center;margin:0;font-weight:500}
+.as-passes{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:p}
+.as-passes li{counter-increment:p;display:grid;grid-template-columns:28px 1fr;column-gap:10px;padding:8px 12px;border-radius:10px;background:var(--bg);margin:0;align-items:start}
+.as-passes li::before{content:counter(p);grid-row:span 2;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--line);color:var(--mut);display:grid;place-items:center;font-size:14px}
+.as-passes li.al::before{background:var(--g);border-color:var(--g);color:var(--bg)}
+.as-passes li b{font-weight:500;font-size:16px}
+.as-passes li span{color:var(--mut);font-size:14px}
+.as-out{margin-top:10px!important;padding:10px 12px;border-radius:10px;background:var(--g2)}
+.as-arrow{height:26px;position:relative}
+.as-arrow::before{content:"";position:absolute;left:31px;top:3px;bottom:7px;border-left:2px solid var(--g)}
+.as-arrow::after{content:"";position:absolute;left:26px;bottom:2px;border:6px solid transparent;border-top:8px solid var(--g);border-bottom:0}
+.as-qs{margin-top:16px;padding:14px 16px;border-radius:14px;background:#fff7e8;border:1px solid #f0d9a8}
+:root[data-theme=dark] .as-qs{background:#2a2414;border-color:#5a4a22}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .as-qs{background:#2a2414;border-color:#5a4a22}}
+.as-qs b{display:block;font-weight:600;margin-bottom:6px}
+.as-qs ol{margin:0;padding-left:1.3em}.as-qs li{margin:0 0 4px}
+/* skeleton scheme */
+.sksch{margin:24px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.sk-wrap{overflow-x:auto}
+.sksch svg{display:block;width:100%;height:auto;min-width:560px}
+.sk-trunk{fill:none;stroke:var(--trunk);stroke-linecap:round}
+.sk-br{fill:none;stroke:var(--wood3);stroke-linecap:round}
+.sk-bad{fill:none;stroke:var(--cut);stroke-linecap:round}
+.sk-ground{stroke:var(--line);stroke-width:2;fill:none}
+.sk-space{fill:var(--g2);opacity:.8}
+.sk-inset{fill:var(--g2);stroke:var(--g);stroke-width:1.5}
+.sk-hub{fill:var(--g)}
+.sk-h{font:500 20px "Rubik",sans-serif;fill:var(--ink)}
+.sk-l{font:15px "Rubik",sans-serif;fill:var(--ink)}
+.sk-l.bad{fill:var(--cut)}.sk-l.ok{fill:var(--g)}
+.sk-lead-bad,.sk-arc-bad{fill:none;stroke:var(--cut);stroke-width:1.5}
+.sk-lead-ok,.sk-arc-ok,.sk-brace{fill:none;stroke:var(--g);stroke-width:1.5}
+.sk-arh{fill:var(--cut)}.sk-agh{fill:var(--g)}
+/* author hello */
+.hello{padding:clamp(24px,3vw,40px) max(5vw,16px) 0}
+.hello-in{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:center;padding:clamp(18px,2.5vw,28px);border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.hello-ph{width:clamp(110px,13vw,160px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid var(--g2)}
+.hello blockquote{margin:0}
+.hello blockquote p{margin:0 0 10px;font-size:18px;line-height:1.55}
+.hello blockquote footer{background:none;padding:0;display:grid;gap:2px;margin-top:4px}
+.hello blockquote footer b{color:var(--ink);font-weight:600;font-size:17px}
+.hello blockquote footer span{color:var(--mut);font-size:15px}
+.hello-links{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:14px}
+.hello-btn{display:inline-flex;align-items:center;min-height:44px;padding:6px 18px;border-radius:10px;background:var(--g);color:var(--bg);font-weight:600;text-decoration:none}
+.hello-ig{display:inline-flex;align-items:center;min-height:44px;color:var(--g);font-weight:600}
+@media(max-width:600px){.hello-in{grid-template-columns:minmax(0,1fr);justify-items:start}.hello blockquote p{font-size:17px}}
+.fn{font-size:15px;color:var(--mut);margin:-6px 0 18px;line-height:1.5}
+.fn sup,td sup,li sup{color:var(--g);font-weight:600}
+.lang{position:absolute;z-index:3;top:14px;right:16px;display:flex;gap:2px;background:rgba(20,22,12,.45);border-radius:999px;padding:3px}
+.lang a{display:inline-grid;place-items:center;min-width:44px;min-height:36px;border-radius:999px;color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+.lang a.on{background:#fff;color:#26261a}
+.lang a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+footer{background:var(--deep);color:#e9e7d6;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}.wide{margin-inline:0}}
+@media(max-width:600px){body{font-size:16.5px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut);font:400 13px "Rubik"}.stack td:empty{display:none}.crops tr.grp td{padding-inline-start:0}.crops tr.grp td::before{display:none}.crops tr{border-bottom:1px solid var(--line)}}
+@media(prefers-reduced-motion:reduce){.sec.cur{animation:none}html{scroll-behavior:auto}.card{transition:none}.card:hover{transform:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="hero">
+<nav class="lang" aria-label="Language / Язык"><a href="index.html" class="" hreflang="ru" lang="ru">RU</a><a href="en.html" class="on" hreflang="en" lang="en">EN</a></nav>
+<img class="hero-bg" src="hero.jpg" srcset="hero-m.jpg 900w, hero.jpg 2000w" sizes="100vw" alt="An apple branch with ripe red apples against the sky">
+<div class="wrap">
+<div class="hero-t">
+<h1>Pruning fruit trees</h1>
+<p>How to understand what a tree needs, when to prune it and how to cut so that it stays healthy and fruits every year.</p>
+<p class="by">A course by gardener Dasha</p>
+<ul class="facts"><li><b>5</b>pruning stages</li><li><b>8</b>passes over the canopy</li><li><b>12</b>crops in the table</li></ul>
+</div>
+</div>
+<span class="credit">Photo: David Wilson, Unsplash</span>
+</header>
+<section class="hello" aria-label="A word from the author">
+<div class="hello-in">
+<img class="hello-ph" src="dasha.jpg" alt="Daria Borisova in a straw hat in the garden">
+<blockquote>
+<p>Hi! I'm Dasha, a gardener. In this course I've put together what I do myself when I walk up to a tree with secateurs: first I look at what tree it is and how it's doing, decide what I want from it, choose the time — and only then cut.</p>
+<p>Go through the stages, fill in the card for your tree, and if something isn't clear — ask me.</p>
+<footer><b>Daria Borisova</b><span>Expert in private garden and plant care</span></footer>
+<div class="hello-links"><a class="hello-btn" href="https://t.me/ptitsa_nevelitsa" target="_blank" rel="noopener">Ask Dasha a question</a><a class="hello-ig" href="https://www.instagram.com/deda.land/" target="_blank" rel="noopener">Instagram · @deda.land</a></div>
+</blockquote>
+</div>
+</section>
+
+<div class="layout">
+<aside class="side">
+<details class="side-d" id="side-d" open>
+<summary><b>Contents</b><span id="prog-s">0 done of 9</span></summary>
+<div class="side-b">
+<div class="prog"><div class="bar"><i id="bar"></i></div><span id="prog-t">0 done of 9</span></div>
+<nav class="toc" aria-label="Course sections"><a href="#zachem"><span aria-hidden="true"></span>Why prune</a><a href="#algoritm"><span aria-hidden="true"></span>Algorithm</a><a href="#etap1"><span aria-hidden="true"></span>Stage 1. Inspection</a><a href="#etap2"><span aria-hidden="true"></span>Stage 2. Task</a><a href="#etap3"><span aria-hidden="true"></span>Stage 3. Timing</a><a href="#etap4"><span aria-hidden="true"></span>Stage 4. Which branches</a><a href="#etap5"><span aria-hidden="true"></span>Stage 5. Cut and tools</a><a href="#karta"><span aria-hidden="true"></span>Tree card</a><a href="#spravochnik"><span aria-hidden="true"></span>Glossary</a></nav>
+<div class="pdfs"><b>PDF cheat sheets</b><a class="dl" href="algorithm-A4.pdf" data-file="algorithm" data-title="Pruning algorithm"><span class="ic" aria-hidden="true"></span><span>Pruning algorithm<small>5 stages: what we do and what we get</small></span></a><a class="dl" href="tree-card-A4.pdf" data-file="tree-card" data-title="Tree card — blank"><span class="ic" aria-hidden="true"></span><span>Tree card — blank<small>Summaries of all stages, fillable fields</small></span></a><a class="dl" href="crops-A4.pdf" data-file="crops" data-title="Crops: where the crop is and when to prune"><span class="ic" aria-hidden="true"></span><span>Crops: where the crop is and when to prune<small>12 crops, two climates</small></span></a><p class="msg" id="msg" role="status"></p></div>
+</div>
+</details>
+</aside>
+<main id="main">
+
+<section class="sec" id="s-zachem" data-id="zachem" aria-labelledby="zachem"><h2 id="zachem">Why we prune fruit trees</h2>
+<figure class="video"><div class="video-box"><span class="play" aria-hidden="true"></span><span>Video coming soon</span></div><figcaption>Intro video: Dasha explains why fruit trees need pruning</figcaption></figure>
+
+<p><strong>Pruning is a must.</strong> A fruit tree that you want to be healthy, productive and easy to care for is pruned every year.</p>
+<p>A tree's biological task is to produce offspring. Once it has fruited, it considers the job done and can rest. If you don't stimulate it, year after year there is less fruit and it gets worse, new shoots gradually stop appearing, and dormant buds stay asleep.</p>
+<p>In response to a cut, the tree wakes up buds and puts out new shoots: cut one — get several. For the tree, pruning is stress, and it is exactly this stress that makes it grow and renew itself.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Diagram</span></div><figcaption>How a tree responds to a cut</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Photo</span></div><figcaption>The tree&#x27;s response to a cut</figcaption></figure>
+
+<p>Pruning is a way to manage a tree's growth, development and fruiting. <strong>The same pruning doesn't suit every tree:</strong> the decision depends on how well the framework is formed, how strongly and in what way the tree grows, the condition of the canopy and how dense it is, the fruiting type, the age of the wood and the result we want to get.</p>
+<p>While the canopy is still forming, one of the main tasks is to create a <strong>strong and convenient framework</strong> that will carry future crops. We choose the main <a href="#t-skelet">scaffold branches</a>, set their direction and don't let them compete with each other. If a tree wasn't pruned in its first years, we first correct the framework it has already formed (<a href="#e4-p3">more</a>).</p>
+<p>Once the framework is formed, the tasks become more varied. Pruning helps <strong>keep the tree growing, renew fruiting wood, prevent the canopy from getting too dense, keep light and air inside the canopy and regulate fruiting</strong>.</p>
+<div class="acc-tools"><button type="button" class="tgl" data-open="1">Expand all</button></div><details class="acc"><summary><h3>How pruning affects fruiting</h3></summary><div class="acc-b">
+<p>With pruning we manage the balance between growth and crop. If a tree grows too vigorously — <strong>stretches up or out a lot and makes many new shoots</strong> — it puts a lot of resources into growth, and fruiting may weaken. If a tree is overloaded with fruit, it spends a lot of resources on the crop and may form less new growth and fewer flower buds for next year. That is solved not by pruning but by thinning the crop (<a href="#etap2">more</a>).</p>
+<p>Besides, in a dense canopy branches shade each other. Less light gets inside, air circulates worse, fruiting spurs develop more weakly, and fruiting gradually moves to the outer edge of the canopy. Pruning helps keep the canopy well lit and well ventilated.</p>
+<p><strong>At the same time the tree needs enough leaf area.</strong> Photosynthesis happens in the leaves: they produce the substances the tree needs to grow and fruit. Part of these substances goes to the roots, and the roots supply the canopy with water and minerals.</p>
+<p>That is why pruning too hard can upset the balance between canopy and roots. The tree loses many leaves and spends a large share of its resources on recovery — on new shoots and leaves. <strong>Good pruning doesn't just remove branches: it changes how the tree distributes its resources while keeping its ability to grow and fruit.</strong> Never remove more than 30% of the canopy at once (<a href="#e4-p8">more</a>).</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Diagram</span></div><figcaption>How much you can remove at once</figcaption></figure>
+
+<figure class="anim" id="fig-heavy"><div class="svgwrap stage" aria-live="polite"></div><div class="ctrl"><button type="button" class="prev" aria-label="Previous frame">←</button><span class="dots"></span><button type="button" class="next" aria-label="Next frame">→</button><button type="button" class="fplay">Pause</button></div><div class="cap"></div><figcaption>What happens if you prune hard all at once: a branch of a mature apple tree.</figcaption></figure>
+
+<p>Over time even a well-formed tree can age: new growth gets weaker, fruiting wood loses productivity, fruiting moves to the edge of the canopy. Then we use <strong>rejuvenation pruning</strong> — gradually replacing old parts of the canopy with young ones (<a href="#e4-p7">more</a>).</p>
+<p><strong>Next we'll look at how to assess a tree and choose the right pruning: what to form, what to maintain, what to remove and how to regulate fruiting.</strong></p>
+</div></details><div class="sec-nav"><span class="sp"></span><a class="next" href="#algoritm">Algorithm →</a></div></section>
+<section class="sec" id="s-algoritm" data-id="algoritm" aria-labelledby="algoritm"><h2 id="algoritm">The pruning algorithm</h2>
+<p>It's better to prune not on the principle of "saw a branch — decided where to cut it", but step by step: from the overall condition of the tree to a specific cut.</p>
+<p>First you need to understand what plant you're working with, what is happening with its canopy right now and where it sets flower buds. Then decide what task the pruning should solve, choose the right time, and only after that decide which branches to remove and how to make the cut.</p>
+<p>This order helps you avoid cutting too much and avoid applying the same scheme to every tree. Each cut should follow from the previous decision: what is happening with the tree → what needs to change → which branch to remove or shorten for that → how exactly to cut it.</p>
+<p>In this part we go through the whole algorithm at once, and then look at each stage in detail. At the end of each stage you fill in the summary for your tree — right on the page or in the PDF. All the summaries come together in a tree card with tips: you can download it and add as many trees as you like.</p>
+<figure class="pic "><a href="algoritm-shema.jpg" target="_blank" rel="noopener"><img src="algoritm-shema.jpg" alt="The pruning algorithm: 5 stages and three questions before every cut (diagram in Russian; the same content in English is just below)" loading="lazy"></a><figcaption>The pruning algorithm: 5 stages and three questions before every cut (diagram in Russian; the same content in English is just below) · tap to open full size</figcaption></figure>
+
+<div class="algo"><div class="st"><div class="st-n">1</div><div class="st-b"><h4>Inspection</h4><p class="st-q">What tree is this and what condition is it in?</p><ol class="qa"><li><b>Step 1. What plant is this?</b><span>Identify the species and, if possible, the variety — everything else depends on it. Apps can help, for example <a href="https://plantnet.org" target="_blank" rel="noopener">Pl@ntNet</a> and <a href="https://lens.google" target="_blank" rel="noopener">Google Lens</a>.</span></li><li><b>Step 2. Where is the fruiting wood?</b><span>Find the "crop zone" — where flowers and fruit already are or will soon appear — so you don't cut off next year's crop by accident.</span></li><li><b>Step 3. What condition is it in, and how is the canopy built?</b><span>Is the tree healthy, is the framework formed, is the canopy too dense, how does the tree fruit.</span></li></ol><p class="st-out"><b>Result:</b> A note about the fruiting wood and the inspection table.</p></div></div><div class="st"><div class="st-n">2</div><div class="st-b"><h4>Task</h4><p class="st-q">What should change after pruning?</p><p>Define the task from what you saw during the inspection: form the framework, maintain shape and size, thin, renew fruiting wood, correct growth, limit size, rejuvenate. Sanitary pruning is always needed and always comes first.</p><p class="st-out"><b>Result:</b> One or more specific tasks for this tree.</p></div></div><div class="st"><div class="st-n">3</div><div class="st-b"><h4>Timing</h4><p class="st-q">Can I prune now, or is it better to wait?</p><p>Look at the phase of the tree's life cycle, check the crop, take the goal of pruning and the weather into account: don't prune in rain, intense heat or frost.</p><p class="st-out"><b>Result:</b> Prune now / do only light thinning / wait for the next suitable window.</p></div></div><div class="st"><div class="st-n">4</div><div class="st-b"><h4>Which branches to cut</h4><p class="st-q">Which branches should be removed or shortened?</p><p>Go over the canopy several times, from big to small: first remove dry, diseased and broken wood, then mark what you don't touch, then only the passes your task needs. Everything marked together — no more than 30% of the canopy.</p><p class="st-out"><b>Result:</b> A pruning plan: ribbons on the branches or a marked-up photo.</p></div></div><div class="st"><div class="st-n">5</div><div class="st-b"><h4>Cut, tool and technique</h4><p class="st-q">How exactly do I cut?</p><p>For each marked cut choose the type of cut and a tool for the branch thickness, picture how the tree will respond, cut according to the plan and treat the cuts.</p><p class="st-out"><b>Result:</b> Cuts treated, tools disinfected, cleaned and oiled.</p></div></div></div>
+
+<p><a class="chip dl" href="algorithm-A4.pdf" data-file="algorithm" data-title="Pruning algorithm"><span class="ic" aria-hidden="true"></span><span><b>Download PDF: Pruning algorithm</b><small>5 stages: what we do and what we get · the format adapts to your device</small></span></a></p>
+<p>Unfamiliar words — <a href="#t-kolchatki">spurs</a>, <a href="#t-volchki">water sprouts</a>, <a href="#t-provodnik">central leader</a> and others — are explained in the Glossary at the end (<a href="#spravochnik">more</a>).</p>
+<div class="sec-nav"><span class="sp"></span><a class="prev" href="#zachem">← Why prune</a><a class="next" href="#etap1">Stage 1. Inspection →</a></div></section>
+<section class="sec" id="s-etap1" data-id="etap1" aria-labelledby="etap1"><h2 id="etap1">Stage 1. Inspection</h2>
+<div class="acc-tools"><button type="button" class="tgl" data-open="1">Expand all</button></div><details class="acc" id="e1-rastenie"><summary><h3>Step 1. What plant is this?</h3></summary><div class="acc-b">
+<p>Identify the species and, if possible, the variety: everything else depends on it. If you're not a botanist and can't tell at a glance what plant is in front of you, use a plant identification app. They all work the same way: you photograph the plant, a neural network compares the picture with its database and suggests several options.</p>
+<ul>
+<li>
+<p><strong><a href="https://plantnet.org" target="_blank" rel="noopener">Pl@ntNet</a></strong> — free, no ads, a non-profit scientific project. When you take a photo you say what you shot (leaf, flower, fruit, bark) and see several options with a confidence percentage. In a 2023 comparison it gave the best result among 6 apps.</p>
+</li>
+<li>
+<p><strong><a href="https://lens.google" target="_blank" rel="noopener">Google Lens</a></strong> — free, built into the Google app and Android camera. It searches for similar pictures online and immediately links to species descriptions. In a 2020 comparison it was the most accurate, but it is worse at telling local species apart.</p>
+</li>
+<li>
+<p><strong><a href="https://www.inaturalist.org" target="_blank" rel="noopener">iNaturalist</a></strong> (and its simplified version Seek) — free, non-profit. The neural network suggests an option, and then real people from the community check it — slower but more reliable.</p>
+</li>
+<li>
+<p><strong><a href="https://www.picturethisai.com" target="_blank" rel="noopener">PictureThis</a></strong> — effectively paid: only a few free identifications and ads, a subscription is about $30–40 a year. But in a comparison on 55 tree species it was the most accurate, and the subscription includes care tips and disease diagnosis.</p>
+</li>
+</ul>
+<p><strong>How to photograph:</strong> take several photos — a branch with leaves (not a single leaf), the trunk with branches coming off it and, if there are any, flowers or fruit. From bark alone the apps are often wrong. Check the result in 2 apps: they identify the genus (apple, plum) reliably, the species less so, and the variety not at all.</p>
+<p>Found the plant — move on to the next step: find where it carries its fruiting wood (<a href="#e1-plodovaya">more</a>).</p>
+</div></details><details class="acc" id="e1-plodovaya"><summary><h3>Step 2. Where is the tree's fruiting wood?</h3></summary><div class="acc-b">
+<p>We already know what tree is in front of us. Now we need to understand <strong>where it is going to fruit</strong>.</p>
+<p>This matters because fruiting wood is the part of the canopy that already has, or will soon have, flowers and fruit (<a href="#t-plodovaya">more</a>). If you don't find it before pruning, you can accidentally cut off next year's crop.</p>
+<p><strong>What we do right at the tree:</strong></p>
+<ol>
+<li>
+<p><strong>Look at the branches and shoots.</strong> Look for places that already have flower buds, flowers, fruitlets or old fruiting spurs. A flower bud is bigger and rounder than a leaf bud (<a href="#t-pochka">more</a>).</p>
+</li>
+<li>
+<p><strong>Work out their age.</strong> See what growth they sit on: this year's shoots, last year's or older wood. We count the age by the growth rings (<a href="#t-naplyv">more</a>).</p>
+</li>
+<li>
+<p><strong>Compare with how this plant fruits.</strong> Use the table below to see which wood is fruiting wood on this tree and how many years it usually fruits.</p>
+</li>
+<li>
+<p><strong>Mark it in your mind as the "crop zone".</strong></p>
+</li>
+</ol>
+<p>We've found where this tree forms its fruit. Now we need to understand <strong>what to do with this part of the canopy when pruning</strong>. There is no single rule for all trees. You need to know two things: <strong>what wood the crop forms on and how many years it stays productive</strong>.</p>
+<figure class="anim" id="fig-years"><div class="svgwrap stage" aria-live="polite"></div><div class="ctrl"><button type="button" class="prev" aria-label="Previous year">←</button><span class="dots"></span><button type="button" class="next" aria-label="Next year">→</button><button type="button" class="fplay">Pause</button></div><div class="cap"></div><div class="legend"><span><i class="sw" style="background:var(--new)"></i>this year's growth</span><span><i class="sw" style="background:var(--wood2)"></i>two-year-old</span><span><i class="sw" style="background:var(--wood3)"></i>three years and older</span><span><i class="dot" style="background:var(--bud)"></i>flower buds</span><span><i class="dot" style="background:var(--fruit)"></i>fruit</span><span><i class="sw" style="background:var(--cut)"></i>where you can cut</span><span><i class="dash"></i>renewal cut</span></div><figcaption>An apple branch over 5 years: one scaffold branch of a mature apple tree, year by year.</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Photo</span></div><figcaption>Buds and fruiting twigs</figcaption></figure>
+
+<ol>
+<li>
+<p><strong>Fruit forms on old fruiting wood.</strong> This is how, for example, apple and pear fruit: the crop is on <a href="#t-kolchatki">spurs</a>, <a href="#t-kopeca">lances</a> and <a href="#t-plodushki">spur systems</a>, which can fruit for several years. We keep this wood while it is productive. If it has aged, weakened or makes the canopy too dense, we gradually replace it with younger wood. A common mistake is to cut an old twig just because it looks old: that may be exactly where next year's crop is.</p>
+</li>
+<li>
+<p><strong>Fruit forms on last year's growth.</strong> This is how, for example, peach and nectarine fruit, and also quince and olive. We keep last year's growth until flowering — that is where future flower buds are set. After fruiting, part of the wood that has fruited can be removed so the plant puts its energy into new growth.</p>
+</li>
+<li>
+<p><strong>Fruit forms on new growth.</strong> On some plants flowers and fruit appear on <strong>new shoots that grow out of last year's wood</strong>. That is how <strong>lemon, orange, mandarin and persimmon</strong> fruit. Here it's important not to cut off all of last year's growth: <strong>new fruiting shoots must grow from its buds</strong>.</p>
+</li>
+<li>
+<p><strong>The plant uses several types of fruiting wood.</strong> This is the case, for example, with <strong>apricot, plum, cherry, fig and pomegranate</strong>. Here you can't apply one rule to the whole canopy. First work out <strong>which fruiting structures this plant has and which of them will give a crop next season</strong>.</p>
+</li>
+</ol>
+<p>So before every cut we ask ourselves three questions:</p>
+<ol>
+<li>
+<p>Where will this tree's crop be?</p>
+</li>
+<li>
+<p>Will this wood still fruit, or has it already fruited?</p>
+</li>
+<li>
+<p>If I cut it off, where will the next crop come from?</p>
+</li>
+</ol>
+<p>The answers tell you <strong>what to keep, what to shorten and what can already go</strong>.</p>
+<p><strong>Table: where popular fruit trees form their crop and what to do with this wood when pruning.</strong> When to prune each crop is in Stage 3 (<a href="#e3-kultury">more</a>).</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th style="text-align: left;">Crop</th>
+<th style="text-align: left;">Where the crop forms</th>
+<th style="text-align: left;">How many years this wood fruits</th>
+<th style="text-align: left;">What to do when pruning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Apple, pear</strong></td>
+<td style="text-align: left;">Spurs, lances, spur systems on 2–4-year-old and older wood</td>
+<td style="text-align: left;">With proper pruning 5–15 years<sup>*</sup></td>
+<td style="text-align: left;">Keep productive fruiting structures; gradually renew old ones</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Quince</strong></td>
+<td style="text-align: left;">On new growth that grows from last year's</td>
+<td style="text-align: left;">Fruits once</td>
+<td style="text-align: left;">Don't cut off all of last year's growth — a fruiting bud sets at its tip. Regular stimulation of new shoots is needed</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Peach, nectarine</strong></td>
+<td style="text-align: left;">Mostly on last year's growth</td>
+<td style="text-align: left;">Fruits once</td>
+<td style="text-align: left;">Keep last year's growth until it fruits; leave new growth every year</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Apricot</strong></td>
+<td style="text-align: left;">On <a href="#t-buket">bouquet spurs</a> and partly on last year's growth</td>
+<td style="text-align: left;">Bouquet spurs — up to 5 years</td>
+<td style="text-align: left;">Keep both bouquet spurs and part of last year's growth</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Plum, cherry plum, sweet cherry</strong></td>
+<td style="text-align: left;">Mostly on bouquet spurs older than one year, partly on last year's growth</td>
+<td style="text-align: left;">Bouquet spurs — up to 5 years</td>
+<td style="text-align: left;">Don't remove productive bouquet spurs; don't cut off all of last year's growth</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Sour cherry</strong></td>
+<td style="text-align: left;">Bush types — on last year's growth; tree types — on bouquet spurs</td>
+<td style="text-align: left;">Bouquet spurs — up to 5 years</td>
+<td style="text-align: left;">For bush types keep part of last year's growth; for tree types — bouquet spurs</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Orange, mandarin</strong></td>
+<td style="text-align: left;">On new growth that grew from last year's wood</td>
+<td style="text-align: left;">A shoot fruits once</td>
+<td style="text-align: left;">Don't shorten last year's growth before flowering; after harvest renew shoots that have fruited</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Olive</strong></td>
+<td style="text-align: left;">On last year's growth: flower clusters grow from leaf axils</td>
+<td style="text-align: left;">A shoot fruits once</td>
+<td style="text-align: left;">Keep last year's growth until harvest; renew after picking</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Persimmon</strong></td>
+<td style="text-align: left;">On new growth from last year's buds; on perennial scaffold wood</td>
+<td style="text-align: left;">With proper pruning 5–10 years</td>
+<td style="text-align: left;">Don't cut off all of last year's growth</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Fig</strong></td>
+<td style="text-align: left;">First crop — on last year's growth, second — on the current one (depends on variety)</td>
+<td style="text-align: left;">Once</td>
+<td style="text-align: left;">Don't shorten last year's growth hard if you want the first crop; renew every year</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Pomegranate</strong></td>
+<td style="text-align: left;">On short spurs on 2–3-year-old wood and at the tips of new shoots</td>
+<td style="text-align: left;">Best of all — 2–3-year-old wood, then fruiting weakens</td>
+<td style="text-align: left;">Light pruning: keep 2–3-year-old branches with spurs, gradually remove old ones. Hard pruning reduces the crop</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Loquat</strong></td>
+<td style="text-align: left;">At the tips of shoots that grew after harvest; flowers in autumn–winter</td>
+<td style="text-align: left;">Strong unshortened shoots — up to 10 years</td>
+<td style="text-align: left;">Keep young strong growth. Prune after harvest. Don't shorten summer shoots that grew after pruning: flower clusters will appear at their tips</td>
+</tr>
+</tbody>
+</table></div>
+<p class="fn"><sup>*</sup> 5–15 years is a guideline, not an exact figure. How long fruiting wood keeps producing depends on the variety, rootstock, training system and growing conditions. Spurs themselves live 15–20 years but usually fruit well for 8–10, and the best fruit comes from 2–5-year-old wood.</p>
+
+<p><strong>After this step you should have a short note:</strong></p>
+<ul>
+<li>
+<p><strong>Fruiting wood:</strong> where exactly the crop forms.</p>
+</li>
+<li>
+<p><strong>Lifespan:</strong> how many years it usually stays productive.</p>
+</li>
+<li>
+<p><strong>Now:</strong> fruiting / will fruit / has already fruited.</p>
+</li>
+</ul>
+<p><strong>For example, a mandarin after harvest:</strong></p>
+<ul>
+<li>
+<p><strong>Fruiting wood:</strong> young shoots of this year that grew from last year's.</p>
+</li>
+<li>
+<p><strong>Lifespan:</strong> a shoot fruits once.</p>
+</li>
+<li>
+<p><strong>Now:</strong> shoots that have fruited — renew; last year's shoots that haven't fruited yet — keep: new fruiting growth will come from their buds.</p>
+</li>
+</ul>
+<p><strong>Or an apple tree at the end of winter:</strong></p>
+<ul>
+<li>
+<p><strong>Fruiting wood:</strong> spurs, lances and spur systems on old wood.</p>
+</li>
+<li>
+<p><strong>Lifespan:</strong> 5–15 years with proper pruning<sup>*</sup>.</p>
+</li>
+<li>
+<p><strong>Now:</strong> will fruit — keep. Gradually replace spurs with small fruit by young ones.</p>
+</li>
+</ul>
+<p>Now you have a <strong>specific rule for this tree</strong>, and you can move on to assessing its condition and canopy structure (<a href="#e1-sostoyanie">more</a>).</p>
+</div></details><details class="acc" id="e1-sostoyanie"><summary><h3>Step 3. What condition is it in, and how is the canopy built?</h3></summary><div class="acc-b">
+<p>Before pruning, look at the whole tree. You need to understand four things: is it healthy, is the framework formed, is the canopy too dense and how does the tree fruit. Let's go through them in order.</p>
+<h4 id="e1-zdorovo">Is the tree healthy?</h4>
+<p>A healthy tree responds to pruning quickly with growth — after spring pruning, already this season. A sick tree gets even weaker from cuts: every pruning takes energy for healing and attracts pests and diseases.</p>
+<p>Inspect the trunk, the main branches and the shoots. Look for:</p>
+<ul>
+<li>
+<p>dry and dying branches, dried young shoots and flowers;</p>
+</li>
+<li>
+<p>breaks and cracks;</p>
+</li>
+<li>
+<p>signs of rot;</p>
+</li>
+<li>
+<p>peeling bark;</p>
+</li>
+<li>
+<p>colonies of insects on and under the bark;</p>
+</li>
+<li>
+<p>signs of fungal diseases.</p>
+</li>
+</ul>
+<p><strong>Check the root collar</strong> — the place where the trunk turns into the strong roots. It is often buried: covered with soil or mulch. That slows the tree's development and slowly kills it. What the root collar looks like is in the Glossary (<a href="#t-sheyka">more</a>).</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Photo</span></div><figcaption>Signs of a sick tree</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Photo</span></div><figcaption>Root collar</figcaption></figure>
+
+<p><strong>The tree is sick or badly weakened — treat first, prune later.</strong> Don't finish it off with formative or rejuvenation pruning: it needs its energy to heal wounds. Remove only diseased, broken and dead branches (<a href="#e4-p1">more</a>). Before the season the tree is sprayed with fungicides, later with insecticides — more on this in the plant protection course. Postpone all other pruning until the tree recovers.</p>
+<p><strong>The tree is healthy overall, but something has rotted, cracked or broken here and there.</strong> If there are no problems on the thick branches, the <a href="#t-shtamb">trunk</a> and the <a href="#t-provodnik">central leader</a> — it will live. Do the sanitary pruning and move on to the rest (<a href="#e4-p1">more</a>).</p>
+<h4 id="e1-skelet">Is the framework formed?</h4>
+<p>The framework is still forming if:</p>
+<ul>
+<li>
+<p>there are few main branches and/or they are thin;</p>
+</li>
+<li>
+<p>several branches compete with each other or with the <a href="#t-provodnik">central leader</a>;</p>
+</li>
+<li>
+<p>branches leave the trunk at too narrow an angle, so in future they may not carry the load;</p>
+</li>
+<li>
+<p>it is not yet clear which branches should become the main ones and which are better removed or subordinated — shortened so they don't get in the way of the main ones.</p>
+</li>
+</ul>
+<p><strong>How do you know the main branches have been chosen?</strong> Look at the whole tree: the main branches should be evenly spread along the trunk and around the canopy, not get in each other's way and not compete for the role of the main branch. If several branches claim the same space or one clearly gets in the way of another, the framework still needs forming (<a href="#e4-p3">more</a>).</p>
+<p><strong>The framework is formed when there are enough main branches to spread the canopy and the load evenly, but not so many that they compete, cross and make the tree too dense.</strong></p>
+<figure class="pic "><a href="skelet-shema.jpg" target="_blank" rel="noopener"><img src="skelet-shema.jpg" alt="Left: framework not formed (red labels: competes with the leader; two branches from one point; narrow angle — carries load poorly; lopsided canopy). Right: framework formed (central leader; tier; wide angle; each branch has its own space; view from above)" loading="lazy"></a><figcaption>Left: framework not formed (red labels: competes with the leader; two branches from one point; narrow angle — carries load poorly; lopsided canopy). Right: framework formed (central leader; tier; wide angle; each branch has its own space; view from above) · tap to open full size</figcaption></figure>
+
+<h4 id="e1-krona">Is the canopy too dense?</h4>
+<p>Look not at a single branch but at the whole canopy.</p>
+<p>The canopy is too dense if there are too many branches for its volume: they cross, rub against each other, grow inwards, gather in tight groups or put out many vertical shoots — <a href="#t-volchki">water sprouts</a>. As a result there is little light and air inside the canopy.</p>
+<p>We don't want an "empty" canopy. The goal is for the main branches and fruiting zones to be evenly spread, with free space between them, and no unnecessary crossings or tight clusters of branches inside.</p>
+<p>If the canopy is too dense, we thin it, keeping the formed framework and the productive fruiting wood (<a href="#e4-p4">more</a>).</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Animation</span></div><figcaption>From a dense canopy to an open one</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Photo</span></div><figcaption>A dense canopy</figcaption></figure>
+
+<h4 id="e1-plodonoshenie">How does the tree fruit?</h4>
+<p>Look at the amount and size of the fruit, how regular the crops are and where exactly the fruit forms.</p>
+<p>If the tree fruits well and regularly, don't remove productive fruiting wood without need. We worked out where it is in Step 2 (<a href="#e1-plodovaya">more</a>).</p>
+<p>If fruiting is weak or irregular, or the fruit is getting smaller, the reasons can vary. It isn't necessarily age: an old tree can fruit like this, and so can a young one that was formed badly or poorly cared for. Find out whether your tree has:</p>
+<ul>
+<li>
+<p>a dense canopy;</p>
+</li>
+<li>
+<p>too much or too little vegetative growth;</p>
+</li>
+<li>
+<p>old or exhausted fruiting wood;</p>
+</li>
+<li>
+<p>a badly or insufficiently formed canopy (in a young tree);</p>
+</li>
+<li>
+<p>crop overload: branches bend, fruit is small.</p>
+</li>
+</ul>
+<p>If there is no fruiting yet, first be sure to check whether the root collar was planted at the right level, then see whether the framework is formed and developing properly. With pruning we create the base for future fruiting.</p>
+</div></details><details class="acc" id="e1-itog"><summary><h3>Stage 1 summary</h3></summary><div class="acc-b">
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th style="text-align: left;">What we check</th>
+<th style="text-align: left;">What we saw</th>
+<th style="text-align: left;">What it changes in pruning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Health</strong></td>
+<td style="text-align: left;">healthy / weakened / diseases or damage / root collar buried</td>
+<td style="text-align: left;">whether you can move on to regular pruning or need treatment and sanitary pruning first</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Framework</strong></td>
+<td style="text-align: left;">forming / formed</td>
+<td style="text-align: left;">form the framework or maintain it</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Canopy</strong></td>
+<td style="text-align: left;">not dense / dense, say where</td>
+<td style="text-align: left;">keep it or thin it</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Fruiting</strong></td>
+<td style="text-align: left;">good / weak / irregular / fruit getting smaller / overloaded / none yet</td>
+<td style="text-align: left;">keep productive wood or find what pruning can correct</td>
+</tr>
+</tbody>
+</table></div>
+<div class="ck" data-ck="1"><div class="ck-head"><b>Stage summary 1. Inspection</b><span>Fill it in for your tree — everything is saved in this browser and collected into the tree card.</span></div><div class="tree-bar"><label>Tree <select class="tree-sel" aria-label="Choose a tree"></select></label><button type="button" class="tree-add">+ Add a tree</button></div><div class="ck-top"><label class="txt"><span>Tree</span><input type="text" name="tree"></label><label class="txt"><span>Date</span><input type="text" name="date"></label></div><div class="ck-body"><p class="sub">Plant</p><label class="txt"><span>Species</span><input type="text" name="s1_species"></label><label class="txt"><span>Variety, if known</span><input type="text" name="s1_cultivar"></label><p class="sub">Fruiting wood</p><label class="txt"><span>Where exactly the crop forms</span><textarea name="s1_where" rows="2"></textarea></label><label class="txt"><span>How many years it usually stays productive</span><input type="text" name="s1_life"></label><label class="row"><input type="checkbox" name="s1_now_bearing"><span>Fruiting now</span></label><label class="row"><input type="checkbox" name="s1_now_will"><span>Will fruit</span></label><label class="row"><input type="checkbox" name="s1_now_done"><span>Has already fruited</span></label><p class="sub">Health</p><label class="row"><input type="checkbox" name="s1_h_ok"><span>Healthy</span></label><label class="row"><input type="checkbox" name="s1_h_weak"><span>Weakened</span></label><label class="row"><input type="checkbox" name="s1_h_sick"><span>Diseases or damage</span></label><label class="row"><input type="checkbox" name="s1_h_neck"><span>Root collar buried</span></label><p class="note"><b>What it changes:</b> whether you can move on to regular pruning or need treatment and sanitary pruning first.</p><p class="sub">Framework</p><label class="row"><input type="checkbox" name="s1_sk_forming"><span>Forming</span></label><label class="row"><input type="checkbox" name="s1_sk_done"><span>Formed</span></label><p class="note"><b>What it changes:</b> form the framework or maintain it.</p><p class="sub">Canopy</p><label class="row"><input type="checkbox" name="s1_cr_ok"><span>Not dense</span></label><label class="row"><input type="checkbox" name="s1_cr_dense"><span>Dense</span></label><label class="txt"><span>Where it is dense</span><input type="text" name="s1_cr_where"></label><p class="note"><b>What it changes:</b> keep it or thin it.</p><p class="sub">Fruiting</p><label class="row"><input type="checkbox" name="s1_f_good"><span>Good</span></label><label class="row"><input type="checkbox" name="s1_f_weak"><span>Weak</span></label><label class="row"><input type="checkbox" name="s1_f_irreg"><span>Irregular</span></label><label class="row"><input type="checkbox" name="s1_f_small"><span>Fruit getting smaller</span></label><label class="row"><input type="checkbox" name="s1_f_over"><span>Overloaded</span></label><label class="row"><input type="checkbox" name="s1_f_none"><span>None yet</span></label><p class="note"><b>What it changes:</b> keep productive wood or find what pruning can correct.</p></div><div class="ck-adv" data-adv="1" aria-live="polite"></div><div class="ck-foot"><a class="ck-map" href="#karta">Open the tree card →</a><button type="button" class="ck-reset">Clear this stage</button></div></div>
+
+</div></details><div class="sec-nav"><span class="sp"></span><a class="prev" href="#algoritm">← Algorithm</a><a class="next" href="#etap2">Stage 2. Task →</a></div></section>
+<section class="sec" id="s-etap2" data-id="etap2" aria-labelledby="etap2"><h2 id="etap2">Stage 2. Deciding what task we're solving</h2>
+<p>After the inspection, put into words <strong>what should change after pruning</strong>. Go by what you saw in Stage 1.</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th style="text-align: left;">What we saw</th>
+<th style="text-align: left;">Pruning task</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">The framework is still forming: not enough main branches, they compete or are badly placed</td>
+<td style="text-align: left;"><strong>Form the framework</strong> — choose the main branches and subordinate the rest to them</td>
+</tr>
+<tr>
+<td style="text-align: left;">The framework is formed, but some branches spoil the canopy shape or have grown too big</td>
+<td style="text-align: left;"><strong>Maintain canopy shape and size</strong> — subordinate and cut back to a side branch the ones that stick out</td>
+</tr>
+<tr>
+<td style="text-align: left;">Too many branches: they cross, grow inwards, form dense areas</td>
+<td style="text-align: left;"><strong>Thin the canopy</strong> — free up space, light and air</td>
+</tr>
+<tr>
+<td style="text-align: left;">Fruiting wood is ageing or no longer gives normal fruiting</td>
+<td style="text-align: left;"><strong>Renew fruiting wood</strong> — keep the productive wood, gradually replace the ageing wood with stimulating cuts</td>
+</tr>
+<tr>
+<td style="text-align: left;">The tree puts out too many strong vertical shoots</td>
+<td style="text-align: left;"><strong>Correct growth</strong> — thin the <a href="#t-volchki">water sprouts</a>, turn some of them into fruiting wood</td>
+</tr>
+<tr>
+<td style="text-align: left;">Growth has weakened: new growth is short, few new shoots</td>
+<td style="text-align: left;"><strong>Correct growth</strong> — wake up dormant buds with deeper cuts</td>
+</tr>
+<tr>
+<td style="text-align: left;">The tree has become too tall or wide for the garden</td>
+<td style="text-align: left;"><strong>Limit size</strong> — redirect growth to lower suitable branches</td>
+</tr>
+<tr>
+<td style="text-align: left;">Some parts of the canopy are ageing, fruiting moves to the edge</td>
+<td style="text-align: left;"><strong>Rejuvenate</strong> — redirect growth to branches closer to the leader</td>
+</tr>
+<tr>
+<td style="text-align: left;">Branches bend under the crop, fruit is small</td>
+<td style="text-align: left;"><strong>Thin the crop</strong> — this isn't pruning: remove part of the future crop</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Crop thinning</strong> means bringing the number of fruitlets or growing fruit down to normal: the extra is removed after flowering or while the fruit is growing. The branch gets lighter, and the energy that went into 100 apples goes into 50: there will be fewer fruit and a lower total weight, but the quality of the crop will be higher.</p>
+<p>One tree may need several actions at once. <strong>Important:</strong> don't try to solve every problem with one pruning. First decide on the main task, then choose the branches and cuts that will help solve it. Sanitary pruning is always needed and always comes first.</p>
+<div class="acc-tools"><button type="button" class="tgl" data-open="1">Expand all</button></div><details class="acc" id="e2-itog"><summary><h3>Stage 2 summary</h3></summary><div class="acc-b">
+<div class="ck" data-ck="2"><div class="ck-head"><b>Stage summary 2. Task</b><span>Fill it in for your tree — everything is saved in this browser and collected into the tree card.</span></div><div class="tree-bar"><label>Tree <select class="tree-sel" aria-label="Choose a tree"></select></label><button type="button" class="tree-add">+ Add a tree</button></div><div class="ck-body"><p class="hint">Tick the tasks you need to solve. Sanitary pruning is always needed and always comes first.</p><label class="row"><input type="checkbox" name="s2_skeleton"><span>Form the framework</span></label><label class="row"><input type="checkbox" name="s2_shape"><span>Maintain canopy shape and size</span></label><label class="row"><input type="checkbox" name="s2_thin"><span>Thin the canopy</span></label><label class="row"><input type="checkbox" name="s2_renew"><span>Renew fruiting wood</span></label><label class="row"><input type="checkbox" name="s2_growth"><span>Correct growth</span></label><label class="row"><input type="checkbox" name="s2_size"><span>Limit size</span></label><label class="row"><input type="checkbox" name="s2_rejuv"><span>Rejuvenate</span></label><label class="row"><input type="checkbox" name="s2_norm"><span>Thin the crop — this isn't pruning</span></label><p class="sub">Main task</p><label class="txt"><span>What I want to change</span><textarea name="s2_what" rows="2"></textarea></label><label class="txt"><span>Why</span><textarea name="s2_why" rows="2"></textarea></label><p class="note">Not sure what you want from the tree? The default goal for a home garden is no diseased parts in the canopy and an open canopy that light and air pass through freely.</p></div><div class="ck-adv" data-adv="2" aria-live="polite"></div><div class="ck-foot"><a class="ck-map" href="#karta">Open the tree card →</a><button type="button" class="ck-reset">Clear this stage</button></div></div>
+
+</div></details><div class="sec-nav"><span class="sp"></span><a class="prev" href="#etap1">← Stage 1. Inspection</a><a class="next" href="#etap3">Stage 3. Timing →</a></div></section>
+<section class="sec" id="s-etap3" data-id="etap3" aria-labelledby="etap3"><h2 id="etap3">Stage 3. Choosing when to prune</h2>
+<p><strong>Task:</strong> decide whether the pruning you need can be done now or is better postponed.</p>
+<p>The time for pruning doesn't depend only on the month. First we look at the <strong>phase of the tree's life cycle</strong>, then at the crop and the goal of pruning.</p>
+<p><strong>Basic rules</strong></p>
+<ul>
+<li>
+<p><strong>The main pruning</strong> of most fruit trees is done during dormancy — after the <a href="#t-vegetaciya">growing season</a> ends and before new growth starts. <strong>The exception is stone fruit</strong> (peach, nectarine, plum, cherry plum, sweet cherry, sour cherry): they aren't pruned in late autumn and winter. Fungal diseases such as silver leaf get in through fresh cuts in cold, damp weather. We prune them at the end of winter — in spring before bud break; mature trees can be pruned in summer.</p>
+</li>
+<li>
+<p><strong>In spring</strong> we prune before bud break. As soon as the buds start opening, we don't do the main pruning.</p>
+</li>
+<li>
+<p><strong>In summer</strong> pruning is gentler: mostly thinning the canopy and removing extra young shoots and fruitlets.</p>
+</li>
+<li>
+<p><strong>In autumn</strong> we prune deciduous trees not right after leaf fall but at least 2 weeks later; in a warm climate, a month later. The autumn window doesn't suit every crop — see the table below.</p>
+</li>
+<li>
+<p><strong>Evergreens</strong> (lemon, orange, mandarin, olive, loquat) are timed not by buds but by the harvest: the main pruning is a few weeks after harvest.</p>
+</li>
+<li>
+<p><strong>Sanitary pruning</strong> — dry, diseased and broken branches — is done in any season.</p>
+</li>
+<li>
+<p>Always take the <strong>weather</strong> into account: don't prune in rain, intense heat or frost. After pruning it's good to have a few dry days without extreme temperatures.</p>
+</li>
+</ul>
+<p><strong>How to decide right now</strong></p>
+<ol>
+<li>
+<p><strong>I work out the tree's current phase.</strong></p>
+<ul>
+<li>
+<p>Buds are dormant → the main pruning is possible if this is the right window for the crop.</p>
+</li>
+<li>
+<p>Buds have started opening → no main pruning any more.</p>
+</li>
+<li>
+<p>The tree is actively growing → summer thinning if needed.</p>
+</li>
+<li>
+<p>Growth has stopped → I check whether autumn pruning suits this crop.</p>
+</li>
+<li>
+<p>Evergreen tree → I check whether the crop has been harvested.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>I check the crop</strong> in the table below: when to prune it and what to keep in mind about timing.</p>
+</li>
+<li>
+<p><strong>I take the goal of pruning into account.</strong> Form the framework or seriously change the canopy → the main pruning in the right window. Remove density → during active growth thinning may be enough. Remove dry, diseased or broken branches → sanitary pruning at any time.</p>
+</li>
+<li>
+<p><strong>I check the weather.</strong> I choose a dry day without intense heat, rain or frost.</p>
+</li>
+</ol>
+<p><strong>Result:</strong> I make one of three decisions — <strong>prune now / do only light thinning / wait for the next suitable window</strong>.</p>
+<div class="acc-tools"><button type="button" class="tgl" data-open="1">Expand all</button></div><details class="acc" id="e3-kultury"><summary><h3>When to prune different crops</h3></summary><div class="acc-b">
+<p><a class="chip dl" href="crops-A4.pdf" data-file="crops" data-title="Crops: where the crop is and when to prune"><span class="ic" aria-hidden="true"></span><span><b>Download PDF: Crops: where the crop is and when to prune</b><small>12 crops, two climates · the format adapts to your device</small></span></a></p>
+<p>Where each crop carries its fruit and what to protect when pruning is in the Step 2 table (<a href="#e1-plodovaya">more</a>). Here it's only about timing.</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th style="text-align: left;">Crop</th>
+<th style="text-align: left;">Temperate climate (central Russia)</th>
+<th style="text-align: left;">Mild climate / subtropics</th>
+<th style="text-align: left;">Timing notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Apple</strong></td>
+<td style="text-align: left;">March, before bud break</td>
+<td style="text-align: left;">February, before bud break, or in autumn after leaf fall</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Pear</strong></td>
+<td style="text-align: left;">March, before bud break</td>
+<td style="text-align: left;">February, before bud break, or in autumn after leaf fall</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Quince</strong></td>
+<td style="text-align: left;">March, before bud break</td>
+<td style="text-align: left;">February, before bud break, or in autumn after leaf fall</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Peach, nectarine</strong></td>
+<td style="text-align: left;">March, before bud break</td>
+<td style="text-align: left;">February, before bud break</td>
+<td style="text-align: left;">Don't prune in late autumn and winter</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Apricot</strong></td>
+<td style="text-align: left;">March, before bud break; mature trees can be pruned in summer</td>
+<td style="text-align: left;">February, before bud break; mature trees can be pruned in summer after harvest</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Plum, cherry plum, sweet cherry</strong></td>
+<td style="text-align: left;">March, before bud break; mature trees can be pruned in summer</td>
+<td style="text-align: left;">February, before bud break; mature trees can be pruned in summer after harvest</td>
+<td style="text-align: left;">Don't prune in late autumn and winter</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Sour cherry</strong></td>
+<td style="text-align: left;">March, before bud break</td>
+<td style="text-align: left;">February, before bud break; mature trees can be pruned in summer after harvest</td>
+<td style="text-align: left;">Don't prune in late autumn and winter</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Orange, mandarin</strong></td>
+<td style="text-align: left;">Don't grow outdoors</td>
+<td style="text-align: left;">A week to a month after harvest; "February windows" often work</td>
+<td style="text-align: left;">Don't shorten the tips of last year's growth before flowering</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Olive</strong></td>
+<td style="text-align: left;">Doesn't grow outdoors</td>
+<td style="text-align: left;">After harvest, during dormancy</td>
+<td style="text-align: left;">Don't prune during flowering</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Persimmon</strong></td>
+<td style="text-align: left;">Doesn't grow in a temperate climate</td>
+<td style="text-align: left;">In winter, during dormancy</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Fig</strong></td>
+<td style="text-align: left;">Doesn't grow outdoors</td>
+<td style="text-align: left;">End of winter, before bud break</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Pomegranate</strong></td>
+<td style="text-align: left;">Doesn't grow outdoors</td>
+<td style="text-align: left;">End of winter, before bud break</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Loquat</strong></td>
+<td style="text-align: left;">Doesn't grow outdoors</td>
+<td style="text-align: left;">About 2 weeks after harvest, before new flower buds set</td>
+<td style="text-align: left;">—</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>An important note:</strong> the dates in the table are guidelines, not a calendar order. If the weather or the tree's phase doesn't match the expected timing, go first of all by <strong>the condition of the tree and the recommendations for that particular crop</strong>.</p>
+</div></details><details class="acc" id="e3-itog"><summary><h3>Stage 3 summary</h3></summary><div class="acc-b">
+<p>I fix the <strong>pruning window for this particular tree</strong>: when I prune — now or in the next suitable period — and what I can do at that time: the main pruning, light thinning or sanitary pruning only.</p>
+<div class="ck" data-ck="3"><div class="ck-head"><b>Stage summary 3. Timing</b><span>Fill it in for your tree — everything is saved in this browser and collected into the tree card.</span></div><div class="tree-bar"><label>Tree <select class="tree-sel" aria-label="Choose a tree"></select></label><button type="button" class="tree-add">+ Add a tree</button></div><div class="ck-body"><p class="sub">Tree phase</p><label class="row"><input type="checkbox" name="s3_sleep"><span>Buds are dormant</span></label><label class="row"><input type="checkbox" name="s3_open"><span>Buds have started opening</span></label><label class="row"><input type="checkbox" name="s3_grow"><span>The tree is actively growing</span></label><label class="row"><input type="checkbox" name="s3_end"><span>Growth has stopped</span></label><label class="row"><input type="checkbox" name="s3_ever"><span>Evergreen, crop harvested</span></label><label class="txt"><span>Timing for this crop from the table</span><input type="text" name="s3_crop"></label><p class="sub">Decision</p><label class="row"><input type="checkbox" name="s3_now"><span>Now — the main pruning</span></label><label class="row"><input type="checkbox" name="s3_thin"><span>Now — light thinning only</span></label><label class="row"><input type="checkbox" name="s3_san"><span>Now — sanitary pruning only</span></label><label class="row"><input type="checkbox" name="s3_wait"><span>Waiting for the next suitable window</span></label><label class="txt"><span>When I prune</span><input type="text" name="s3_when"></label><label class="row"><input type="checkbox" name="s3_weather"><span>A dry day without intense heat, rain or frost</span></label></div><div class="ck-adv" data-adv="3" aria-live="polite"></div><div class="ck-foot"><a class="ck-map" href="#karta">Open the tree card →</a><button type="button" class="ck-reset">Clear this stage</button></div></div>
+
+</div></details><div class="sec-nav"><span class="sp"></span><a class="prev" href="#etap2">← Stage 2. Task</a><a class="next" href="#etap4">Stage 4. Which branches →</a></div></section>
+<section class="sec" id="s-etap4" data-id="etap4" aria-labelledby="etap4"><h2 id="etap4">Stage 4. Deciding which branches to cut</h2>
+<p>By now we have three things: a note about the fruiting wood, the inspection table and the main pruning task. Now we turn them into specific cuts.</p>
+<p>We go over the canopy several times, from big to small. Each pass answers one question. If your task doesn't need a pass, skip it.</p>
+<div class="acc-tools"><button type="button" class="tgl" data-open="1">Expand all</button></div><details class="acc" id="e4-p1"><summary><h3>Pass 1. Remove dry, diseased and broken wood</h3></summary><div class="acc-b">
+<p>Always done, and always first.</p>
+<ul>
+<li>
+<p>Dead branches are removed completely, with a collar cut.</p>
+</li>
+<li>
+<p>Branches with rot are cut back to live, uninfected tissue. Then go another 10–15 cm lower and cut to a lower outward-facing bud so the new shoot grows outwards.</p>
+</li>
+<li>
+<p>With fire blight — branches, leaves and flowers turn black as if scorched — go further: 20–30 cm below the visible damage. Disinfect the tool after every cut.</p>
+</li>
+<li>
+<p>Broken branches are cut back to the nearest lower outward-facing bud.</p>
+</li>
+</ul>
+<p>If the tree turned out weakened or sick during the inspection, stop here (<a href="#e1-zdorovo">more</a>).</p>
+<p><em>Why first:</em> diseases and pests get into the tree through dry and diseased branches. It also frees up space and shows what you have to work with next.</p>
+</div></details><details class="acc" id="e4-p2"><summary><h3>Pass 2. Mark what we don't touch</h3></summary><div class="acc-b">
+<p>We don't cut anything, we only look.</p>
+<ul>
+<li>
+<p><strong>Framework:</strong> the main branches we chose or have already formed.</p>
+</li>
+<li>
+<p><strong>Crop zone:</strong> the productive fruiting wood from your note after the inspection (<a href="#e1-plodovaya">more</a>). For example, <a href="#t-kolchatki">spurs</a> and <a href="#t-plodushki">spur systems</a> on apple, <a href="#t-buket">bouquet spurs</a> on plum, last year's growth on peach and olive.</p>
+</li>
+<li>
+<p><strong>Next year's crop:</strong> young shoots that will flower next season. For example, two-year-old sections with flower buds on apple or young vertical shoots on mandarin.</p>
+</li>
+</ul>
+<p><em>Why:</em> from here on we check every decision against this "map" so as not to cut off the framework or the crop by accident.</p>
+</div></details><details class="acc" id="e4-p3"><summary><h3>Pass 3. Framework: remove competitors</h3></summary><div class="acc-b">
+<p>Needed if the task is to form the framework or correct the framework of a tree that wasn't pruned in its first years.</p>
+<ul>
+<li>
+<p>Of the branches that claim the same space, keep one; remove the others or subordinate them — shorten them so they grow more weakly.</p>
+</li>
+<li>
+<p>Remove branches that compete with the <a href="#t-provodnik">central leader</a>. An <a href="#t-chasha">open-centre (vase) tree</a> has no leader, so go by an imaginary vertical line in the centre (<a href="#t-chasha">more</a>).</p>
+</li>
+<li>
+<p>Make sure each main branch has its own "personal space": usually 2–4 branches per <a href="#t-yarus">tier</a>, the canopy even on all sides.</p>
+</li>
+<li>
+<p>On a young tree, shorten the shoots so they thicken instead of stretching out. Prune a young tree boldly, without pity — even at the cost of an early crop.</p>
+</li>
+</ul>
+</div></details><details class="acc" id="e4-p4"><summary><h3>Pass 4. Thinning</h3></summary><div class="acc-b">
+<p>Needed if the canopy is too dense or the tree puts out too many strong vertical shoots.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Diagram</span></div><figcaption>Which water sprouts to keep</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Photo</span></div><figcaption>Water sprouts</figcaption></figure>
+
+<ul>
+<li>
+<p>Strictly vertical water sprouts from the top of a branch are removed completely (<a href="#t-volchki">more</a>).</p>
+</li>
+<li>
+<p>Don't remove the other water sprouts all in a row: shoots also feed the branch, and without them it stays thin. From a cluster, keep the ones that lean outwards, and not the strongest but the thinner ones. Leave 15–20 cm between the ones you keep. Don't shorten them much: the harder you shorten, the stronger the new growth.</p>
+</li>
+<li>
+<p>Remove branches that cross, rub against each other or grow into the canopy.</p>
+</li>
+<li>
+<p>Extra young shoots can be snapped off while they're still soft.</p>
+</li>
+<li>
+<p>Keep the balance: roughly equal amounts of fruiting and <a href="#t-listovaya">leaf wood</a>.</p>
+</li>
+</ul>
+</div></details><details class="acc" id="e4-p5"><summary><h3>Pass 5. Size and shape</h3></summary><div class="acc-b">
+<p>Needed if the task is to limit size or maintain shape.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Animation</span></div><figcaption>Height-reduction pruning</figcaption></figure>
+
+<ul>
+<li>
+<p>To direct growth, cut back to a bud or side branch facing the right way (<a href="#e5-s2">more</a>).</p>
+</li>
+<li>
+<p>To make the tree lower, cut branches in the centre of the canopy so new shoots grow 1–2 <a href="#t-yarus">tiers</a> lower.</p>
+</li>
+<li>
+<p>To make the canopy more compact, gradually shorten the side branches. Don't cut all the young growth at once — you'll lose a crop.</p>
+</li>
+<li>
+<p>Of two branches in the same space, keep the younger one — this is a replacement cut.</p>
+</li>
+</ul>
+</div></details><details class="acc" id="e4-p6"><summary><h3>Pass 6. Renew fruiting wood</h3></summary><div class="acc-b">
+<p>Needed if the task is to renew fruiting wood. The rule depends on the fruiting type (<a href="#e1-plodovaya">more</a>).</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th style="text-align: left;">Where the crop is</th>
+<th style="text-align: left;">What we cut</th>
+<th style="text-align: left;">What we don't cut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">On old fruiting wood (apple, pear)</td>
+<td style="text-align: left;">Shorten the tips of new growth. Cut <a href="#t-kolchatki">spurs</a> with small fruit deeper, towards the base, and not all at once</td>
+<td style="text-align: left;">Productive spurs and <a href="#t-plodushki">spur systems</a>, two-year-old sections with flower buds</td>
+</tr>
+<tr>
+<td style="text-align: left;">On last year's growth (peach, nectarine, olive)</td>
+<td style="text-align: left;">After the harvest — the wood that has fruited</td>
+<td style="text-align: left;">Last year's growth until it fruits</td>
+</tr>
+<tr>
+<td style="text-align: left;">On new growth from last year's wood: lemon, orange, mandarin</td>
+<td style="text-align: left;">Shoots that have fruited — back to where young vertical shoots grow. The longest ones — deep</td>
+<td style="text-align: left;">Young vertical shoots and last year's growth before flowering</td>
+</tr>
+<tr>
+<td style="text-align: left;">On new growth from last year's wood: quince, persimmon</td>
+<td style="text-align: left;">Shorten only part of last year's growth</td>
+<td style="text-align: left;">All of last year's growth at once — fruiting shoots will grow from it</td>
+</tr>
+<tr>
+<td style="text-align: left;">Several wood types (apricot, plum, cherry, fig, pomegranate)</td>
+<td style="text-align: left;">Each type separately, according to the Step 2 table</td>
+<td style="text-align: left;"><a href="#t-buket">Bouquet spurs</a>, pomegranate spurs and part of last year's growth</td>
+</tr>
+</tbody>
+</table></div>
+<p>For all types, alternate the crop: keep some fruiting shoots and cut some so the next ones can grow. If you cut everything at once, you'll have a year without a crop.</p>
+<figure class="anim" id="fig-ever"><div class="svgwrap stage" aria-live="polite"></div><div class="ctrl"><button type="button" class="prev" aria-label="Previous frame">←</button><span class="dots"></span><button type="button" class="next" aria-label="Next frame">→</button><button type="button" class="fplay">Pause</button></div><div class="cap"></div><div class="legend"><span><i class="sw" style="background:var(--new)"></i>this year's shoot</span><span><i class="sw" style="background:var(--wood2)"></i>two-year-old shoot</span><span><i class="sw" style="background:var(--wood3)"></i>scaffold branches and trunk</span><span><i class="dot" style="background:var(--fruit)"></i>fruit</span><span><i class="sw" style="background:var(--cut)"></i>where we cut</span></div><figcaption>An evergreen vase-shaped tree: every year shoots replace each other.</figcaption></figure>
+<figure class="anim" id="fig-ever-heavy"><div class="svgwrap stage" aria-live="polite"></div><div class="ctrl"><button type="button" class="prev" aria-label="Previous frame">←</button><span class="dots"></span><button type="button" class="next" aria-label="Next frame">→</button><button type="button" class="fplay">Pause</button></div><div class="cap"></div><figcaption>If you cut the young shoots together with the ones that have fruited, there will be nothing to fruit next year: new shoots will only just grow, and the crop will return a year later.</figcaption></figure>
+<div class="exr"><h4>Practice: what to cut on an apple tree</h4><p>Tap what you would cut or shorten, then "Check".</p><figure class="anim"><div class="svgwrap" id="exsvg" aria-label="Apple branch"></div><div class="ctrl"><button type="button" id="ex-check">Check</button><button type="button" id="ex-reset">Reset</button><span class="err" id="ex-err" role="alert"></span></div><div class="res" id="ex-res"></div></figure></div>
+<div class="exr"><h4>Practice: what to cut on a mandarin</h4><p>The main crop is picked; on one shoot the fruit is still ripening. Tap what you would cut, then "Check".</p><figure class="anim"><div class="svgwrap" id="exsvg2" aria-label="Mandarin vase"></div><div class="ctrl"><button type="button" id="ex2-check">Check</button><button type="button" id="ex2-reset">Reset</button><span class="err" id="ex2-err" role="alert"></span></div><div class="res" id="ex2-res"></div></figure></div>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Photo</span></div><figcaption>A vase-shaped citrus tree</figcaption></figure>
+
+<p>If growth has weakened, cut deeper: the harder you shorten a shoot, the more strongly the tree responds.</p>
+</div></details><details class="acc" id="e4-p7"><summary><h3>Pass 7. Rejuvenation</h3></summary><div class="acc-b">
+<p>Needed if the task is to rejuvenate the tree: few new shoots, fruit getting smaller, fruiting has moved to the edge of the canopy.</p>
+<p>We cut old sections of branches so that dormant buds wake up. The tree will put out new shoots and start growing and fruiting again.</p>
+<p><strong>Spread it over 3 years.</strong> This is the most stressful kind of pruning: it's the easiest way to kill a tree. So divide the canopy into 3 zones and renew one zone a year. That way the tree always keeps some fruiting wood, and there is a crop every year.</p>
+<p><strong>Sharply, in a single year — only if the crop in the next few years doesn't matter.</strong> Fruiting wood goes together with the old branches, and the new wood will start fruiting in 2–3 years. You can do this with lemon, orange and mandarin. But sharp rejuvenation has 2 risks:</p>
+<ul>
+<li>
+<p>under stress a great many young shoots will grow, and the canopy will get very dense;</p>
+</li>
+<li>
+<p>the tree may not cope: the roots are the same as before, but there is little foliage, and it won't be enough to feed the roots. This is especially dangerous for evergreens — the tree may die.</p>
+</li>
+</ul>
+<p><strong>Before rejuvenating,</strong> assess the tree's condition: don't rejuvenate a sick or weakened tree — first treatment and sanitary pruning (<a href="#e1-zdorovo">more</a>). Also assess what share of the wood you're removing.</p>
+<p><strong>After rejuvenating,</strong> in summer remove extra young shoots, feed the tree and water it well.</p>
+</div></details><details class="acc" id="e4-p8"><summary><h3>Pass 8. Check before you cut</h3></summary><div class="acc-b">
+<ol>
+<li>
+<p><strong>Volume:</strong> everything you've marked, taken together — no more than 30% of the canopy. If it comes to more, move some cuts to next year. When rejuvenating you can remove more, but it's better to spread it over 3 years (<a href="#e4-p7">more</a>).</p>
+</li>
+<li>
+<p><strong>Every cut:</strong> ask yourself the three questions — where will this tree's crop be, will this wood still fruit, and where will the next crop come from if you cut it (<a href="#e1-plodovaya">more</a>).</p>
+</li>
+<li>
+<p><strong>The tree's response:</strong> several shoots will grow where you cut. The harder you shorten a shoot, the stronger the new growth.</p>
+</li>
+</ol>
+</div></details><details class="acc" id="e4-itog"><summary><h3>Stage 4 summary</h3></summary><div class="acc-b">
+<p>Record your pruning plan so you don't have to keep it in your head. There are two ways:</p>
+<ol>
+<li>
+<p><strong>Marks on the tree.</strong> Tie coloured ribbons or garden tape on the branches you're going to cut.</p>
+</li>
+<li>
+<p><strong>A marked-up photo.</strong> Photograph the tree and mark the cuts in your phone's photo editor: a red line — a cut, a cross — remove the whole branch, a green circle — don't touch. Keep the photo: a year later it shows how the tree responded to pruning.</p>
+</li>
+</ol>
+<p>With this plan we move on to choosing the type of cut and the tool (<a href="#etap5">more</a>).</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Photo</span></div><figcaption>Pruning plan</figcaption></figure>
+
+<div class="ck" data-ck="4"><div class="ck-head"><b>Stage summary 4. Which branches to cut</b><span>Fill it in for your tree — everything is saved in this browser and collected into the tree card.</span></div><div class="tree-bar"><label>Tree <select class="tree-sel" aria-label="Choose a tree"></select></label><button type="button" class="tree-add">+ Add a tree</button></div><div class="ck-body"><p class="hint">Tick the passes you've done. Skip the ones your task doesn't need.</p><label class="row"><input type="checkbox" name="s4_p1"><span>1. Removed dry, diseased and broken wood — always and first</span></label><label class="row"><input type="checkbox" name="s4_p2"><span>2. Marked what I don't touch: framework, crop zone, next year's crop</span></label><label class="txt"><span>I don't touch</span><textarea name="s4_keep" rows="2"></textarea></label><label class="row"><input type="checkbox" name="s4_p3"><span>3. Framework: removed competitors</span></label><label class="row"><input type="checkbox" name="s4_p4"><span>4. Thinned</span></label><label class="row"><input type="checkbox" name="s4_p5"><span>5. Size and shape</span></label><label class="row"><input type="checkbox" name="s4_p6"><span>6. Renewed fruiting wood</span></label><label class="row"><input type="checkbox" name="s4_p7"><span>7. Rejuvenation</span></label><label class="txt"><span>Rejuvenation zone this year</span><input type="text" name="s4_zone"></label><p class="sub">8. Check before cutting</p><label class="row"><input type="checkbox" name="s4_c30"><span>Everything marked — no more than 30% of the canopy</span></label><label class="row"><input type="checkbox" name="s4_c3q"><span>Answered the three questions for every cut</span></label><label class="row"><input type="checkbox" name="s4_cresp"><span>Pictured how the tree will respond</span></label><p class="sub">Pruning plan</p><label class="row"><input type="checkbox" name="s4_tape"><span>Ribbons on the branches</span></label><label class="row"><input type="checkbox" name="s4_photo"><span>A marked-up photo</span></label></div><div class="ck-adv" data-adv="4" aria-live="polite"></div><div class="ck-foot"><a class="ck-map" href="#karta">Open the tree card →</a><button type="button" class="ck-reset">Clear this stage</button></div></div>
+
+</div></details><div class="sec-nav"><span class="sp"></span><a class="prev" href="#etap3">← Stage 3. Timing</a><a class="next" href="#etap5">Stage 5. Cut and tools →</a></div></section>
+<section class="sec" id="s-etap5" data-id="etap5" aria-labelledby="etap5"><h2 id="etap5">Stage 5. Choosing the cut, the tool and the technique</h2>
+<figure class="video"><div class="video-box"><span class="play" aria-hidden="true"></span><span>Video coming soon</span></div><figcaption>Dasha prunes a real tree: types of cut and technique</figcaption></figure>
+
+<p>A wrong cut does more harm than no cut at all. So every cut must have a task, and we already know it: it's marked in the plan (<a href="#e4-itog">more</a>). Now for each marked cut we choose the type, the tool and the technique, and after pruning we protect the cuts.</p>
+<div class="acc-tools"><button type="button" class="tgl" data-open="1">Expand all</button></div><details class="acc" id="e5-s1"><summary><h3>Step 1. Prepare the tools</h3></summary><div class="acc-b">
+<ul>
+<li>
+<p><strong>Secateurs (pruners)</strong> — comfortable, sized to your hand. A common mistake is to take ones that are too big.</p>
+</li>
+<li>
+<p><strong>Loppers</strong> — two-handed pruners for branches roughly 2.5–3 to 4 cm thick; the exact range depends on the model.</p>
+</li>
+<li>
+<p><strong>A pruning saw</strong>, not the biggest one — for branches thicker than the loppers can take.</p>
+</li>
+<li>
+<p><strong>Disinfectant:</strong> alcohol, chlorhexidine, hydrogen peroxide or an iodine-based antiseptic. It's easiest to pour it into a small spray bottle.</p>
+</li>
+<li>
+<p><strong>Sandpaper or a fine sharpening stone</strong> to sharpen the tools regularly.</p>
+</li>
+<li>
+<p><strong>Oil for the mechanisms:</strong> sewing-machine oil is best, WD-40 also works.</p>
+</li>
+<li>
+<p><strong>A sprayer</strong> to treat the tree with protective products after pruning.</p>
+</li>
+<li>
+<p><strong>Rags and a first-aid kit</strong> in case you cut yourself.</p>
+</li>
+</ul>
+<p>Before you start, sharpen and disinfect your tools.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Photo</span></div><figcaption>Tools</figcaption></figure>
+
+</div></details><details class="acc" id="e5-s2"><summary><h3>Step 2. Choose the type of cut</h3></summary><div class="acc-b">
+<figure class="ph"><div class="ph-box"><span class="ph-k">Diagram</span></div><figcaption>Types of cut</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Diagram</span></div><figcaption>Cutting back to a side branch and replacement cut</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Photo</span></div><figcaption>Cuts</figcaption></figure>
+
+<p>For each marked branch, look at why we're cutting it:</p>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th style="text-align: left;">What we want</th>
+<th style="text-align: left;">Type of cut</th>
+<th style="text-align: left;">How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">The branch isn't needed here any more: dry, extra, a <a href="#t-volchki">water sprout</a>, a competitor</td>
+<td style="text-align: left;">Collar cut</td>
+<td style="text-align: left;">Cut along the ring-shaped collar at the base of the branch, don't leave a stub</td>
+</tr>
+<tr>
+<td style="text-align: left;">We need new fruiting wood here or need to fill a gap in the canopy</td>
+<td style="text-align: left;">Stub cut</td>
+<td style="text-align: left;">Leave a stub with buds, usually 15–20 cm</td>
+</tr>
+<tr>
+<td style="text-align: left;">Shorten a shoot so new growth goes outwards</td>
+<td style="text-align: left;">Cut to a bud</td>
+<td style="text-align: left;">Cut just above a lower outward-facing bud</td>
+</tr>
+<tr>
+<td style="text-align: left;">Direct a branch's growth the right way</td>
+<td style="text-align: left;">Cut back to a bud or side branch (redirection)</td>
+<td style="text-align: left;">Shorten above a bud at the right height that faces the right way</td>
+</tr>
+<tr>
+<td style="text-align: left;">Two branches in the same space, keep one</td>
+<td style="text-align: left;">Replacement cut</td>
+<td style="text-align: left;">Cut the older one; the younger one takes its place</td>
+</tr>
+<tr>
+<td style="text-align: left;">A branch with rot</td>
+<td style="text-align: left;">Sanitary</td>
+<td style="text-align: left;">Back to live tissue plus 10–15 cm, to a lower outward-facing bud</td>
+</tr>
+<tr>
+<td style="text-align: left;">A branch with fire blight</td>
+<td style="text-align: left;">Sanitary</td>
+<td style="text-align: left;">20–30 cm below the visible damage; disinfect the tool after every cut</td>
+</tr>
+<tr>
+<td style="text-align: left;">A broken branch</td>
+<td style="text-align: left;">Sanitary</td>
+<td style="text-align: left;">Back to the nearest lower outward-facing bud</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Collar cut.</strong> A common mistake is not sawing the branch off completely and leaving a stub. Dasha shows the right angle in the video.</p>
+<p><strong>Stub cut.</strong> Shoots will grow from the stub in a set place, and they're easier to control: snap them off while they're young. If the cut gets damaged, the stub stops disease or pests from getting deep into the branch easily.</p>
+<ul>
+<li>
+<p>In a temperate, not too humid climate, such as central Russia, you can make this cut deliberately in spring.</p>
+</li>
+<li>
+<p>In a humid subtropical climate, keep a close eye on such cuts: the risk of rot and disease is higher.</p>
+</li>
+</ul>
+<p>How long to leave the stub:</p>
+<ul>
+<li>
+<p>as a rule about 15–20 cm; if something happened to it over winter, correct it in spring;</p>
+</li>
+<li>
+<p>a thick branch — a bit longer, a thin one — a bit shorter;</p>
+</li>
+<li>
+<p>for the replacement to grow faster and stronger — shorter, 7–10 cm; if there's no rush — 15–20 cm.</p>
+</li>
+</ul>
+<p><strong>Redirection and replacement cuts.</strong> In a redirection cut we choose the bud where growth will go. In a replacement cut we choose what to remove: we cut part of a branch, not a shoot.</p>
+</div></details><details class="acc" id="e5-s3"><summary><h3>Step 3. Choose the tool by branch thickness</h3></summary><div class="acc-b">
+<ul>
+<li>
+<p>Thin shoots and branches — with secateurs.</p>
+</li>
+<li>
+<p>Branches roughly 2.5–3 to 4 cm — with loppers.</p>
+</li>
+<li>
+<p>Thicker branches — with a pruning saw.</p>
+</li>
+</ul>
+</div></details><details class="acc" id="e5-s4"><summary><h3>Step 4. Picture how the tree will respond</h3></summary><div class="acc-b">
+<p>Before you cut, check that this is the result you want:</p>
+<ul>
+<li>
+<p>One cut — several new shoots. Cut one — get two or more.</p>
+</li>
+<li>
+<p>The new shoot will most likely grow from the bud closest to the cut. That's why we cut to an outward-facing bud, so the shoot grows outwards.</p>
+</li>
+<li>
+<p>The harder you shorten a shoot, the stronger the growth and branching. The less you shorten, the calmer the growth.</p>
+</li>
+<li>
+<p>A young shoot shortened during the <a href="#t-vegetaciya">growing season</a> branches strongly: several buds below the cut wake up at once.</p>
+</li>
+<li>
+<p>Hard or late pruning produces lots of stress shoots, and you'll need to thin in summer.</p>
+</li>
+</ul>
+</div></details><details class="acc" id="e5-s5"><summary><h3>Step 5. Cut</h3></summary><div class="acc-b">
+<p>Follow the plan and take the ribbons off the branches as you cut them (<a href="#e4-itog">more</a>).</p>
+</div></details><details class="acc" id="e5-s6"><summary><h3>Step 6. Treat the cuts</h3></summary><div class="acc-b">
+<ol>
+<li>
+<p>After spring or autumn pruning, spray the whole canopy with a fungicide, preferably copper-based. This protects all the cuts, big and small. Spray while the tree is still dormant.</p>
+</li>
+<li>
+<p>Cuts smaller than a large coin, up to about 2 cm, don't need sealing: the tree will close them quickly on its own.</p>
+</li>
+<li>
+<p>Cuts of 2 cm and more need extra protection. There are three options:</p>
+<ul>
+<li>
+<p>thick PVA glue forms a film that protects against both drying out and getting wet. It suits spring pruning when there will be no more frosts: in frost the film cracks;</p>
+</li>
+<li>
+<p>"RanNet" — a black paste with a fungicide. Apply it with a brush to the cut surface, trying not to touch the outer tissue so as not to burn it. Sold only in Russia;</p>
+</li>
+<li>
+<p>water-based paint covers cuts well and contains no unnecessary chemicals. It can be washed off if you want, and you can choose a shade to match the bark.</p>
+</li>
+</ul>
+</li>
+<li>
+<p>In summer, seal cuts with fungicides.</p>
+</li>
+</ol>
+<p>What not to treat cuts with:</p>
+<ul>
+<li>
+<p>pruning tar (garden pitch): it's only used for grafting, melted first;</p>
+</li>
+<li>
+<p>whitewash: lime eats into the wood and burns damaged tissue.</p>
+</li>
+</ul>
+</div></details><details class="acc" id="e5-s7"><summary><h3>Step 7. After the work</h3></summary><div class="acc-b">
+<ul>
+<li>
+<p>Disinfect your tools before each new tree, otherwise diseases spread from tree to tree.</p>
+</li>
+<li>
+<p>At the end, clean the tools, oil the mechanisms and sharpen them regularly.</p>
+</li>
+</ul>
+<div class="ck" data-ck="5"><div class="ck-head"><b>Stage summary 5. Cut, tool and technique</b><span>Fill it in for your tree — everything is saved in this browser and collected into the tree card.</span></div><div class="tree-bar"><label>Tree <select class="tree-sel" aria-label="Choose a tree"></select></label><button type="button" class="tree-add">+ Add a tree</button></div><div class="ck-body"><label class="row"><input type="checkbox" name="s5_tools"><span>Tools sharpened and disinfected</span></label><p class="sub">Types of cut in my plan</p><label class="row"><input type="checkbox" name="s5_ring"><span>Collar cut</span></label><label class="row"><input type="checkbox" name="s5_stub"><span>Stub cut</span></label><label class="row"><input type="checkbox" name="s5_bud"><span>Cut to a bud</span></label><label class="row"><input type="checkbox" name="s5_trans"><span>Redirection cut</span></label><label class="row"><input type="checkbox" name="s5_repl"><span>Replacement cut</span></label><label class="row"><input type="checkbox" name="s5_san"><span>Sanitary</span></label><p class="sub">Work</p><label class="row"><input type="checkbox" name="s5_resp"><span>Pictured how the tree will respond</span></label><label class="row"><input type="checkbox" name="s5_cut"><span>Pruned according to the plan, ribbons removed</span></label><label class="row"><input type="checkbox" name="s5_fung"><span>Canopy sprayed with fungicide</span></label><label class="row"><input type="checkbox" name="s5_seal"><span>Cuts of 2 cm and more protected</span></label><label class="row"><input type="checkbox" name="s5_dis"><span>Tools disinfected before the next tree</span></label><label class="row"><input type="checkbox" name="s5_clean"><span>Tools cleaned and oiled at the end</span></label><label class="txt"><span>Notes: how the tree responded a year later</span><textarea name="s5_notes" rows="2"></textarea></label></div><div class="ck-adv" data-adv="5" aria-live="polite"></div><div class="ck-foot"><a class="ck-map" href="#karta">Open the tree card →</a><button type="button" class="ck-reset">Clear this stage</button></div></div>
+
+</div></details><div class="sec-nav"><span class="sp"></span><a class="prev" href="#etap4">← Stage 4. Which branches</a><a class="next" href="#karta">Tree card →</a></div></section>
+<section class="sec" id="s-karta" data-id="karta" aria-labelledby="karta"><h2 id="karta">Tree card — a pruning plan for your trees and garden</h2>
+<div class="karta" id="karta-box"><p class="k-lead">This is where the summaries of all five stages for each tree come together, with tips on what to do. Create a card for each tree — and you get a pruning plan for the whole garden. You can download the card as a PDF.</p><div class="tree-bar"><label>Tree <select class="tree-sel" aria-label="Choose a tree"></select></label><button type="button" class="tree-add">+ Add a tree</button></div><div class="k-name"><label class="txt"><span>Tree name</span><input type="text" class="k-tree" placeholder="For example, the apple tree by the gate"></label></div><div class="k-actions"><button type="button" class="k-dl">Download the tree card (PDF)</button><span class="k-msg" role="status"></span></div><div class="k-body"></div><div class="k-danger"><button type="button" class="k-del">Delete this tree</button><span class="k-confirm" hidden>Delete the card? This can't be undone. <button type="button" class="k-yes">Yes, delete</button> <button type="button" class="k-no">Cancel</button></span></div><p class="k-blank">Need a paper version? <a class="dl" href="tree-card-A4.pdf" data-file="tree-card" data-title="Tree card — blank">Download a blank tree card (PDF)</a></p></div>
+
+<div class="sec-nav"><span class="sp"></span><a class="prev" href="#etap5">← Stage 5. Cut and tools</a><a class="next" href="#spravochnik">Glossary →</a></div></section>
+<section class="sec" id="s-spravochnik" data-id="spravochnik" aria-labelledby="spravochnik"><h2 id="spravochnik">Glossary</h2>
+<p>Here are the terms used in the text. If a word in the text is a link, click it to read the definition.</p>
+<div class="acc-tools"><button type="button" class="tgl" data-open="1">Expand all</button></div><details class="acc" id="sp-chasti"><summary><h3>Parts of a tree</h3></summary><div class="acc-b">
+<h4 id="t-sheyka">Root collar</h4>
+<p>The massive swelling of bark where the trunk joins the strong anchor roots. The collar must not be buried: covered with soil or mulch, it slows the tree's development and slowly kills it.</p>
+<h4 id="t-shtamb">Trunk</h4>
+<p>The stem from the root collar to the start of the canopy.</p>
+<h4 id="t-provodnik">Central leader</h4>
+<p>The main shoot that sets the height of the plant. It points straight up, and its tip is always the highest. Over time the leader thickens and becomes the trunk from which the scaffold branches grow. Every tree has a leader at first, but after training not every canopy shape keeps it: an <a href="#t-chasha">open-centre tree</a> doesn't have one.</p>
+<h4 id="t-skelet">Scaffold branches</h4>
+<p>The main perennial thick branches that grow from the trunk and carry the whole canopy.</p>
+<h4 id="t-yarus">Tier</h4>
+<p>A level along the trunk at which scaffold branches grow from it. There are usually 2–4 branches per tier: two can be in one plane, four — crosswise, roughly towards the four points of the compass.</p>
+<h4 id="t-krona">Canopy</h4>
+<p>All the branches and all the green mass of the plant. It starts with the scaffold branches and ends with the outermost buds of the young shoots.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Diagram</span></div><figcaption>Parts of a tree</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Photo</span></div><figcaption>The whole tree</figcaption></figure>
+
+</div></details><details class="acc" id="sp-pobegi"><summary><h3>Shoots and branches</h3></summary><div class="acc-b">
+<h4 id="t-pobeg">Shoot</h4>
+<p>One year's growth. The basic unit of pruning: we shorten or remove shoots, and the tree responds with new ones.</p>
+<ul>
+<li>
+<p><strong>This year's growth</strong> — shoots that grew this spring and are growing now.</p>
+</li>
+<li>
+<p><strong>Last year's growth</strong> — shoots that grew last season: by winter pruning they are exactly one year old.</p>
+</li>
+</ul>
+<p>The word "one-year-old" means different things in different gardening books, so we don't use it in this course.</p>
+<h4 id="t-vetv">Branch</h4>
+<p>Shoots of all years together. Each segment is the shoot of its year. The age of a branch is counted by the <a href="#t-naplyv">growth rings</a>: from the youngest shoot at the tip to the scaffold branch.</p>
+<h4 id="t-naplyv">Growth ring</h4>
+<p>A thickening at the boundary between shoots of different years, also called a bud-scale scar or annual ring. When the plant wakes up, the bud at the tip of the shoot opens its scales and puts out a new shoot — and this ring is left in that place. Don't confuse it with the swelling over an old healed cut.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Photo</span></div><figcaption>Growth rings</figcaption></figure>
+
+</div></details><details class="acc" id="sp-formy"><summary><h3>Canopy shapes</h3></summary><div class="acc-b">
+<h4 id="t-vereteno">Spindle</h4>
+<p>A canopy with a central leader: one main trunk with branches in 2 zones.</p>
+<h4 id="t-chasha">Open centre (vase)</h4>
+<p>A canopy without a central leader: it's open, all the main branches grow from the <a href="#t-shtamb">trunk</a> and spread around the edge. The shape is convenient for evergreens, whose fruit ends up at the edges of the canopy.</p>
+<p>How pruning differs for different canopy shapes and how to turn one into another is a topic for a separate course.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Diagram</span></div><figcaption>Canopy shapes</figcaption></figure>
+
+<figure class="ph"><div class="ph-box"><span class="ph-k">Photo</span></div><figcaption>Canopy shapes</figcaption></figure>
+
+</div></details><details class="acc" id="sp-drevesina"><summary><h3>Types of wood</h3></summary><div class="acc-b">
+<p>There are 2 types of wood — fruiting and leaf wood. Before every cut, work out which one is in front of you. Otherwise you may cut too much and be left without fruit.</p>
+<h4 id="t-plodovaya">Fruiting wood</h4>
+<p>Wood that has been giving a crop for several years or gives one this year. On apple and pear these are <a href="#t-kolchatki">spurs</a>, <a href="#t-plodushki">spur systems</a> and <a href="#t-kopeca">lances</a>; on stone fruit — <a href="#t-buket">bouquet spurs</a>. Where other crops carry their fruiting wood is in the Step 2 table (<a href="#e1-plodovaya">more</a>).</p>
+<h4 id="t-kolchatki">Spurs</h4>
+<p>The shortest perennial twigs, from a few millimetres to 3–5 cm. Fruit forms on them year after year. They grow a few millimetres a year and carry ring-shaped scars from old leaves.</p>
+<h4 id="t-plodushki">Spur systems</h4>
+<p>Branched spurs. They live for many years.</p>
+<h4 id="t-kopeca">Lances</h4>
+<p>Short twigs from a few centimetres to 10–12 cm. They end in a sharp, thorn-like bud or a flower bud.</p>
+<h4 id="t-buket">Bouquet spurs</h4>
+<p>Short fruiting twigs of stone fruit — sour and sweet cherry, plum, apricot — a few centimetres long. At the tip there is one growth bud surrounded by a cluster of flower buds — like a bouquet. They are the equivalent of spurs on apple and pear: the main crop forms on them year after year. They live and fruit for up to 5 years.</p>
+<figure class="ph"><div class="ph-box"><span class="ph-k">Diagram</span></div><figcaption>Types of wood</figcaption></figure>
+
+<h4 id="t-listovaya">Leaf wood</h4>
+<p>Also called vegetative wood. This year's shoots with leaves, without flowers or flower buds. This wood feeds the tree through photosynthesis in the leaves, and in later years flower buds will appear on it.</p>
+<h4 id="t-volchki">Water sprouts</h4>
+<p>A kind of leaf wood: ordinary shoots of this year that grew under stress — at the site of a cut or at the very top of a branch. They grow faster than anything else, strictly vertically, often in clusters. They take a lot of nutrients and set flower buds late and high up. A strictly vertical water sprout becomes a competitor to the <a href="#t-provodnik">central leader</a>.</p>
+<h4 id="t-pochka">Flower bud and leaf bud</h4>
+<div class="scroll"><table class="stack">
+<thead>
+<tr>
+<th style="text-align: left;">Feature</th>
+<th style="text-align: left;">Fruiting wood (flower bud)</th>
+<th style="text-align: left;">Leaf wood (vegetative bud)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Buds</strong></td>
+<td style="text-align: left;">Large, round, downy or more "plump"</td>
+<td style="text-align: left;">Small, narrow, pressed tightly to the shoot</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Shoot length</strong></td>
+<td style="text-align: left;">Usually very short: spurs, lances</td>
+<td style="text-align: left;">Usually long, flexible shoots of this year</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Position</strong></td>
+<td style="text-align: left;">Grow at a right or wide angle from scaffold branches</td>
+<td style="text-align: left;">Point up or to the sides, actively extend the canopy</td>
+</tr>
+</tbody>
+</table></div>
+</div></details><details class="acc" id="sp-sezon"><summary><h3>Season</h3></summary><div class="acc-b">
+<h4 id="t-vegetaciya">Growing season</h4>
+<p>The tree's active period: from bud break in spring until growth stops in autumn. In deciduous trees it ends with leaf fall. Evergreens never fully go dormant, but slow down a lot in winter.</p></div></details><div class="sec-nav"><span class="sp"></span><a class="prev" href="#karta">← Tree card</a></div></section>
+</main>
+</div>
+
+<footer class="band"><div class="wrap"><span>"Pruning fruit trees" course · Daria Borisova</span><span>Questions about the course — <a href="https://t.me/ptitsa_nevelitsa" target="_blank" rel="noopener" style="color:inherit">message Dasha</a> · <a href="https://www.instagram.com/deda.land/" target="_blank" rel="noopener" style="color:inherit">Instagram @deda.land</a></span></div></footer>
+
+<script type="application/json" id="ck-data">[{"n": "1", "title": "Inspection", "items": [{"k": "sub", "name": "", "label": "Plant"}, {"k": "txt", "name": "s1_species", "label": "Species"}, {"k": "txt", "name": "s1_cultivar", "label": "Variety, if known"}, {"k": "sub", "name": "", "label": "Fruiting wood"}, {"k": "txt", "name": "s1_where", "label": "Where exactly the crop forms"}, {"k": "txt", "name": "s1_life", "label": "How many years it usually stays productive"}, {"k": "cb", "name": "s1_now_bearing", "label": "Fruiting now"}, {"k": "cb", "name": "s1_now_will", "label": "Will fruit"}, {"k": "cb", "name": "s1_now_done", "label": "Has already fruited"}, {"k": "sub", "name": "", "label": "Health"}, {"k": "cb", "name": "s1_h_ok", "label": "Healthy"}, {"k": "cb", "name": "s1_h_weak", "label": "Weakened"}, {"k": "cb", "name": "s1_h_sick", "label": "Diseases or damage"}, {"k": "cb", "name": "s1_h_neck", "label": "Root collar buried"}, {"k": "note", "name": "", "label": "What it changes: whether you can move on to regular pruning or need treatment and sanitary pruning first."}, {"k": "sub", "name": "", "label": "Framework"}, {"k": "cb", "name": "s1_sk_forming", "label": "Forming"}, {"k": "cb", "name": "s1_sk_done", "label": "Formed"}, {"k": "note", "name": "", "label": "What it changes: form the framework or maintain it."}, {"k": "sub", "name": "", "label": "Canopy"}, {"k": "cb", "name": "s1_cr_ok", "label": "Not dense"}, {"k": "cb", "name": "s1_cr_dense", "label": "Dense"}, {"k": "txt", "name": "s1_cr_where", "label": "Where it is dense"}, {"k": "note", "name": "", "label": "What it changes: keep it or thin it."}, {"k": "sub", "name": "", "label": "Fruiting"}, {"k": "cb", "name": "s1_f_good", "label": "Good"}, {"k": "cb", "name": "s1_f_weak", "label": "Weak"}, {"k": "cb", "name": "s1_f_irreg", "label": "Irregular"}, {"k": "cb", "name": "s1_f_small", "label": "Fruit getting smaller"}, {"k": "cb", "name": "s1_f_over", "label": "Overloaded"}, {"k": "cb", "name": "s1_f_none", "label": "None yet"}, {"k": "note", "name": "", "label": "What it changes: keep productive wood or find what pruning can correct."}]}, {"n": "2", "title": "Task", "items": [{"k": "hint", "name": "", "label": "Tick the tasks you need to solve. Sanitary pruning is always needed and always comes first."}, {"k": "cb", "name": "s2_skeleton", "label": "Form the framework"}, {"k": "cb", "name": "s2_shape", "label": "Maintain canopy shape and size"}, {"k": "cb", "name": "s2_thin", "label": "Thin the canopy"}, {"k": "cb", "name": "s2_renew", "label": "Renew fruiting wood"}, {"k": "cb", "name": "s2_growth", "label": "Correct growth"}, {"k": "cb", "name": "s2_size", "label": "Limit size"}, {"k": "cb", "name": "s2_rejuv", "label": "Rejuvenate"}, {"k": "cb", "name": "s2_norm", "label": "Thin the crop — this isn't pruning"}, {"k": "sub", "name": "", "label": "Main task"}, {"k": "txt", "name": "s2_what", "label": "What I want to change"}, {"k": "txt", "name": "s2_why", "label": "Why"}, {"k": "note", "name": "", "label": "Not sure what you want from the tree? The default goal for a home garden is no diseased parts in the canopy and an open canopy that light and air pass through freely."}]}, {"n": "3", "title": "Timing", "items": [{"k": "sub", "name": "", "label": "Tree phase"}, {"k": "cb", "name": "s3_sleep", "label": "Buds are dormant"}, {"k": "cb", "name": "s3_open", "label": "Buds have started opening"}, {"k": "cb", "name": "s3_grow", "label": "The tree is actively growing"}, {"k": "cb", "name": "s3_end", "label": "Growth has stopped"}, {"k": "cb", "name": "s3_ever", "label": "Evergreen, crop harvested"}, {"k": "txt", "name": "s3_crop", "label": "Timing for this crop from the table"}, {"k": "sub", "name": "", "label": "Decision"}, {"k": "cb", "name": "s3_now", "label": "Now — the main pruning"}, {"k": "cb", "name": "s3_thin", "label": "Now — light thinning only"}, {"k": "cb", "name": "s3_san", "label": "Now — sanitary pruning only"}, {"k": "cb", "name": "s3_wait", "label": "Waiting for the next suitable window"}, {"k": "txt", "name": "s3_when", "label": "When I prune"}, {"k": "cb", "name": "s3_weather", "label": "A dry day without intense heat, rain or frost"}]}, {"n": "4", "title": "Which branches to cut", "items": [{"k": "hint", "name": "", "label": "Tick the passes you've done. Skip the ones your task doesn't need."}, {"k": "cb", "name": "s4_p1", "label": "1. Removed dry, diseased and broken wood — always and first"}, {"k": "cb", "name": "s4_p2", "label": "2. Marked what I don't touch: framework, crop zone, next year's crop"}, {"k": "txt", "name": "s4_keep", "label": "I don't touch"}, {"k": "cb", "name": "s4_p3", "label": "3. Framework: removed competitors"}, {"k": "cb", "name": "s4_p4", "label": "4. Thinned"}, {"k": "cb", "name": "s4_p5", "label": "5. Size and shape"}, {"k": "cb", "name": "s4_p6", "label": "6. Renewed fruiting wood"}, {"k": "cb", "name": "s4_p7", "label": "7. Rejuvenation"}, {"k": "txt", "name": "s4_zone", "label": "Rejuvenation zone this year"}, {"k": "sub", "name": "", "label": "8. Check before cutting"}, {"k": "cb", "name": "s4_c30", "label": "Everything marked — no more than 30% of the canopy"}, {"k": "cb", "name": "s4_c3q", "label": "Answered the three questions for every cut"}, {"k": "cb", "name": "s4_cresp", "label": "Pictured how the tree will respond"}, {"k": "sub", "name": "", "label": "Pruning plan"}, {"k": "cb", "name": "s4_tape", "label": "Ribbons on the branches"}, {"k": "cb", "name": "s4_photo", "label": "A marked-up photo"}]}, {"n": "5", "title": "Cut, tool and technique", "items": [{"k": "cb", "name": "s5_tools", "label": "Tools sharpened and disinfected"}, {"k": "sub", "name": "", "label": "Types of cut in my plan"}, {"k": "cb", "name": "s5_ring", "label": "Collar cut"}, {"k": "cb", "name": "s5_stub", "label": "Stub cut"}, {"k": "cb", "name": "s5_bud", "label": "Cut to a bud"}, {"k": "cb", "name": "s5_trans", "label": "Redirection cut"}, {"k": "cb", "name": "s5_repl", "label": "Replacement cut"}, {"k": "cb", "name": "s5_san", "label": "Sanitary"}, {"k": "sub", "name": "", "label": "Work"}, {"k": "cb", "name": "s5_resp", "label": "Pictured how the tree will respond"}, {"k": "cb", "name": "s5_cut", "label": "Pruned according to the plan, ribbons removed"}, {"k": "cb", "name": "s5_fung", "label": "Canopy sprayed with fungicide"}, {"k": "cb", "name": "s5_seal", "label": "Cuts of 2 cm and more protected"}, {"k": "cb", "name": "s5_dis", "label": "Tools disinfected before the next tree"}, {"k": "cb", "name": "s5_clean", "label": "Tools cleaned and oiled at the end"}, {"k": "txt", "name": "s5_notes", "label": "Notes: how the tree responded a year later"}]}]</script>
+<script>
+{
+const msg = document.getElementById('msg');
+let dl = null;
+const say = t => { msg.textContent = t; };
+if (window.claude && claude.use) claude.use('downloads').then(d => { dl = d; }).catch(() => {});
+const isPhone = () => matchMedia('(max-width: 760px)').matches || (matchMedia('(pointer: coarse)').matches && Math.min(screen.width, screen.height) < 600);
+const pdfFor = a => a.dataset.file + (isPhone() ? '-phone' : '-A4') + '.pdf';
+const setHrefs = () => document.querySelectorAll('a.dl[data-file]').forEach(a => { a.href = pdfFor(a); a.download = (a.dataset.title || a.dataset.file) + (isPhone() ? ' (phone)' : ' (A4)') + '.pdf'; });
+setHrefs(); matchMedia('(max-width: 760px)').addEventListener('change', setHrefs);
+document.addEventListener('click', async e => {
+  const a = e.target.closest('a.dl');
+  if (!a || !dl) return;
+  e.preventDefault();
+  try {
+    const file = pdfFor(a);
+    const r = await fetch(file);
+    if (!r.ok) throw new Error('fetch');
+    const blob = await r.blob();
+    const name = (a.dataset.title || a.dataset.file) + (isPhone() ? ' (phone)' : ' (A4)') + '.pdf';
+    await dl.save({ filename: name, data: blob });
+    say('File saved: ' + name);
+  } catch (err) {
+    if (err && err.code === 'declined') return;
+    if (err && err.code === 'host_unavailable') { say('The file can\'t be saved here — open the page in a browser on a computer.'); return; }
+    say('Download failed. Please try again a little later.');
+  }
+});
+const links = [...document.querySelectorAll('.toc a')];
+const secs = [...document.querySelectorAll('section.sec')];
+const sideD = document.getElementById('side-d');
+const mq = matchMedia('(min-width: 901px)');
+const syncSide = () => { sideD.open = mq.matches; };
+syncSide(); mq.addEventListener('change', syncSide);
+sideD.querySelector('summary').addEventListener('click', e => { if (mq.matches) e.preventDefault(); });
+let first = true;
+const show = () => {
+  const id = decodeURIComponent(location.hash.slice(1));
+  let i = secs.findIndex(s => s.dataset.id === id), target = null;
+  if (i < 0 && id) { target = document.getElementById(id); if (target) i = secs.indexOf(target.closest('section.sec')); }
+  if (i < 0) { let last = null; try { last = localStorage.getItem('pruning-last'); } catch(e) {} i = Math.max(0, secs.findIndex(s => s.dataset.id === last)); target = null; }
+  secs.forEach((s, j) => s.classList.toggle('cur', i === j));
+  links.forEach((l, j) => { l.classList.toggle('on', i === j); if (i === j) l.setAttribute('aria-current', 'page'); else l.removeAttribute('aria-current'); });
+  try { localStorage.setItem('pruning-last', secs[i].dataset.id); } catch(e) {}
+  if (target) {
+    let d = target.closest('details'); while (d) { d.open = true; d = d.parentElement.closest('details'); }
+    if (target.tagName === 'DETAILS') target.open = true;
+    setTimeout(() => target.scrollIntoView({ block: 'start' }), 30);
+    if (!mq.matches) sideD.open = false;
+  } else if (!first) { const m = document.getElementById('main'); window.scrollTo({ top: m.getBoundingClientRect().top + window.scrollY - 16 }); if (!mq.matches) sideD.open = false; }
+  first = false;
+};
+window.addEventListener('hashchange', show);
+const syncLang = () => document.querySelectorAll('.lang a').forEach(a => { a.href = a.getAttribute('href').split('#')[0] + location.hash; });
+window.addEventListener('hashchange', syncLang); syncLang();
+show();
+
+
+const store = { get(k){ try { return JSON.parse(localStorage.getItem(k)); } catch(e){ return null; } }, set(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} } };
+let done = new Set(store.get('pruning-done') || []);
+const ids = secs.map(s => s.dataset.id);
+const paint = () => {
+  links.forEach(l => l.classList.toggle('ok', done.has(l.getAttribute('href').slice(1))));
+  const n = ids.filter(k => done.has(k)).length;
+  document.getElementById('bar').style.width = (n / ids.length * 100) + '%';
+  const txt = n === ids.length ? 'Course completed' : n + ' of ' + ids.length + ' done';
+  document.getElementById('prog-t').textContent = txt;
+  const ps = document.getElementById('prog-s'); if (ps) ps.textContent = txt;
+};
+/* раздел считается пройденным, когда его долистали до конца */
+let scrolledSince = false, dwell = null;
+const markDone = sec => { if (!sec || done.has(sec.dataset.id)) return; done.add(sec.dataset.id); store.set('pruning-done', [...done]); paint(); };
+window.addEventListener('scroll', () => { scrolledSince = true; }, { passive: true });
+window.addEventListener('hashchange', () => { scrolledSince = false; });
+const endIO = new IntersectionObserver(es => es.forEach(en => {
+  const sec = en.target.closest('section.sec');
+  if (!sec.classList.contains('cur')) return;
+  clearTimeout(dwell);
+  if (!en.isIntersecting) return;
+  if (scrolledSince) markDone(sec);
+  else dwell = setTimeout(() => { if (sec.classList.contains('cur')) markDone(sec); }, 6000);
+}), { threshold: 0.6 });
+document.querySelectorAll('section.sec .sec-nav').forEach(n => endIO.observe(n));
+paint();
+document.querySelectorAll('.tgl').forEach(t => t.addEventListener('click', () => {
+  const open = t.dataset.open === '1';
+  t.closest('section').querySelectorAll('details.acc').forEach(d => d.open = open);
+  t.dataset.open = open ? '0' : '1'; t.textContent = open ? 'Collapse all' : 'Expand all';
+}));
+const STAGES = JSON.parse(document.getElementById('ck-data').textContent);
+const cks = [...document.querySelectorAll('.ck')];
+const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let db = store.get('pruning-trees-v1');
+if (!db || !Array.isArray(db.trees) || !db.trees.length) {
+  const old = store.get('pruning-ck3') || {};
+  db = { cur: 't1', trees: [{ id: 't1', data: old }] };
+}
+const saveDb = () => store.set('pruning-trees-v1', db);
+const curTree = () => db.trees.find(t => t.id === db.cur) || db.trees[0];
+const tname = (t, i) => (t.data.tree || '').trim() || ('Tree ' + (i + 1));
+const els = cks.flatMap(c => [...c.querySelectorAll('input,textarea')]);
+const fill = () => {
+  const d = curTree().data;
+  els.forEach(e => { if (e.type === 'checkbox') e.checked = !!d[e.name]; else e.value = d[e.name] || ''; });
+  const kt = document.querySelector('.k-tree'); if (kt) kt.value = d.tree || '';
+};
+const renderSel = () => document.querySelectorAll('.tree-sel').forEach(sel => {
+  sel.innerHTML = db.trees.map((t, i) => '<option value="' + esc(t.id) + '">' + esc(tname(t, i)) + '</option>').join('');
+  sel.value = curTree().id;
+});
+
+/* советы — по правилам из текста курса */
+const advise = d => {
+  const h = n => !!d[n], has = (...a) => a.some(h), tx = n => (d[n] || '').trim();
+  const A = { 1: [], 2: [], 3: [], 4: [], 5: [] };
+  const sick = has('s1_h_sick', 's1_h_weak');
+  if (sick) A[1].push(['The tree is sick or weakened — treat first, prune later. Remove only diseased, broken and dead branches and postpone the rest until the tree recovers.', 1]);
+  if (h('s1_h_neck')) A[1].push(['The root collar is buried: covered with soil or mulch, it slows the tree\'s development and slowly kills it.', 1]);
+  if (h('s1_sk_forming')) A[1].push(['The framework is still forming — the main task is to form it (stage 4, pass 3).']);
+  if (h('s1_cr_dense')) A[1].push(['The canopy is dense — thin it, keeping the formed framework and productive fruiting wood (pass 4).']);
+  if (h('s1_now_will')) A[1].push(['This fruiting wood will fruit — keep it, it\'s the crop zone.']);
+  if (h('s1_f_good')) A[1].push(['The tree fruits well — don\'t remove productive fruiting wood without need.']);
+  if (has('s1_f_weak', 's1_f_irreg', 's1_f_small')) A[1].push(['Fruiting is weak or irregular, or the fruit is getting smaller. Check for a dense canopy, too much or too little growth, old or exhausted fruiting wood, a badly formed canopy.']);
+  if (h('s1_f_over')) A[1].push(['The tree is overloaded with fruit — that\'s solved not by pruning but by thinning the crop.']);
+  if (h('s1_f_none')) A[1].push(['No fruiting yet — first check the level of the root collar, then whether the framework is formed and developing properly.']);
+
+  const T = { s2_skeleton: ['Form the framework', 3], s2_shape: ['Maintain canopy shape and size', 5], s2_thin: ['Thin the canopy', 4], s2_renew: ['Renew fruiting wood', 6], s2_size: ['Limit size', 5], s2_rejuv: ['Rejuvenate', 7] };
+  const tasks = Object.keys(T).filter(h);
+  tasks.forEach(k => A[2].push([T[k][0] + ' — in stage 4 that\'s pass ' + T[k][1] + '.']));
+  if (h('s2_growth')) A[2].push(['Correct growth: lots of strong vertical shoots — thin the water sprouts (pass 4); growth has weakened — wake dormant buds with deeper cuts (pass 6).']);
+  if (h('s2_norm')) A[2].push(['Crop thinning isn\'t pruning: remove extra fruitlets or fruit after flowering or while the fruit is growing.']);
+  if (h('s2_rejuv') && sick) A[2].push(['Don\'t rejuvenate a sick or weakened tree — first treatment and sanitary pruning.', 1]);
+  if (tasks.length + (h('s2_growth') ? 1 : 0) > 1 && !tx('s2_what')) A[2].push(['Don\'t try to solve every problem with one pruning: decide on the main task and write it down.']);
+  if (!tasks.length && !has('s2_growth', 's2_norm') && Object.keys(d).some(k => k.startsWith('s1_') && d[k])) A[2].push(['No task chosen? The default goal for a home garden is no diseased parts in the canopy and an open canopy that light and air pass through freely.']);
+  if (tasks.length || has('s2_growth')) A[2].push(['Sanitary pruning is always needed and always comes first.']);
+
+  if (h('s3_open')) A[3].push(['Buds have started opening — no main pruning any more.', 1]);
+  if (h('s3_sleep')) A[3].push(['Buds are dormant — the main pruning is possible if this is the right window for the crop. Stone fruit isn\'t pruned in late autumn and winter.']);
+  if (h('s3_grow')) A[3].push(['The tree is actively growing — do summer thinning if needed.']);
+  if (h('s3_end')) A[3].push(['Growth has stopped — check in the table whether autumn pruning suits this crop. Prune deciduous trees no earlier than 2 weeks after leaf fall, in a warm climate a month after.']);
+  if (h('s3_ever')) A[3].push(['Evergreen: the main pruning is a few weeks after harvest.']);
+  if (h('s3_now') && h('s3_open')) A[3].push(['The main pruning doesn\'t fit now: the buds are already opening. Move it to the next window.', 1]);
+  if (h('s3_now') && sick) A[3].push(['The tree is weakened — sanitary pruning only for now.', 1]);
+  if (has('s3_now', 's3_thin', 's3_san') && !h('s3_weather')) A[3].push(['Choose a dry day without intense heat, rain or frost; a few dry days after pruning are ideal.']);
+
+  const passes = ['s4_p1','s4_p2','s4_p3','s4_p4','s4_p5','s4_p6','s4_p7'].filter(h);
+  if (passes.length && !h('s4_p1')) A[4].push(['Pass 1 — dry, diseased and broken wood — is always done, and first.', 1]);
+  if (sick && passes.some(p => p !== 's4_p1' && p !== 's4_p2')) A[4].push(['The tree is weakened or sick — stop after pass 1.', 1]);
+  Object.keys(T).forEach(k => { if (h(k) && !h('s4_p' + T[k][1])) A[4].push(['Task "' + T[k][0] + '" — don\'t forget pass ' + T[k][1] + '.']); });
+  if (h('s4_p7')) A[4].push(['Spread rejuvenation over 3 years: divide the canopy into 3 zones and renew one a year.']);
+  if (passes.length && !h('s4_c30')) A[4].push(['Check the volume: everything marked — no more than 30% of the canopy. If it\'s more, move some cuts to next year.']);
+  if (passes.length && !has('s4_tape', 's4_photo')) A[4].push(['Record the plan: ribbons on the branches or a marked-up photo.']);
+
+  const any5 = Object.keys(d).some(k => k.startsWith('s5_') && d[k]);
+  if (any5 && !h('s5_tools')) A[5].push(['Sharpen and disinfect your tools before you start.']);
+  if (h('s5_stub')) A[5].push(['A stub cut in a humid subtropical climate needs watching: the risk of rot and disease is higher.']);
+  if (h('s5_cut') && !h('s5_fung')) A[5].push(['After spring or autumn pruning, spray the whole canopy with a fungicide, preferably copper-based.']);
+  if (h('s5_cut') && !h('s5_seal')) A[5].push(['Protect cuts of 2 cm and more: thick PVA glue, RanNet paste or water-based paint. Don\'t use pruning tar or whitewash.']);
+  if (h('s5_cut') && !h('s5_dis')) A[5].push(['Disinfect your tools before the next tree, otherwise diseases spread from tree to tree.']);
+  return A;
+};
+const advHtml = list => list.length ? '<b>Tip</b><ul>' + list.map(([t, w]) => '<li' + (w ? ' class="warn"' : '') + '>' + esc(t) + '</li>').join('') + '</ul>' : '';
+
+/* карта дерева: собранные ответы */
+const summary = d => STAGES.map(st => {
+  const groups = []; let g = { title: '', rows: [] };
+  st.items.forEach(it => {
+    if (it.k === 'sub') { if (g.rows.length) groups.push(g); g = { title: it.label, rows: [] }; }
+    else if (it.k === 'cb' && d[it.name]) g.rows.push(it.label);
+    else if (it.k === 'txt' && (d[it.name] || '').trim()) g.rows.push(it.label + ': ' + d[it.name].trim());
+  });
+  if (g.rows.length) groups.push(g);
+  return { n: st.n, title: st.title, groups };
+});
+const renderAll = () => {
+  const d = curTree().data, A = advise(d);
+  document.querySelectorAll('.ck-adv[data-adv]').forEach(x => { const html = advHtml(A[x.dataset.adv]); x.innerHTML = html; x.hidden = !html; });
+  const kb = document.querySelector('.k-body'); if (!kb) return;
+  const S = summary(d);
+  kb.innerHTML = S.map(s => {
+    const rows = s.groups.map(g => '<div class="k-g">' + (g.title ? '<b>' + esc(g.title) + '</b>' : '') + '<p>' + g.rows.map(esc).join('; ') + '</p></div>').join('');
+    return '<div class="k-st"><h4>Stage ' + s.n + '. ' + esc(s.title) + '</h4>' + (rows || '<p class="k-empty">Not filled in yet — <a href="#e' + s.n + '-itog' + '">fill in the stage summary</a></p>') + (A[s.n].length ? '<div class="ck-adv">' + advHtml(A[s.n]) + '</div>' : '') + '</div>';
+  }).join('');
+};
+const saveField = e => {
+  const d = curTree().data;
+  d[e.name] = e.type === 'checkbox' ? e.checked : e.value;
+  if (e.name === 'tree') { const kt = document.querySelector('.k-tree'); if (kt && kt !== e) kt.value = e.value; renderSel(); }
+  saveDb(); renderAll();
+};
+cks.forEach(c => {
+  c.addEventListener('input', e => { if (e.target.name) saveField(e.target); });
+  c.addEventListener('change', e => { if (e.target.name) saveField(e.target); });
+  c.querySelector('.ck-reset').addEventListener('click', () => { c.querySelectorAll('input,textarea').forEach(e => { if (e.type === 'checkbox') e.checked = false; else e.value = ''; saveField(e); }); });
+});
+document.addEventListener('change', e => { if (e.target.classList.contains('tree-sel')) { db.cur = e.target.value; saveDb(); renderSel(); fill(); renderAll(); } });
+document.addEventListener('click', e => {
+  if (e.target.closest('.tree-add')) {
+    const id = 't' + Date.now(); db.trees.push({ id, data: { tree: 'Tree ' + (db.trees.length + 1) } }); db.cur = id;
+    saveDb(); renderSel(); fill(); renderAll();
+    const box = e.target.closest('.ck,.karta'); const inp = box && (box.querySelector('[name="tree"]') || box.querySelector('.k-tree')); if (inp) { inp.focus(); inp.select(); }
+  }
+});
+const kt = document.querySelector('.k-tree');
+if (kt) kt.addEventListener('input', () => { curTree().data.tree = kt.value; const f = document.querySelector('.ck [name="tree"]'); if (f) f.value = kt.value; saveDb(); renderSel(); });
+const kdel = document.querySelector('.k-del'), kconf = document.querySelector('.k-confirm');
+if (kdel) {
+  kdel.addEventListener('click', () => { kconf.hidden = false; kdel.hidden = true; });
+  document.querySelector('.k-no').addEventListener('click', () => { kconf.hidden = true; kdel.hidden = false; });
+  document.querySelector('.k-yes').addEventListener('click', () => {
+    db.trees = db.trees.filter(t => t.id !== db.cur);
+    if (!db.trees.length) db.trees = [{ id: 't' + Date.now(), data: {} }];
+    db.cur = db.trees[0].id; saveDb(); renderSel(); fill(); renderAll(); kconf.hidden = true; kdel.hidden = false;
+  });
+}
+
+/* PDF карты дерева: рисуем страницы на canvas и собираем PDF через pdf-lib */
+const loadLib = () => window.PDFLib ? Promise.resolve() : new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'pdf-lib.min.js'; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
+const makePdf = async () => {
+  await loadLib(); try { await document.fonts.ready; } catch (e) {}
+  const t = curTree(), d = t.data, A = advise(d), S = summary(d);
+  const PH = isPhone(); const W = PH ? 1080 : 1240, H = PH ? 1920 : 1754, M = PH ? 72 : 110, pages = [];
+  let cv, ctx, y;
+  const SERIF = '"Rubik", Arial, sans-serif', SANS = '"Rubik", Arial, sans-serif';
+  const newPage = () => { cv = document.createElement('canvas'); cv.width = W; cv.height = H; ctx = cv.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, W, H); pages.push(cv); y = M; };
+  const wrap = (text, font, maxW) => { ctx.font = font; const out = []; text.split('\n').forEach(par => { let line = ''; par.split(' ').forEach(w => { const tst = line ? line + ' ' + w : w; if (ctx.measureText(tst).width > maxW && line) { out.push(line); line = w; } else line = tst; }); out.push(line); }); return out; };
+  const text = (str, { font = '30px ' + SANS, color = '#26261a', lh = 44, x = M, maxW = W - 2 * M, gap = 0 } = {}) => {
+    const lines = wrap(str, font, maxW);
+    lines.forEach(l => { if (y + lh > H - M) newPage(); ctx.font = font; ctx.fillStyle = color; ctx.fillText(l, x, y + lh * 0.75); y += lh; });
+    y += gap;
+  };
+  newPage();
+  text('Tree card', { font: '500 76px ' + SERIF, color: '#5b5a2e', lh: 90 });
+  text('A pruning plan for your trees and garden', { font: '30px ' + SANS, color: '#66644f', lh: 44, gap: 6 });
+  text(tname(t, db.trees.indexOf(t)) + (d.date ? ' · ' + d.date : ''), { font: '500 40px ' + SERIF, lh: 56, gap: 10 });
+  text('"Pruning fruit trees" course · Daria Borisova', { font: '26px ' + SANS, color: '#66644f', lh: 38, gap: 30 });
+  S.forEach(s => {
+    if (y > H - M - 200) newPage();
+    ctx.fillStyle = '#5b5a2e'; ctx.fillRect(M, y, W - 2 * M, 4); y += 24;
+    text('Stage ' + s.n + '. ' + s.title, { font: '500 46px ' + SERIF, lh: 60, gap: 8 });
+    if (!s.groups.length) text('Not filled in', { color: '#66644f', gap: 10 });
+    s.groups.forEach(g => {
+      if (g.title) text(g.title, { font: '700 28px ' + SANS, color: '#66644f', lh: 40 });
+      text(g.rows.join('; '), { gap: 14 });
+    });
+    if (A[s.n].length) {
+      text('Tip', { font: '700 30px ' + SANS, color: '#5b5a2e', lh: 44 });
+      A[s.n].forEach(([tt, w]) => text('— ' + tt, { color: w ? '#c8402b' : '#26261a', x: M + 10, maxW: W - 2 * M - 10, gap: 6 }));
+    }
+    y += 30;
+  });
+  const { PDFDocument } = window.PDFLib;
+  const pdf = await PDFDocument.create();
+  pdf.setTitle('Tree card — ' + tname(t, db.trees.indexOf(t)));
+  for (const c of pages) {
+    const bytes = await new Promise(r => c.toBlob(b => b.arrayBuffer().then(r), 'image/png'));
+    const img = await pdf.embedPng(bytes);
+    const pw = PH ? 405 : 595.28, ph = PH ? 720 : 841.89;
+    const p = pdf.addPage([pw, ph]);
+    p.drawImage(img, { x: 0, y: 0, width: pw, height: ph });
+  }
+  return await pdf.save();
+};
+window.__makeTreePdf = makePdf;
+const kdl = document.querySelector('.k-dl'), kmsg = document.querySelector('.k-msg');
+if (kdl) kdl.addEventListener('click', async () => {
+  kmsg.textContent = 'Preparing the PDF…';
+  try {
+    const bytes = await makePdf();
+    const name = 'Tree card — ' + tname(curTree(), db.trees.indexOf(curTree())).replace(/[\\/:*?"<>|]/g, '') + (isPhone() ? ' (phone)' : '') + '.pdf';
+    if (!dl) {
+      const url = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' }));
+      const a = document.createElement('a'); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 30000); kmsg.textContent = 'Done: ' + name; return;
+    }
+    await dl.save({ filename: name, data: new Blob([bytes], { type: 'application/pdf' }) });
+    kmsg.textContent = 'Done: ' + name;
+  } catch (err) {
+    if (err && err.code === 'declined') { kmsg.textContent = ''; return; }
+    if (err && err.code === 'host_unavailable') { kmsg.textContent = 'The file can\'t be saved here — open the page in a browser on a computer.'; return; }
+    kmsg.textContent = 'Couldn\'t build the PDF. Please try again.';
+  }
+});
+renderSel(); fill(); renderAll(); saveDb();
+
+}
+</script>
+<script>
+(function(){
+if(!document.getElementById('fig-years'))return;
+const reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+const L=(x1,y1,x2,y2,c,w,d)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" style="stroke:var(--${c})" stroke-width="${w}" stroke-linecap="round"${d?` stroke-dasharray="${d}"`:''}/>`;
+const C=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" style="fill:var(--${c})"/>`;
+const T=(x,y,t,a,cls)=>`<text class="${cls||'lb'}" x="${x}" y="${y}" text-anchor="${a||'middle'}">${t}</text>`;
+function seg(p,q,bend,c,w){const mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2,dx=q[0]-p[0],dy=q[1]-p[1],l=Math.hypot(dx,dy)||1;return `<path d="M${p[0]} ${p[1]} Q${mx-dy/l*bend} ${my+dx/l*bend} ${q[0]} ${q[1]}" fill="none" style="stroke:var(--${c})" stroke-width="${w}" stroke-linecap="round"/>`}
+const col=a=>a==1?'new':a==2?'wood2':'wood3';
+function feats(p,q,a,late,small){let s='';const at=t=>[p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t];
+ if(a==2+late)[.35,.75].forEach(t=>{const[x,y]=at(t);s+=C(x,y-6,4,'bud')});
+ if(a>=3+late)[.3,.75].forEach(t=>{const[x,y]=at(t);s+=L(x,y,x,y+14,'wood3',2.5)+C(x,y+20,(a>=5||small)?4:6,'fruit')});
+ return s}
+function cut(p,q,t,d){const x=p[0]+(q[0]-p[0])*t,y=p[1]+(q[1]-p[1])*t,dx=q[0]-p[0],dy=q[1]-p[1],l=Math.hypot(dx,dy);return L(x-dy/l*11,y+dx/l*11,x+dy/l*11,y-dx/l*11,'cut',3,d)}
+const S=[[300,200],[368,172],[432,156],[498,128],[556,113],[620,92]],SB=[5,-4,4,-3,3];
+const SH=[
+ {b:1,o:[110,295],v:[[45,-40,5],[40,-15,-4],[35,-25,4],[30,-6,-3],[30,-18,3]]},
+ {b:2,o:[335,185],late:1,v:[[28,-50,-5],[40,-16,4],[24,-30,-3],[30,-10,3]]},
+ {b:2,o:[170,265],v:[[-32,30,5],[-22,16,-4],[-14,12,3],[-10,6,0]]},
+ {b:3,o:[90,305],only:3,v:[[4,-95,3]]},
+ {b:4,o:[465,140],v:[[28,-40,-4],[30,-12,3]]}];
+const names=['this year\'s shoot','two-year-old shoot','three-year-old shoot','four-year-old shoot','five-year-old shoot'];
+const open=s=>`<svg viewBox="0 0 680 365" role="img" aria-label="${s}">`;
+function yearFrame(n){
+ let s=open('Year '+n)+T(650,30,'Year '+n,'end','lh');
+ s+=seg([40,330],S[0],4,'trunk',12)+T(40,355,'old part of the scaffold branch, grows for many years','start');
+ let lab='';
+ for(let j=0;j<n;j++){const a=n-j,p=S[j],q=S[j+1];s+=seg(p,q,SB[j],col(a),Math.min(3+a*0.9,10))+feats(p,q,a,0);
+  if(j<n-1)s+=L(q[0],q[1]-8,q[0],q[1]+8,'trunk',2);
+  const mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2,row=[250,275,300][j%3],nm=names[a-1],w=nm.length*7,lx=Math.min(mx,650-w/2);
+  lab+=`<line x1="${mx}" y1="${my+30}" x2="${mx}" y2="${row-14}" style="stroke:var(--mut)" stroke-width="0.6" stroke-dasharray="3 3"/>`+T(lx,row,nm);}
+ s+=cut(S[n-1],S[n],.8);
+ SH.forEach((h,k)=>{if(n<h.b||(h.only&&n>h.only))return;const cnt=Math.min(n-h.b+1,h.v.length);let p=h.o;
+  for(let j=0;j<cnt;j++){const v=h.v[j],q=[p[0]+v[0],p[1]+v[1]],a=n-(h.b+j)+1;s+=seg(p,q,v[2],col(a),2+a*0.6)+feats(p,q,a,h.late||0);
+   if(j<cnt-1)s+=L(q[0],q[1]-6,q[0],q[1]+6,'trunk',1.5);
+   if(k==0&&j==cnt-1)s+=cut(p,q,.8);
+   if(k==0&&n==5&&j==2)s+=L(q[0]-8,q[1]-9,q[0]+8,q[1]+9,'cut',3,'4 3');
+   p=q}
+  if(h.only&&n==h.only)s+=L(h.o[0]-11,h.o[1]-14,h.o[0]+11,h.o[1]-14,'cut',3);});
+ return s+lab+'</svg>'}
+const yearCaps=[
+ {w:'The scaffold branch has grown at the tip. New shoots have appeared on it, so far with only leaves.',y:'Shorten the growth at the branch tip and the longest shoots a little.',n:'The old part of the scaffold branch.'},
+ {w:'Flower buds are setting on the two-year-old sections. The branch and shoots have grown again, new shoots have appeared.',y:'Shorten this year\'s growth a little, remove the longest shoots.',n:'Two-year-old sections with flower buds.'},
+ {w:'The first fruit on the three-year-old sections. A strictly vertical water sprout has grown from the top of the old part.',y:'Remove the water sprout completely. Shorten this year\'s growth a little.',n:'Spurs with fruit and sections with flower buds.'},
+ {w:'Fruit in the same place as last year. The shoot growing more steeply upwards develops more slowly: it only has flower buds now. The water sprout is gone — we removed it.',y:'Shorten this year\'s growth a little so energy doesn\'t go to the tips.',n:'Spurs with fruit and sections with flower buds.'},
+ {w:'The slow shoot finally fruits. Energy goes to the tips, the spurs at the base weaken, and their fruit gets smaller.',y:'Shorten the growth. Where fruit at the base gets smaller, renew: cut deeper (dashed line). Gradually, on some of the shoots.',n:'Spurs that still fruit well.'}];
+function full(){let s=seg([40,330],S[0],4,'trunk',12);const n=5;
+ for(let j=0;j<n;j++){const a=n-j;s+=seg(S[j],S[j+1],SB[j],col(a),Math.min(3+a*0.9,10))+feats(S[j],S[j+1],a,0);}
+ SH.forEach(h=>{if(h.only)return;const cnt=Math.min(n-h.b+1,h.v.length);let p=h.o;for(let j=0;j<cnt;j++){const v=h.v[j],q=[p[0]+v[0],p[1]+v[1]],a=n-(h.b+j)+1;s+=seg(p,q,v[2],col(a),2+a*0.6)+feats(p,q,a,h.late||0);p=q}});
+ return s}
+function stump(){let s=seg([40,330],S[0],4,'trunk',12)+seg(S[0],S[1],SB[0],'wood3',9)+feats(S[0],S[1],5,0,1);
+ s+=seg([110,295],[155,255],5,'wood3',5)+feats([110,295],[155,255],5,0,1);
+ return s+L(335,185,339,178,'wood3',3)+L(170,265,163,271,'wood3',3)}
+const W=[{o:[368,172],v:[[-12,-70],[0,-88],[13,-76],[27,-60]]},{o:[155,255],v:[[-7,-60],[4,-74],[16,-56]]},{o:[339,178],v:[[-5,-55],[8,-66],[19,-50]]},{o:[163,271],v:[[-9,-45],[3,-52]]}];
+function wolves(k){let s='';W.forEach(w=>w.v.forEach(v=>{const p=w.o,q=[p[0]+v[0],p[1]+v[1]];
+ if(k==1)s+=seg(p,q,2,'new',2.5);else{const q2=[p[0]+v[0]*1.45,p[1]+v[1]*1.45];s+=seg(p,q,2,'wood2',3.5)+seg(q,q2,-2,'new',2.5);}}));
+ if(k==2)[[380,150,[[-20,-30],[20,-35]]],[160,220,[[-22,-25],[18,-30]]]].forEach(([x,y,vs])=>vs.forEach(v=>s+=seg([x,y],[x+v[0],y+v[1]],2,'new',2)));
+ return s}
+const heavyCaps=[
+ {h:'Before pruning',w:'A mature branch: new growth at the tip, shoots of different ages, flower buds and fruit.'},
+ {h:'Cutting everything at once',w:'We remove all the young growth and almost all shoots along with the flower buds. That\'s far more than 30%.'},
+ {h:'Next season',w:'The roots give as much energy as before, but there are few leaves. Clusters of vertical water sprouts shoot up from the cuts. The flower buds are cut off, there\'s almost no crop, and the fruit on the remaining spurs is small.'},
+ {h:'A year later',w:'The water sprouts have grown and made the canopy dense. Flower buds set on them late and high up. There will be no crop at the cut sites for about 3 years, and you\'ll have to thin in summer.'}];
+function heavyFrame(n){let s=open(heavyCaps[n-1].h)+T(650,30,heavyCaps[n-1].h,'end','lh');
+ if(n==1)s+=full();
+ if(n==2){s+=full();[[368,172],[155,255],[339,178],[163,271]].forEach(([x,y])=>s+=L(x-10,y-12,x+10,y+12,'cut',3.5));}
+ if(n==3)s+=stump()+wolves(1);
+ if(n==4)s+=stump()+wolves(2);
+ return s+'</svg>'}
+function stepper(id,count,frame,capHtml,label){
+ const root=document.getElementById(id);if(!root)return;
+ const stage=root.querySelector('.stage'),cap=root.querySelector('.cap'),dots=root.querySelector('.dots'),play=root.querySelector('.fplay');
+ let cur=1,timer=null;
+ function draw(){stage.innerHTML=frame(cur);cap.innerHTML=capHtml(cur);dots.textContent=Array.from({length:count},(_,i)=>i+1==cur?'●':'○').join(' ');dots.setAttribute('aria-label',label+' '+cur+' of '+count)}
+ function go(n){cur=((n-1)%count+count)%count+1;draw()}
+ function start(){timer=setInterval(()=>go(cur+1),4500);play.textContent='Pause'}
+ function stop(){clearInterval(timer);timer=null;play.textContent='Play'}
+ root.querySelector('.prev').onclick=()=>{stop();go(cur-1)};
+ root.querySelector('.next').onclick=()=>{stop();go(cur+1)};
+ play.onclick=()=>{timer?stop():start()};
+ draw(); if(reduce){play.textContent='Play'}else start();
+}
+const capRYN=c=>`<span class="w">${c.w}</span><span><span class="cut-l">Cut:</span> ${c.y}</span><span><span class="keep-l">Don't cut:</span> ${c.n}</span>`;
+stepper('fig-years',5,yearFrame,n=>capRYN(yearCaps[n-1]),'Year');
+stepper('fig-heavy',4,heavyFrame,n=>`<span class="w">${heavyCaps[n-1].w}</span>`,'Frame');
+
+function exercise(svgId,checkId,resetId,errId,resId,items,svg,badges){
+ const box=document.getElementById(svgId);if(!box)return;
+ let s=svg;
+ items.forEach((e,i)=>s+=`<path class="hit" data-k="${i}" d="${e[2]}" tabindex="0" role="checkbox" aria-checked="false" aria-label="Element ${i+1}"/>`);
+ badges.forEach(([x,y],i)=>s+=`<circle data-b="${i}" cx="${x}" cy="${y}" r="11" fill="none" style="stroke:var(--mut)" stroke-width="1"/><text class="lb" x="${x}" y="${y+4}" text-anchor="middle">${i+1}</text>`);
+ box.innerHTML=s+'</svg>';
+ const hits=[...box.querySelectorAll('.hit')],err=document.getElementById(errId),res=document.getElementById(resId);
+ const tog=h=>{h.classList.toggle('on');h.setAttribute('aria-checked',h.classList.contains('on'));err.textContent=''};
+ hits.forEach(h=>{h.addEventListener('click',()=>tog(h));h.addEventListener('keydown',e=>{if(e.key==' '||e.key=='Enter'){e.preventDefault();tog(h)}})});
+ document.getElementById(checkId).onclick=()=>{
+  const sel=new Set(hits.filter(h=>h.classList.contains('on')).map(h=>+h.dataset.k));
+  if(!sel.size){err.textContent='Mark at least one branch first';return}
+  let ok=0,html='';
+  items.forEach((e,k)=>{const right=(sel.has(k)?1:0)===e[0];if(right)ok++;
+   const b=box.querySelector(`[data-b="${k}"]`);b.style.stroke=right?'var(--new)':'var(--cut)';b.setAttribute('stroke-width','2.5');
+   html+=`<div><span class="${right?'ok':'bad'}">${k+1}. ${right?'Correct':'Wrong'}.</span> ${e[1]}</div>`});
+  res.innerHTML=`<div style="font-weight:700">Correct: ${ok} of ${items.length}</div>`+html};
+ document.getElementById(resetId).onclick=()=>{hits.forEach(h=>{h.classList.remove('on');h.setAttribute('aria-checked','false')});box.querySelectorAll('[data-b]').forEach(b=>{b.style.stroke='var(--mut)';b.setAttribute('stroke-width','1')});res.innerHTML='';err.textContent=''};
+}
+exercise('exsvg','ex-check','ex-reset','ex-err','ex-res',[
+ [0,'Spurs with fruit — fruiting wood; with proper pruning it crops for 5–15 years. Don\'t cut.','M150 270 L230 215 M170 256 L167 231 M205 232 L208 208'],
+ [0,'A two-year-old shoot with flower buds — next year\'s crop. Don\'t cut.','M232 214 L298 181'],
+ [1,'Long growth of this year can be shortened a little so that energy goes closer to the centre.','M302 179 L400 135'],
+ [1,'A strictly vertical water sprout from the top of the branch. Remove.','M470 240 L475 80'],
+ [1,'A dead branch. Sanitary pruning: remove at any time.','M362 256 L395 300 L415 296'],
+ [0,'A young shoot leaning outwards — future fruiting wood. Keep.','M562 235 L625 180']],
+ `<svg viewBox="0 0 680 340" role="img" aria-label="A mature apple branch with six elements for the exercise">`+
+ L(40,280,640,230,'trunk',12)+T(40,315,'old scaffold branch','start')+
+ L(150,270,230,215,'wood3',5)+L(170,256,167,238,'wood3',3)+L(205,232,208,215,'wood3',3)+C(167,231,7,'fruit')+C(208,208,7,'fruit')+
+ L(230,215,300,180,'wood2',4)+C(252,204,4,'bud')+C(279,190,4,'bud')+
+ L(300,180,400,135,'new',3)+L(470,244,475,80,'new',4)+
+ `<polyline points="360,253 395,300 415,296" fill="none" style="stroke:var(--wood2)" stroke-width="3" stroke-dasharray="2 3" stroke-linecap="round"/>`+L(395,300,390,316,'wood2',2)+
+ L(560,237,625,180,'new',2.5),
+ [[140,222],[258,172],[415,122],[500,82],[435,312],[643,168]]);
+
+const X=(s,x)=>s==1?x:680-x;
+function stem(top,g){
+ const m=(top+g)/2;
+ let s=`<path d="M331 ${g} Q336 ${m} 335 ${top} L345 ${top} Q344 ${m} 349 ${g} Z" style="fill:var(--trunk)"/>`;
+ s+=`<path d="M322 ${g} Q332 ${g-4} 334 ${g-14} M358 ${g} Q348 ${g-4} 346 ${g-14}" fill="none" style="stroke:var(--trunk)" stroke-width="3" stroke-linecap="round"/>`;
+ s+=L(240,g,440,g,'mut',1.2)+L(270,g+6,410,g+6,'line',1);
+ s+=L(368,top,368,g,'mut',1)+L(363,top,368,top,'mut',1)+L(363,g,368,g,'mut',1);
+ return s+T(376,m-3,'trunk —','start')+T(376,m+13,'stem up to the first branches','start');
+}
+const BR=[
+ {s:[338,296],t:[232,232],b:14,e:[176,272],eb:16,v:[[[242,230],[236,168],3]],tw:[[.5,[-20,-14]]]},
+ {s:[340,290],t:[296,172],b:9,e:[262,192],eb:10,v:[[[304,172],[308,102],3]],tw:[]},
+ {s:[342,296],t:[446,226],b:-16,e:[506,262],eb:-16,v:[[[438,224],[444,152],-3],[[452,226],[468,180],4]],tw:[[.55,[16,16]]]},
+ {s:[340,290],t:[392,176],b:-8,e:[426,200],eb:-10,v:[[[386,176],[380,106],-3]],tw:[]}];
+function qpt(p,q,bend,t){const mx=(p[0]+q[0])/2,my=(p[1]+q[1])/2,dx=q[0]-p[0],dy=q[1]-p[1],l=Math.hypot(dx,dy)||1,c=[mx-dy/l*bend,my+dx/l*bend],u=1-t;return [u*u*p[0]+2*u*t*c[0]+t*t*q[0],u*u*p[1]+2*u*t*c[1]+t*t*q[1]]}
+const at=(p,q,f)=>[p[0]+(q[0]-p[0])*f,p[1]+(q[1]-p[1])*f];
+function cutAt(p,q,f){const c=at(p,q,f),dx=q[0]-p[0],dy=q[1]-p[1],l=Math.hypot(dx,dy);return L(c[0]-dy/l*10,c[1]+dx/l*10,c[0]+dy/l*10,c[1]-dx/l*10,'cut',3)}
+function chalice(st){
+ let s=stem(290,352);
+ BR.forEach((r,i)=>{
+  const out=r.t[0]<340?-1:1;
+  s+=seg(r.s,r.t,r.b,'wood3',i%2?5:7);
+  r.tw.forEach(([f,d])=>{const a=qpt(r.s,r.t,r.b,f);s+=seg(a,[a[0]+d[0],a[1]+d[1]],2,'wood3',2)});
+  const fr=i==1||i==3?5:6;
+  const fs=(pt,sz)=>{const q=[pt[0]+out*9,pt[1]+10];return seg(pt,q,2*out,'new',2)+C(q[0],q[1]+sz+2,sz,'fruit')};
+  const bent=(f)=>seg(r.t,r.e,r.eb,'wood2',3)+(f?fs(r.e,fr+1)+fs(at(r.t,r.e,.68),fr)+seg(at(r.t,r.e,.4),[at(r.t,r.e,.4)[0]+out*3,at(r.t,r.e,.4)[1]-11],2,'new',2):'');
+  const verts=()=>r.v.map(([a,c,b])=>seg(a,c,b,'new',i%2?2.5:3.2)).join('');
+  if(st=='y1')s+=verts();
+  if(st=='y2'||st=='y4')s+=bent(true)+verts();
+  if(st=='harv')s+=bent(false)+verts()+cutAt(r.t,r.e,.18);
+  if(st=='hb')s+=bent(false)+verts();
+  if(st=='hcut')s+=bent(false)+verts()+cutAt(r.t,r.e,.18)+r.v.map(([a,c])=>cutAt(a,c,.15)).join('');
+  if(st=='hnew'||st=='hfruit'){
+   [[out*22,-46],[out*4,-58],[-out*14,-50]].forEach((v,j)=>{const p=[r.t[0]-out*j*5,r.t[1]+1];
+    if(st=='hnew')s+=seg(p,[p[0]+v[0],p[1]+v[1]],3*out,'new',2.2);
+    else{const q=[p[0]+out*(50-j*16),p[1]+(36-j*7)];const g=[q[0]+out*7,q[1]+8];s+=seg(p,q,-10*out,'wood2',2.2)+seg(q,g,2*out,'new',1.8)+C(g[0],g[1]+6,4.5,'fruit')}});
+   if(st=='hfruit')s+=seg([r.t[0]-out*8,r.t[1]],[r.t[0]-out*10,r.t[1]-62],3,'new',2.6);
+  }
+ });
+ if(['y1','y2','harv','y4'].includes(st))s+=T(236,154,'this year\'s shoot');
+ if(['y2','harv','y4'].includes(st))s+=T(150,306,'two-year-old shoot');
+ return s;
+}
+const everCaps=[
+ {h:'Year 1',st:'y1',w:'Young, nearly vertical shoots have grown closer to the centre of the canopy. They have only leaves.',y:'Nothing. In summer thin a little if it\'s dense.',n:'Young vertical shoots — next year\'s crop.'},
+ {h:'Year 2: crop',st:'y2',w:'In spring short shoots with flowers grew at the tips of last year\'s shoots, and fruit formed on them. Under their weight the shoots bent towards the edge of the canopy. New vertical shoots grew next to them.',y:'Nothing yet, we wait for the harvest.',n:'The new vertical shoots.'},
+ {h:'After harvest',st:'harv',w:'The fruit has been picked. There will be no more on the shoot that has fruited.',y:'The shoot that has fruited — back to where the young vertical one grows.',n:'The young vertical shoot.'},
+ {h:'Year 3: crop',st:'y4',w:'Last year\'s vertical shoot has put out short fruiting shoots at its tip and bent under the crop. New ones have grown in the centre again. The cycle repeats every year.',y:'After picking — again the shoots that have fruited.',n:'The new vertical shoots.'}];
+stepper('fig-ever',4,n=>open(everCaps[n-1].h)+T(650,30,everCaps[n-1].h,'end','lh')+chalice(everCaps[n-1].st)+'</svg>',n=>capRYN(everCaps[n-1]),'Frame');
+const everHeavy=[
+ {h:'Before pruning',st:'hb',w:'The crop is picked. There are shoots that have fruited and young vertical ones — next year\'s crop.'},
+ {h:'Cutting everything at once',st:'hcut',w:'We cut both the shoots that have fruited and the young vertical ones.'},
+ {h:'Next year',st:'hnew',w:'New shoots have grown from the cuts, but they won\'t fruit until next year. No crop.'},
+ {h:'A year later',st:'hfruit',w:'The new shoots have bent under the crop. The crop is back, but a year was lost. The tree wasn\'t resting: all the replacement shoots were simply cut off.'}];
+stepper('fig-ever-heavy',4,n=>open(everHeavy[n-1].h)+T(650,30,everHeavy[n-1].h,'end','lh')+chalice(everHeavy[n-1].st)+'</svg>',n=>`<span class="w">${everHeavy[n-1].w}</span>`,'Frame');
+
+exercise('exsvg2','ex2-check','ex2-reset','ex2-err','ex2-res',[
+ [1,'A shoot that has fruited: there will be no more fruit on it. Cut back to the young vertical shoot.','M250 220 L190 265'],
+ [0,'A young vertical shoot — next year\'s crop. Don\'t cut.','M262 222 L258 145'],
+ [0,'A scaffold branch — the base of the vase. Don\'t cut.','M345 296 L428 222'],
+ [1,'A dead branch. Sanitary pruning: remove at any time.','M302 253 L280 283 L264 289'],
+ [1,'Three shoots from one point — overcrowding. Remove the extra one, keep the others as replacements.','M424 218 L424 140'],
+ [0,'Fruit is still ripening on this shoot. Cut after picking.','M432 220 L492 262']],
+ `<svg viewBox="0 0 680 350" role="img" aria-label="A vase-shaped mandarin with six elements for the exercise">`+
+ stem(300,336)+seg([340,300],[250,220],20,'wood3',7)+seg([340,300],[430,220],-20,'wood3',7)+seg([340,300],[298,184],8,'wood3',5)+seg([340,300],[388,182],-8,'wood3',5)+seg([298,184],[304,116],3,'new',2.6)+seg([388,182],[384,120],-3,'new',2.6)+
+ seg([250,220],[190,265],15,'wood2',3.5)+seg([262,222],[258,145],4,'new',3.5)+
+ `<polyline points="302,253 280,283 264,289" fill="none" style="stroke:var(--wood2)" stroke-width="3" stroke-dasharray="2 3" stroke-linecap="round"/>`+
+ seg([420,222],[410,152],-3,'new',3)+seg([424,220],[424,140],0,'new',3)+seg([428,222],[440,154],3,'new',3)+
+ seg([432,220],[492,262],-15,'wood2',3.5)+seg([489,259],[498,269],2,'new',2)+C(499,278,7,'fruit')+seg([474,248],[482,258],2,'new',2)+C(483,266,6,'fruit'),
+ [[170,236],[238,140],[395,282],[252,300],[424,120],[520,256]]);
+})();
+
+</script>
+</body>
+</html>
